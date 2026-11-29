@@ -1,75 +1,69 @@
 {
   "schemaVersion": 2,
-  "generated": "2026-11-28T12:59:21.366Z",
-  "date": "Saturday, 28 November 2026",
-  "riskIndex": 56,
-  "riskIndexPrev": 54,
+  "generated": "2026-11-29T15:37:50.171Z",
+  "date": "Sunday, 29 November 2026",
+  "riskIndex": 58,
+  "riskIndexPrev": 56,
   "marketRegime": {
-    "tone": "BALANCED",
-    "rationale": "Spain election uncertainty and global central bank tightening offset by resilient emerging market growth forecasts and contained commodity volatility.",
-    "riskIndex": 56,
-    "europe": "MIXED",
+    "tone": "CAUTIOUS",
+    "rationale": "Nasdaq tumbled 10% in a week with Nvidia down 23% per Gulf Business; France slipped into recession at -0.2% per INSEE; Spain election uncertainty and far-right gains amid housing crisis dominate political risk.",
+    "riskIndex": 58,
+    "europe": "CAUTIOUS",
     "spain": "CAUTIOUS",
     "privateMarkets": "SELECTIVE"
   },
   "regionSignals": {
-    "europe": "MIXED",
+    "europe": "CAUTIOUS",
     "spain": "CAUTIOUS",
     "privateMarkets": "SELECTIVE"
   },
   "executivePulse": [
     {
-      "title": "Spain Election",
-      "text": "Sunday parliamentary vote carries elevated political risk; housing crisis dominates agenda alongside migration. Far-right Vox could enter government for first time since Franco era, creating policy uncertainty for European coordination and fiscal alignment.",
-      "signal": "watch"
+      "title": "Spain Election Risk",
+      "text": "Spanish snap election underway today (Sunday 29 November) with right-wing and far-right blocs potentially breaking through, housing and immigration dominating voter concerns per AP News and DW. Policy uncertainty on credit and real estate allocation.",
+      "signal": "bearish"
     },
     {
-      "title": "Central Bank Tightening",
-      "text": "Global rate-hiking cycle accelerates: Bank of Korea raised 2027 growth forecast to 4.1% from 2.9%, Poland and Kazakhstan rate decisions imminent. India cut reserve ratio maintenance to 90% from 99%, signaling liquidity support amid growth.",
+      "title": "Tech Sector Rout",
+      "text": "Nasdaq fell 10% in one week with Nvidia plunging 23% per Gulf Business. AI stock rout reflects repricing of growth expectations and raises cross-asset volatility. Watch Monday open for continued sentiment.",
+      "signal": "bearish"
+    },
+    {
+      "title": "Eurozone Inflation Risk",
+      "text": "Carbon pricing could add 0.2 percentage points to euro area inflation per CEO Magazyn; France already in recession at -0.2% QoQ per INSEE. ECB rate path and real yields under pressure across Europe.",
       "signal": "neutral"
-    },
-    {
-      "title": "PE Deployment Momentum",
-      "text": "US pest control sector records 66 announced deals in 2026 (46 PE-backed); Nordic bond market emerges as new debt source for private equity. Legal MSO and cross-border deal activity accelerating despite valuation discipline focus.",
-      "signal": "bullish"
     }
   ],
   "opportunityRadar": [
     {
-      "theme": "Spain Political Risk Premium",
+      "theme": "European bank credit risk premium",
       "direction": "up",
+      "conviction": "HIGH",
+      "relevance": 4
+    },
+    {
+      "theme": "Spain real estate volatility",
+      "direction": "down",
       "conviction": "HIGH",
       "relevance": 5
     },
     {
-      "theme": "Emerging Market Growth Rerating",
+      "theme": "Oil hedge on Strait of Hormuz shipping risk",
       "direction": "up",
       "conviction": "MEDIUM",
-      "relevance": 4
-    },
-    {
-      "theme": "Private Capital Debt Markets",
-      "direction": "up",
-      "conviction": "MEDIUM",
-      "relevance": 4
-    },
-    {
-      "theme": "Argentine LNG Project Capex",
-      "direction": "up",
-      "conviction": "SELECTIVE",
       "relevance": 3
     },
     {
-      "theme": "US Tariff Exposure (Ag, Tech)",
-      "direction": "down",
-      "conviction": "HIGH",
-      "relevance": 4
+      "theme": "Indonesia trade-linked assets post-EU deal",
+      "direction": "up",
+      "conviction": "MEDIUM",
+      "relevance": 3
     },
     {
-      "theme": "Copper Short Squeeze Reversal",
+      "theme": "Emerging market currency volatility (Iran, Brazil)",
       "direction": "up",
-      "conviction": "SELECTIVE",
-      "relevance": 2
+      "conviction": "HIGH",
+      "relevance": 3
     }
   ],
   "houseView": [
@@ -78,74 +72,74 @@
       "view": "CAUTIOUS",
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
-      "signal": "watch",
-      "change": "Sunday election introduces binary political outcome; housing crisis cited as dominant issue by multiple sources. Far-right entry would signal regulatory disruption; centrist or left-wing outcomes could force rental reform, affecting yield profiles."
+      "signal": "bearish",
+      "change": "Spanish snap election held Sunday with right-wing and far-right blocs potentially gaining ground amid housing crisis per AP News and DW; policy uncertainty on residential supply and affordability will likely weigh on Madrid property sentiment near term."
     },
     {
       "label": "European Credit & Financing",
       "view": "CAUTIOUS",
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
-      "signal": "neutral",
-      "change": "ECB Governing Council decisions and consumer expectations survey published; central bank tightening clock accelerating globally. No material ECB rate change signaled in headlines; Nordic private equity bond issuance offers relative value but subordinate to political tail risk in Spain."
+      "signal": "bearish",
+      "change": "France entered recession at -0.2% QoQ per INSEE; carbon pricing set to add 0.2pp to euro area inflation per CEO Magazyn; ECB faces conflicting mandates on growth and price stability, raising refinancing risk for leveraged corporates."
     },
     {
       "label": "Private Capital Deployment",
       "view": "SELECTIVE",
       "previousView": "SELECTIVE",
       "direction": "unchanged",
-      "signal": "bullish",
-      "change": "US pest control sector records 46 of 66 deals backed by PE; Nordic bond market emergence as new financing source expands deployment capacity. Legal MSO and cross-border M&A activity sustained; valuation discipline and patient capital frameworks reinforced."
+      "signal": "neutral",
+      "change": "AI disruption is prompting US law firms to delay PE deals per Financial Times; M&A freeze ongoing in Korea per Herald Kyongje; however, infrastructure plays in energy transition (offshore wind, uranium, power grid) retain selective appeal."
     },
     {
       "label": "Energy & Commodities",
       "view": "CONSTRUCTIVE",
       "previousView": "CONSTRUCTIVE",
       "direction": "unchanged",
-      "signal": "neutral",
-      "change": "Oil futures settled lower ahead of OPEC+ meeting; copper rallied most since January as short sellers retreated on US equity rebound. Argentina LNG project approval imminent per Reuters; wasted wind and solar power monetization theme emerging but nascent."
+      "signal": "bullish",
+      "change": "Oil prices rebound as Strait of Hormuz shipping risks persist per WSJ and ABC News; OPEC+ holds output steady amid Iran war and capacity disputes per Reuters; North Dakota crude output rising on high prices per EnergyNow; uranium consolidation advancing per OilPrice."
     },
     {
       "label": "Emerging Markets",
       "view": "CONSTRUCTIVE",
       "previousView": "CONSTRUCTIVE",
       "direction": "unchanged",
-      "signal": "bullish",
-      "change": "IMF lifted India growth forecast to 7%; Bank of Korea raised 2027 outlook to 4.1% from 2.9%. Bangladesh garment sector wage protests reflect cost-of-living pressure but not demand destruction; Mexico business confidence decline noted but isolated signal amid broader EM resilience."
+      "signal": "watch",
+      "change": "Iran rial hits record 3 million per dollar amid sanctions and inflation per Reuters; Brazil currency volatile on banker appointment per Latin Times; India Q2 GDP data expected Monday; Indonesia-EU trade deal signed per WSJ, lowering tariffs and catalyzing investment flows."
     },
     {
       "label": "Global Risk Appetite",
       "view": "CAUTIOUS",
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
-      "signal": "watch",
-      "change": "Spain election Sunday presents binary geopolitical tail; central bank tightening acceleration and US tariff uncertainty create cross-asset headwinds. Copper rebound and EM growth upgrades provide offsetting momentum, but constellation of events suggests elevated event risk through 1Q 2027."
+      "signal": "bearish",
+      "change": "Nasdaq rout (down 10% in one week, Nvidia -23%) per Gulf Business signals repricing of AI and growth; France recession and eurozone inflation pressure from carbon pricing add to cross-asset headwinds; geopolitical fractures (Iran, Taiwan, Strait of Hormuz) sustain caution."
     }
   ],
   "catalysts": [
     {
-      "time": "SUN 15:00 CET",
-      "title": "Spain General Election",
+      "time": "MON TBC",
+      "title": "Spain election results & coalition formation expectations",
       "impact": "HIGH"
     },
     {
-      "time": "TBC",
-      "title": "OPEC+ Policy Meeting",
+      "time": "MON TBC",
+      "title": "India Q2 GDP data release (expected ~8% headline growth per Indian Express)",
       "impact": "MEDIUM"
     },
     {
-      "time": "TBC",
-      "title": "Poland Central Bank Rate Decision",
+      "time": "MON TBC",
+      "title": "RBI MPC decision (inflation and growth outlook per DD News)",
       "impact": "MEDIUM"
     },
     {
-      "time": "TBC",
-      "title": "Kazakhstan Central Bank Rate Decision",
+      "time": "TUE TBC",
+      "title": "India Parliament special session on Lok Sabha seat expansion proposal",
       "impact": "LOW"
     }
   ],
-  "globalBriefing": "Spain's Sunday election introduces binary geopolitical tail with material consequences for eurozone fiscal alignment and Spanish real estate yields; far-right entry would trigger policy divergence and regulatory uncertainty. Simultaneously, emerging markets post resilient growth guidance (India 7%, Korea 4.1%) and central banks accelerate tightening cycles (Poland, Kazakhstan, global rate cycle), creating cross-asset headwinds balanced by EM credit attractiveness. Private equity deployment sustains momentum (US pest control 70% PE-backed, Nordic debt access expanding) while commodity volatility eases (copper short-squeeze reversal, OPEC+ meeting ahead); risk index moves modestly higher to 56 reflecting event concentration risk over 72 hours.",
-  "marketOpen": "Spain election binary outcome and OPEC+ policy meeting timing create headline risk; monitor Spanish polling closes Sunday 15:00 CET and energy markets' pre-meeting positioning; baseline: constructive sentiment on EM growth data offset by policy event risk.",
+  "globalBriefing": "Eurozone growth has stalled (France -0.2% per INSEE) while carbon pricing adds 20bps to inflation; Spain's election underway with far-right bloc gains raising fiscal and credit reform uncertainty; and Nasdaq volatility (down 10% in a week, Nvidia -23%) signals broad repricing of growth and AI expectations. Oil prices rebound on Strait of Hormuz shipping risks and OPEC+ output discipline, inflating energy costs for EM importers and eurozone economies. Emerging market currencies face pressure (Iran at 3M rials/USD, Brazil volatility), while EU-Indonesia trade deal and Korea state-fund capex provide selective offsets to risk sentiment. Cross-asset repricing hinges on whether eurozone recession deepens and whether geopolitical tensions sustain energy premium.",
+  "marketOpen": "Monitor Spanish election early results for coalition viability signals; watch Asia-Pacific equity futures for Nasdaq contagion; track euro and emerging market currency moves as geopolitical and growth concerns collide with energy cost pressures.",
   "categories": {
     "macro": {
       "label": "Macro & Central Banks",
@@ -153,57 +147,47 @@
       "description": "Central bank decisions, inflation prints, GDP, yield curves, and FX",
       "items": [
         {
-          "headline": "IMF lifts India's 2027 growth forecast to 7%, up from prior estimate, amid resilience despite 2026 shocks",
-          "summary": "India's growth acceleration to 7% per IMF reflects macroeconomic stability and policy credibility. Reserve Bank of India cut reserve ratio maintenance to 90% from 99%, signaling liquidity accommodation. Growth upgrade contrasts with Brazil and Mexico commodity headwinds.",
-          "source": "IMF, DD News, Reuters",
-          "relevance": "Direct bullish signal for EM allocations and INR-denominated debt; Indian FDI flows remain strong (Japan leads FDI flows to India per IMF).",
-          "signal": "bullish",
-          "impact": 4,
-          "conviction": "high",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Bank of Korea raises 2027 growth forecast to 4.1% from 2.9%; global central bank tightening cycle accelerates",
-          "summary": "BoK's growth revision upward signals Korean resilience and potential rate paths divergence from other G10 central banks. Macro desk reports global tightening clock accelerating, implying cumulative hiking cycles in Poland, Kazakhstan, and other CEE economies through 2027.",
-          "source": "Korea.net, 매일경제",
-          "relevance": "Korea's higher growth may justify policy patience; CEE rate decisions imminent (Poland, Kazakhstan) set tone for regional credit and FX volatility.",
-          "signal": "neutral",
+          "headline": "Carbon pricing could add 0.2 percentage points to euro area inflation",
+          "summary": "Per CEO Magazyn, EU carbon pricing mechanisms are forecast to contribute 20 basis points of additional inflationary pressure in the eurozone. This compounds existing price pressures and constrains ECB policy flexibility, particularly as France has already slipped into recession.",
+          "source": "CEO Magazyn",
+          "relevance": "Direct implication for eurozone real yields, ECB terminal rate estimates, and euro fixed income positioning.",
+          "signal": "bearish",
           "impact": 3,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "India central bank cuts reserve ratio maintenance from 99% to 90%; RBI liquidity accommodation underway",
-          "summary": "RBI's reduction of CRR by 900 basis points injects liquidity equivalent to estimated INR 1.1 trillion, supporting credit growth amid GDP expansion. Move telegraphs policy accommodation bias alongside 7% growth forecast.",
+          "headline": "Steady US job growth set to keep Fed's focus on inflation",
+          "summary": "Per Bloomberg, US labor market continues resilient, anchoring Federal Reserve attention on inflation dynamics rather than growth concerns. This suggests limited near-term rate-cut momentum and supports elevated US real rates.",
+          "source": "Bloomberg.com",
+          "relevance": "Shapes Fed policy trajectory and USD carry dynamics; affects cross-asset capital allocation between US and EM assets.",
+          "signal": "neutral",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Iran rial hits record low near 3 million per dollar as inflation and sanctions bite",
+          "summary": "Per Reuters, Iranian currency has depreciated to a new record level amid rising inflation and international sanctions. Currency collapse reflects capital flight and currency-printing by Iranian authorities to plug fiscal deficits.",
           "source": "Reuters",
-          "relevance": "Signals shift to accommodative stance; supports equity and credit appetite in India-focused portfolios; reduces carry-trade hedging costs.",
-          "signal": "bullish",
-          "impact": 3,
+          "relevance": "Signal of emerging market currency instability and capital outflow pressure; raises systemic risk in MENA asset classes and highlights sanction transmission mechanisms.",
+          "signal": "bearish",
+          "impact": 2,
           "conviction": "high",
           "horizon": "0-1M"
         },
         {
-          "headline": "ECB Governing Council issues decisions on interest rates and other policy measures; Consumer Expectations Survey results published for October 2026",
-          "summary": "ECB published routine decisions on rates (no rate change signaled in headlines) and released consumer inflation expectations data. No headline shock; inflation expectations remain anchored per ECB consumer survey framework.",
-          "source": "ECB Press Releases",
-          "relevance": "Baseline ECB stance unchanged; consumer expectations data supports view of price stability anchoring, reducing near-term disinflation shock risk.",
-          "signal": "neutral",
+          "headline": "Korea raises growth forecast to 4.1%, but chip reliance poses risks",
+          "summary": "Per Chosunbiz citing IMF/World Bank, South Korea upgraded its 2026 growth forecast to 4.1% but flagged structural vulnerability to semiconductor sector concentration. Tech sector volatility and geopolitical chip supply risks remain material.",
+          "source": "Chosunbiz",
+          "relevance": "Korea exposure implications for tech-heavy portfolios; semiconductor supply-chain risks affect European and global industrial policy positioning.",
+          "signal": "watch",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Paraguay ex-minister arrested in latest bank failure fallout; regional credit risk resurfacing in LatAm periphery",
-          "summary": "Arrest follows banking sector turmoil in Paraguay, echoing regional credit stress seen in 2024–2025. Isolated case but signals institutional fragility in smaller LatAm economies amid global rate cycle.",
-          "source": "Edition.mv, IMF",
-          "relevance": "Tail risk for emerging market credit allocations in fragile sovereigns; supports wider EM credit spreads and currency depreciation pressure in Paraguay.",
-          "signal": "bearish",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If EM growth rerating (India 7%, Korea 4.1%) holds while global central banks tighten, EM credit and equity may benefit from policy accommodation divergence, but Poland/Kazakhstan rate decisions will test CEE spread defensibility.",
+      "keyTakeaway": "If eurozone inflation remains sticky despite recession, ECB will stay higher-for-longer, widening real yield spreads with EM and compressed equities valuations across Europe.",
       "rawCount": 10
     },
     "geopolitics": {
@@ -212,57 +196,47 @@
       "description": "Conflicts, alliances, sanctions, and power shifts",
       "items": [
         {
-          "headline": "Spain holds general election on Sunday; far-right Vox could enter government for first time since Franco era",
-          "summary": "Spanish voters go to polls Sunday amid housing crisis and migration dominance; CBS News and DW confirm far-right could reach coalition arithmetic for first time in post-Franco period. Pedro Sánchez seeks to defy polling; multiple sources note policy divergence between PM and rivals.",
-          "source": "CBS News, DW.com, WSJ, Facebook",
-          "relevance": "Binary event with significant impact on Spanish fiscal policy, housing regulation, labor market, and EU coordination. Far-right entry would likely trigger re-pricing of Spanish government bonds, real estate valuations, and policy credibility.",
-          "signal": "watch",
-          "impact": 5,
+          "headline": "Spain holds snap election on Sunday dominated by housing issues and potential far-right gains",
+          "summary": "Per AP News, DW, and NYT, Spanish voters went to polls 29 November focused on housing affordability and immigration. Right-wing and far-right blocs (Partido Popular, Vox) positioned to gain ground, raising policy uncertainty on fiscal, housing, and labor issues.",
+          "source": "AP News, DW, NYT, Euronews, Al Jazeera",
+          "relevance": "Spanish political fragmentation threatens coalition stability and credit reform timeline; affects Spain real estate valuations and sovereign spread dynamics.",
+          "signal": "bearish",
+          "impact": 4,
           "conviction": "high",
           "horizon": "0-1M"
         },
         {
-          "headline": "Afghanistan explosion at explosives depot kills 10 students, injures over 100; interior ministry attributes to carelessness",
-          "summary": "Blast at weapons storage facility in Afghanistan caused casualties among students; interior ministry statement cites negligence rather than external attack. Localized security incident.",
-          "source": "BBC World",
-          "relevance": "Afghanistan security backdrop remains volatile; no direct capital allocation impact unless broader regional instability emerges.",
-          "signal": "neutral",
-          "impact": 1,
-          "conviction": "low",
+          "headline": "France slips into recession: economy contracted 0.2% per INSEE",
+          "summary": "Per Al Jazeera citing INSEE, French GDP contracted 0.2% in latest quarter, marking technical recession entry. Soft economic backdrop compounds uncertainty ahead of potential snap elections and ECB policy constraints.",
+          "source": "Al Jazeera / INSEE",
+          "relevance": "Eurozone growth momentum falters; raises credit risk for French financials and corporates; pressures ECB rate-cut expectations.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "high",
           "horizon": "1-3M"
         },
         {
-          "headline": "Taiwan opposition party wins re-election in Taipei mayoral race; local elections reflect voter preferences ahead of 2028 presidential cycle",
-          "summary": "Taiwan voters cast ballots for mayors and local officials; opposition party retained Taipei mayoralty. Result signals electoral dynamics but no constitutional policy shift.",
-          "source": "Al Jazeera",
-          "relevance": "Taiwan political stability reinforced; no material change to cross-strait risk or FDI flows to Taiwan.",
-          "signal": "neutral",
-          "impact": 1,
-          "conviction": "low",
-          "horizon": "3-6M"
+          "headline": "Strait of Hormuz shipping risks drive oil price rebound; Iran war, geopolitical tensions persist",
+          "summary": "Per ABC News and WSJ, shipping disruptions in the Strait of Hormuz linked to Iran war have supported oil prices. OPEC+ holds output steady amid Iran war and capacity disputes (Reuters), signaling supply inelasticity in a rising-tension environment.",
+          "source": "ABC News, WSJ, Reuters",
+          "relevance": "Energy inflation pass-through risk for eurozone and EM importers; oil hedge valuations increase; implications for real yields and cost-push inflation.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "high",
+          "horizon": "1-3M"
         },
         {
-          "headline": "Argentina's bid to block Falkland Islands oil drilling rejected; UK-Israeli JV to proceed with exploration",
-          "summary": "Joint venture of UK and Israeli companies to explore oil and gas in Falkland Islands; Argentina's sovereignty claim and objection rejected. Exploration framework proceeds.",
+          "headline": "Taiwan's opposition holds Taipei mayoralty; ruling DPP retains strongholds",
+          "summary": "Per BBC World, opposition Kuomintang retained Taipei mayor in Saturday local elections, but ruling DPP (viewed by Beijing as separatist) won in other considered strongholds. Result signals mixed political support but no clear pro-unification mandate.",
           "source": "BBC World",
-          "relevance": "Argentina-UK tensions persist but do not alter capital flows; JV structure indicates interest by Israeli capital in Atlantic energy plays.",
+          "relevance": "Taiwan political stability appears intact; reduces acute cross-strait escalation risk in near term but China policy uncertainty persists.",
           "signal": "neutral",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "6-12M"
-        },
-        {
-          "headline": "Two staff killed in Israeli strike on Gaza medical clinic; MSF reports civilian harm, WHO condemns, Israeli military states Hamas targeting",
-          "summary": "Israeli military operation on Gaza clinic result in reported civilian casualties; MSF and WHO statement critical; Israeli military affirms operational targeting. Ongoing conflict dynamics.",
-          "source": "BBC World, WHO, MSF",
-          "relevance": "Continuation of Israel-Gaza conflict; humanitarian and reputational risk to multinational portfolios and sovereign ratings, but no immediate capital market repricing beyond prior trajectory.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "Spain election Sunday is the dominant geopolitical catalyst this cycle; far-right entry would trigger repricing across Spanish sovereign debt, real estate, and policy risk premia, with spillover to wider eurozone political risk.",
+      "keyTakeaway": "If Spain's right-wing coalition fails to govern and France deepens recession, eurozone policy fragmentation will widen credit spreads and constrain institutional capital allocation to peripheral European assets.",
       "rawCount": 10
     },
     "fdi": {
@@ -271,67 +245,37 @@
       "description": "Cross-border investments, sovereign wealth, and capital movements",
       "items": [
         {
-          "headline": "Eni bets on Latin American growth with Argentina LNG project approval imminent; major capex deployment to liquefied gas sector",
-          "summary": "Eni's Argentina LNG project nearing final investment decision (FID) according to Reuters. Project targets South American liquefaction capacity and export infrastructure. Capex scale implies multi-year deployment phase.",
-          "source": "Reuters",
-          "relevance": "Direct proxy for European energy capital deployment to LatAm; signals confidence in Argentina macroeconomic stabilization and energy commodity outlook. Capex cycle could attract co-investors and project finance.",
-          "signal": "bullish",
-          "impact": 4,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Kenya Airways seeks $1.5 billion investment as airline profitability slumps on high fuel costs; African aviation sector under capex pressure",
-          "summary": "Kenya Airways, Sub-Saharan Africa's largest airline by market cap, requires $1.5B to stabilize operations amid elevated fuel expenses eroding margins. Reflects broader aviation sector capital constraints.",
-          "source": "Reuters",
-          "relevance": "Signal of re-opening infrastructure gaps in African transport; opportunity for patient infrastructure capital but near-term distress indicates valuation compression.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Planet One to invest $933 million in Senegalese iron ore project; mining investment in West African commodity play",
-          "summary": "Planet One allocates $933M capex to Senegal-based iron ore mining development. Reflects investor appetite for African hard assets and commodity infrastructure.",
-          "source": "Reuters",
-          "relevance": "Direct FDI into African commodity sector; supports thesis of re-globalization of resource extraction and processing outside China-dominated supply chains.",
-          "signal": "bullish",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "China cabinet calls for greater role by 'national team' investors to steady sinking markets; state-directed capital deployment to prop asset prices",
-          "summary": "Chinese government signals shift toward state-owned enterprise (SOE) capital deployment to support equity and credit markets. Reuters reports cabinet directing national team investors to stabilize valuations.",
-          "source": "Reuters",
-          "relevance": "Signals capital controls and state intervention to manage market volatility; reduces private-sector FDI transparency and increases bilateral political risk.",
+          "headline": "AI stock rout sends Nasdaq tumbling 10% in one week; Nvidia plunges 23%",
+          "summary": "Per Gulf Business, Nasdaq fell 10% in one week with Nvidia down 23%, reflecting broad repricing of AI growth expectations and profitability concerns. Sector rotation and momentum unwind hitting tech-heavy portfolios.",
+          "source": "Gulf Business",
+          "relevance": "Signals global risk-off mood and repricing of venture/growth capital; affects cross-asset sentiment and emerging market carry flows.",
           "signal": "bearish",
-          "impact": 3,
+          "impact": 4,
+          "conviction": "high",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "South Korea's National Growth Fund to put $1.6B into Hyundai's Saemangeum AI project; $3.2B for Korean Air, Doosan",
+          "summary": "Per BigGo Finance citing Korea's state fund, government allocates capital to AI and industrial champions despite tech sector volatility. Policy commitment to growth infrastructure remains intact even amid near-term tech drawdown.",
+          "source": "BigGo Finance",
+          "relevance": "Public capital deployment into Asia tech/infrastructure continues; government backstop supports orderly deleveraging rather than panic; relevant for Korea fixed income and equity exposure.",
+          "signal": "bullish",
+          "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Danantara Investment plans US$6.64 billion in new debt for 2027 expansion; Indonesian conglomerate's leverage cycle continues",
-          "summary": "Danantara Investment (Indonesia) issues guidance for $6.64B debt raise to fund 2027 capex and expansion. Signals Indonesia's leverage-financed growth model.",
+          "headline": "Danantara Investment plans US$6.64B in new debt to fund 2027 expansion",
+          "summary": "Per Indonesia Business Post, Indonesian conglomerate Danantara plans large-scale debt issuance for 2027 capex. Reflects capital-raising appetite in EM but also refinancing risk if credit spreads widen.",
           "source": "Indonesia Business Post",
-          "relevance": "Indicator of emerging market refinancing risk and debt-driven growth sustainability; rising IDR funding costs if rates remain elevated.",
+          "relevance": "Indonesian credit market bellwether; refinancing risk if global rates or spreads move; complements EU-Indonesia trade deal momentum.",
           "signal": "watch",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Natixis IM reportedly weighs sale of AEW Capital Management; $40B North American commercial real estate AUM under review",
-          "summary": "Bisnow reports Natixis considering divestiture of AEW Capital, which manages $40B of North American CRE and raised largest fund recently. Reflects portfolio optimization by European asset manager.",
-          "source": "Bisnow",
-          "relevance": "Potential re-rating of US CRE exposure; buyer universe likely includes Asia-based SWFs and North American PE; signals confidence in NAM property recovery.",
-          "signal": "neutral",
           "impact": 2,
           "conviction": "low",
           "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If Argentina LNG achieves FID and Eni capex flows as expected, European energy capital deployment to LatAm accelerates; counter-offset by China state intervention, rising EM leverage (Danantara), and aviation sector distress (Kenya Airways).",
+      "keyTakeaway": "If Nasdaq volatility persists and credit spreads widen, EM sovereigns and corporates will face higher refinancing costs, forcing asset-sale pressure and capital flight from smaller emerging markets.",
       "rawCount": 10
     },
     "critical-minerals": {
@@ -340,57 +284,47 @@
       "description": "Oil, gas, metals, supply chains, and energy security",
       "items": [
         {
-          "headline": "Copper price jumps most since January as short sellers retreat; US equity rebound lifts sentiment, margin calls force buybacks",
-          "summary": "Copper futures rallied sharply as traders covering short positions amid equities recovery. Reuters reports short-seller squeeze and sentiment reversal. Magnitude of move described as largest since January 2026.",
-          "source": "Mining.com, Reuters",
-          "relevance": "Signal of liquidity conditions easing and risk-off reversal; copper price strength supports inflation expectations and economic resilience narratives. Reversal of technical bearish signals.",
+          "headline": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+          "summary": "Per Reuters, OPEC+ maintained production targets despite Iran conflict and internal capacity disagreements. Supply inelasticity suggests prices remain supported by geopolitical premium and limited spare capacity.",
+          "source": "Reuters",
+          "relevance": "Oil prices remain sticky on supply floor; inflation pass-through risk for eurozone and EM; supports energy sector equity valuations and raises cost of capital for energy importers.",
           "signal": "bullish",
           "impact": 3,
-          "conviction": "medium",
-          "horizon": "0-1M"
+          "conviction": "high",
+          "horizon": "1-3M"
         },
         {
-          "headline": "Oil futures settle lower ahead of OPEC+ policy meeting; market awaits production and pricing guidance",
-          "summary": "WTI/Brent crude settled down as traders position ahead of OPEC+ meeting. WSJ reports typical pre-meeting consolidation. No headline shock or surprise production announcement.",
-          "source": "WSJ",
-          "relevance": "OPEC+ meeting timing creates headline risk; baseline crude trajectory neutral pending outcome. Volatility likely at meeting outcome.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "0-1M"
+          "headline": "Oil prices rebound as shipping risks persist; Strait of Hormuz unrest drives prices higher",
+          "summary": "Per WSJ and ABC News, oil rebounds on sustained Strait of Hormuz risks linked to Iran tensions. 20% of global petroleum transit passes through the strait; disruption premium now embedded in prices.",
+          "source": "WSJ, ABC News",
+          "relevance": "Structural energy price support; real yields and inflation expectations repriced higher; benefits energy producers and penalizes energy importers (eurozone, Asia).",
+          "signal": "bullish",
+          "impact": 3,
+          "conviction": "high",
+          "horizon": "1-3M"
         },
         {
-          "headline": "Wasted wind and solar power could run factories and data centers; renewable curtailment monetization theme emerging",
-          "summary": "OilPrice.com reports that expanding variable renewable energy (VRE) capacity produces excess output that is being curtailed or wasted. Infrastructure to capture and deploy wasted clean energy remains underdeveloped.",
+          "headline": "U.S. builds just 10% of power lines needed to meet demand; grid bottleneck risks underinvestment",
+          "summary": "Per OilPrice.com, US power transmission infrastructure fails to keep pace with surging electricity demand from AI, data centers, and electrification. Grid buildout constraint limits growth in clean energy transition.",
           "source": "OilPrice.com",
-          "relevance": "Long-term capex opportunity in energy storage, grid modernization, and industrial electrification. Near-term: signals oversupply in certain markets and curtailment risk.",
+          "relevance": "Infrastructure capex opportunity in power transmission and grid modernization; raises structural energy costs for US industrial and AI sectors; implications for EM energy exporters.",
           "signal": "watch",
           "impact": 2,
-          "conviction": "low",
+          "conviction": "medium",
           "horizon": "3-6M"
         },
         {
-          "headline": "Barrick Gold gives mine managers more responsibility for production targeting; investor confidence recovery after missed forecasts",
-          "summary": "Mining.com reports Barrick has re-delegated production target-setting to site managers, reversing centralized forecasting that resulted in repeated misses. Organizational change to restore credibility.",
-          "source": "Mining.com",
-          "relevance": "Signal of operational governance improvement and cost discipline restoration in gold sector. Supports long-dated bullion thesis.",
+          "headline": "Energy Fuels shelves rare earths to run million-pound uranium campaign; US nuclear fuel independence advance",
+          "summary": "Per OilPrice.com, largest US conventional uranium mill shifts focus from rare earths to uranium, advancing US nuclear fuel independence goal. Reflects reshoring of critical mineral supply and strategic energy autonomy.",
+          "source": "OilPrice.com",
+          "relevance": "US energy security strategy; uranium supply tightening and price support; implications for nuclear utility valuations and energy transition capex allocation.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Entrée Resources and Mongolia target March 31 for Oyu Tolgoi deal; Mongolian state stake deliberation ongoing",
-          "summary": "Mining.com reports Entrée and Mongolia government targeting March 31 deadline for resolution of Shivee Tolgoi/Javkhlant licensing and state stake (up to 34%) in Entrée LLC subsidiary. Deal remains contingent.",
-          "source": "Mining.com",
-          "relevance": "Major Mongolia copper/gold project (Oyu Tolgoi) governance remains uncertain; state stake deferral creates overhang for Entrée equity and project capex timing.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "6-12M"
         }
       ],
-      "keyTakeaway": "Copper short-squeeze reversal supports cyclical commodity thesis if US equities hold; OPEC+ meeting this week poses near-term tail risk; wasted renewables theme is capex opportunity but multi-year cycle.",
+      "keyTakeaway": "If geopolitical tensions sustain Strait of Hormuz premium and US power grid constraints persist, oil and uranium prices remain supported while energy inflation pressures eurozone credit and EM current accounts.",
       "rawCount": 10
     },
     "real-estate": {
@@ -399,47 +333,37 @@
       "description": "Institutional RE, infrastructure projects, and market trends",
       "items": [
         {
-          "headline": "Spain's housing crisis dominates election discourse alongside migration; rental market dysfunction and affordability crisis central to Sunday vote",
-          "summary": "WSJ, DW, and Facebook sources confirm housing shortage, rental availability collapse, and affordability crisis as top-tier Spanish political issue. Election rhetoric centers on housing supply, tenant protections, and speculation controls. No homes to rent dynamics intensify.",
-          "source": "WSJ, DW, Facebook, CBS News",
-          "relevance": "Spanish real estate policy outcome binary; far-right entry likely triggers rental market regulation; centrist/left outcomes accelerate supply-side interventions. Direct re-pricing event for Spanish commercial and residential yields.",
-          "signal": "watch",
+          "headline": "Spain holds snap election dominated by housing issues and far-right gains; policy uncertainty on residential supply",
+          "summary": "Per AP News, Spaniards voted 29 November amid housing affordability crisis; right-wing and far-right blocs positioned to gain seats, raising uncertainty on fiscal policy, housing supply interventions, and rental regulation. Potential coalition instability threatens reform continuity.",
+          "source": "AP News, DW, NYT, Euronews, Al Jazeera",
+          "relevance": "Direct repricing risk for Spanish residential real estate valuations and REITs; policy flip risk on rent controls and social housing; affects Madrid property market sentiment and transaction flow.",
+          "signal": "bearish",
           "impact": 4,
           "conviction": "high",
           "horizon": "0-1M"
         },
         {
-          "headline": "Beijing North Star announces proposed commercial real estate REIT spin-off; Chinese CRE sector divestitures underway",
-          "summary": "Globe and Mail reports Beijing North Star proposing REIT separation of commercial real estate assets. Reflects broader China CRE sector deleveraging and portfolio optimization.",
-          "source": "The Globe and Mail",
-          "relevance": "Signal of China CRE distress and state-led asset restructuring. REIT spin-off may attract SWF buyers but signals underlying stress in office/retail sectors.",
-          "signal": "bearish",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Japan Sankei REIT confirms no withdrawal notice after KKR reportedly drops takeover bid; Japan CRE valuation compression",
-          "summary": "Mingtiandi reports KKR's exit from Sankei REIT acquisition attempt; REIT confirms no withdrawal follow-up. Signals buyer hesitation on Japan CRE valuations despite low rates.",
-          "source": "Mingtiandi",
-          "relevance": "Japan REIT sector valuations remain compressed; large PE buyer retreat signals caution on Japan CRE yield sustainability.",
-          "signal": "bearish",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Dentons advises Pathfinder Clean Energy on UK solar and battery storage portfolio financing; renewables infrastructure capex steady",
-          "summary": "Dentons legal advisory on Pathfinder Clean Energy UK solar/battery financing indicates active debt capital markets for energy transition infrastructure. Financing continues despite rate volatility.",
-          "source": "Dentons",
-          "relevance": "Signal of UK renewable infrastructure financing appetite; supports long-duration infrastructure equity and debt positioning.",
+          "headline": "New York allocates $228 million to offshore wind port infrastructure; long-term energy transition capex",
+          "summary": "Per OilPrice.com, New York State commits $228M to port upgrades supporting offshore wind development. Reflects state-level commitment to renewable energy infrastructure and energy transition capex.",
+          "source": "OilPrice.com",
+          "relevance": "Infrastructure investment thesis in US Northeast; supports maritime and industrial real estate valuations; long-duration capex allocation relevant for infrastructure-linked bonds and equities.",
           "signal": "bullish",
           "impact": 1,
           "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "6-12M"
+        },
+        {
+          "headline": "South Korea's National Growth Fund commits $1.6B to Hyundai Saemangeburg AI project, $3.2B for Korean Air, Doosan",
+          "summary": "Per BigGo Finance, Korean state fund allocates to AI/tech and industrial champions, including transportation infrastructure and industrial real estate. Reflects government support for asset-backed development.",
+          "source": "BigGo Finance",
+          "relevance": "Korea industrial and commercial real estate demand drivers; state-backed capex supports asset valuations and reduces refinancing risk for Korean REITs and infrastructure.",
+          "signal": "bullish",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "Spain election Sunday creates binary outcome for CRE yields and rental policy; far-right entry signals regulatory tightening and yield compression, while China and Japan CRE sector divestitures indicate sector-wide deleveraging pressure.",
+      "keyTakeaway": "If Spain's post-election coalition fails to deliver housing supply reforms and rent-control clarity, Madrid residential real estate faces valuation repricing and transaction volume contraction in 2027.",
       "rawCount": 10
     },
     "ma-growth": {
@@ -448,58 +372,38 @@
       "description": "Deal flow, PE/VC activity, and corporate transactions",
       "items": [
         {
-          "headline": "US pest control sector records 66 announced deals in 2026, 46 backed by private equity; consolidation accelerating in fragmented industry",
-          "summary": "Schryver & Co. reports 66 total announced deals in US pest control, with PE sponsors backing 46 (70% of total). Trend reflects PE appetite for recurring-revenue, niche services with roll-up thesis.",
-          "source": "Dealroom",
-          "relevance": "Direct proxy for PE deployment velocity in defensive, recurring-revenue niches. Pest control consolidation signals PE confidence in economic resilience and pricing power.",
-          "signal": "bullish",
-          "impact": 3,
-          "conviction": "high",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Private equity firms access Nordic bond market as new financing source; PE debt capital structure diversification underway",
-          "summary": "WSJ reports PE sponsors increasingly tapping Nordic fixed-income markets for acquisition financing, reducing reliance on US and European syndicated loan markets. Signals debt availability and cross-border capital flows.",
-          "source": "WSJ",
-          "relevance": "Expansion of PE debt sourcing reduces cost of capital and increases deal velocity. Nordic market entry signals confidence in stable, transparent financing jurisdictions.",
-          "signal": "bullish",
-          "impact": 3,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Sheppard launches legal managed services organization (MSO) backed by PE interest; professional services M&A accelerating",
-          "summary": "Daily Journal reports Sheppard law firm launches PE-backed MSO model; broader trend of PE interest in legal services consolidation and back-office outsourcing acceleration.",
-          "source": "Daily Journal",
-          "relevance": "PE appetite for professional services asset classes expanding beyond traditional LBOs; signals shift to business-services roll-ups and software-enabled platforms.",
-          "signal": "bullish",
+          "headline": "AI disruption prompts US law firms to delay private equity deals",
+          "summary": "Per Financial Times, uncertainty over AI impact on firm profitability and deal economics is causing PE sponsors to postpone M&A closings and negotiations. Reflects broad repricing of growth assumptions and valuation hurdles.",
+          "source": "Financial Times",
+          "relevance": "PE deal flow and exit timing volatility; reduces momentum for leveraged buyouts; affects secondary market valuations and sponsor-backed capital deployment capacity.",
+          "signal": "bearish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Uber secures 87.13% of Delivery Hero shares in public takeover bid; large-cap cross-border M&A proceeding",
-          "summary": "TradingView reports Uber achieving 87.13% acceptance in Delivery Hero takeover, clearing threshold for compulsory acquisition. Transaction in final phases.",
-          "source": "TradingView",
-          "relevance": "Major cross-border tech/logistics M&A reaching close; signals continued large-cap PE/corporate consolidation in delivery/e-commerce verticals.",
+          "headline": "O'Reilly wants to buy NAPA Auto Parts, creating aftermarket automotive giant",
+          "summary": "Per Motor1.com, O'Reilly Automotive advances acquisition offer for NAPA, aiming to consolidate fragmented aftermarket parts supply. Deal signals sector consolidation and valuation support for automotive suppliers.",
+          "source": "Motor1.com",
+          "relevance": "Automotive supply-chain consolidation plays; relevant for strategic M&A and sponsor-backed roll-ups; valuation comparables for aftermarket services.",
           "signal": "neutral",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "0-1M"
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "1-3M"
         },
         {
-          "headline": "Q-Line Biotech closes $3M buyout of Heidelco Medicore; smaller biotech M&A proceeding at lower valuations",
-          "summary": "Dealroom reports Q-Line Biotech acquisition of Heidelco Medicore closed at $3M valuation. Signals mid-market biotech consolidation and distressed-asset pricing.",
-          "source": "Dealroom",
-          "relevance": "Biotech sector consolidation at lower valuations; signals compressed funding environment and roll-up opportunities for strategic buyers.",
-          "signal": "watch",
+          "headline": "From seaweed to wedding halls: UCK Partners diversifies amid M&A freeze",
+          "summary": "Per Herald Kyongje, Korean PE shop UCK Partners pivots from core deal strategy to diversify portfolio holdings amid macro M&A slowdown. Reflects reduced exit liquidity and sponsor appetite to hold assets longer.",
+          "source": "Herald Kyongje (헤럴드경제)",
+          "relevance": "Korea PE market liquidity constraints; signals reduced sponsor returns and extended hold periods; affects secondary market pricing and LP distributions.",
+          "signal": "bearish",
           "impact": 1,
           "conviction": "low",
           "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If US pest control consolidation (70% PE-backed) and Nordic debt access sustain through 1Q 2027, PE deployment velocity remains elevated despite Europe rate uncertainty; legal MSO and biotech roll-ups signal diversification into services and life-sciences niches.",
-      "rawCount": 10
+      "keyTakeaway": "If AI-driven deal delays persist and exit markets remain illiquid, PE J-curves will flatten and sponsor-backed capital deployment will slow, pressuring 2027 vintage returns and LP allocations.",
+      "rawCount": 8
     },
     "emerging-markets": {
       "label": "Emerging Markets",
@@ -507,57 +411,47 @@
       "description": "Frontier opportunities, risk signals, and market access",
       "items": [
         {
-          "headline": "IMF lifts India's growth forecast to 7%, signaling macroeconomic resilience and demand momentum amid 2026 shocks",
-          "summary": "IMF announces India 2027 growth forecast upgraded to 7%, per DD News report. Reflects confidence in inflation control, policy credibility, and investment momentum. Contrasts with Brazil and Mexico commodity headwinds.",
-          "source": "IMF, DD News",
-          "relevance": "Direct bullish signal for India-focused equity and debt capital allocation; supports INR stability and FDI inflows (Japan remains largest FDI source per IMF).",
-          "signal": "bullish",
-          "impact": 4,
+          "headline": "Iran's currency hits grim new milestone of 3 million rials to the dollar; inflation and sanctions bite",
+          "summary": "Per Reuters and Al Jazeera, Iranian rial has collapsed to record 3 million per dollar as authorities print money to cover budget deficits amid international sanctions. Capital flight and currency depreciation signal systemic economic distress.",
+          "source": "Reuters, Al Jazeera",
+          "relevance": "Iran macro instability; currency crisis risk spreads to regional assets and trade partners; implications for MENA geopolitical risk and sanction transmission mechanisms.",
+          "signal": "bearish",
+          "impact": 2,
           "conviction": "high",
-          "horizon": "1-3M"
+          "horizon": "0-1M"
         },
         {
-          "headline": "India SEBI weighs exchange platform for pre-IPO share trading; capital markets infrastructure expansion underway",
-          "summary": "Bloomberg reports India's Securities and Exchange Board (SEBI) exploring pre-IPO exchange framework to formalize secondary trading in unlisted equities. Addresses liquidity gap in venture/growth-stage asset class.",
-          "source": "Bloomberg",
-          "relevance": "Signals regulatory support for private capital recycling and venture exit optionality in India. Supports PE/VC positioning and attracts cross-border growth-stage capital.",
-          "signal": "bullish",
+          "headline": "The 'Trabuco Effect': Brazil's biggest dollar drop since 2008 triggered by one banker appointment",
+          "summary": "Per Latin Times, Brazilian currency experienced sharp volatility following a central bank official appointment, reflecting market sensitivity to policy signaling and capital flow reversals. Suggests EM currency vulnerability to surprise policy shifts.",
+          "source": "Latin Times",
+          "relevance": "Brazil EM risk asset repricing; FX volatility affects hedging costs and cross-border capital flows; signals reduced policy credibility and institutional investor confidence.",
+          "signal": "bearish",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "3-6M"
+          "horizon": "0-1M"
         },
         {
-          "headline": "INA (Indonesia Wealth Fund) assets under management nearly double to Rp149.1 trillion; emerging-market SWF capacity expansion",
-          "summary": "Indonesia Business Post reports INA AUM growth to Rp149.1 trillion (approximately USD 9.3B at current rates). Reflects accumulation and capital deployment in Indonesian asset classes.",
-          "source": "Indonesia Business Post",
-          "relevance": "Signal of sovereign wealth fund deployment capacity in EM infrastructure and equity; supports visibility for cross-border capital flows into Indonesia.",
+          "headline": "India to increase Lok Sabha seats by 50 percent; Parliament holds special session November 30",
+          "summary": "Per Al Jazeera, Indian Parliament convenes special session 30 November to discuss government proposal to expand Lok Sabha by 50%. Constitutional change signals political realignment and potential policy shifts.",
+          "source": "Al Jazeera",
+          "relevance": "India political and institutional risk; affects sovereign credit and equity market sentiment; potential for policy surprises on fiscal and industrial policy.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "EU inks trade deal with Indonesia to cut tariffs, catalyze investment",
+          "summary": "Per WSJ, European Union and Indonesia sign trade agreement reducing tariffs and removing barriers to FDI. Deal creates framework for increased capital flows and supply-chain integration.",
+          "source": "WSJ",
+          "relevance": "Indonesia EM asset class tailwind; tariff reduction supports Indonesian exporters and attracts FDI; complements Chinese and regional trade dynamics.",
           "signal": "bullish",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Bangladesh garment workers protest wages despite police crackdown; labor cost pressures in lower-income EM apparel sector",
-          "summary": "Asia Times reports Bangladeshi garment workers rejecting government-approved minimum wage increase, citing inadequacy versus cost-of-living inflation. Police response noted. Protests ongoing.",
-          "source": "Asia Times",
-          "relevance": "Signal of wage-inflation pressure in Bangladesh manufacturing and social stability risks. May support nearshoring or Vietnam/India apparel supply-chain substitution.",
-          "signal": "bearish",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Mexico business confidence falls as investment caution grows; North American emerging market sentiment deteriorating",
-          "summary": "Mexico Business News reports declining business confidence and investment hesitation. Signals macro uncertainty ahead of 2027 and trade policy shifts.",
-          "source": "Mexico Business News",
-          "relevance": "Direct headwind for Mexico equity and credit allocations; signals capital repatriation risk if US tariff uncertainty persists.",
-          "signal": "bearish",
-          "impact": 3,
           "conviction": "medium",
           "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If India's 7% growth and SEBI pre-IPO framework deliver, India emerges as tier-1 EM allocation; Mexico confidence decline and Bangladesh labor pressure offset by Indonesia SWF capex, but regional divergence widens.",
+      "keyTakeaway": "If Iran and Brazil currency instability spreads to broader EM contagion and India's constitutional expansion creates political uncertainty, capital flight to USD and EM credit spreads will widen materially.",
       "rawCount": 10
     },
     "trade-policy": {
@@ -566,57 +460,47 @@
       "description": "Tariffs, sanctions, export controls, and economic statecraft",
       "items": [
         {
-          "headline": "Trump administration's new tariffs create uncertainty for US farmers; agricultural trade outlook pressured ahead of 2027 planting season",
-          "summary": "AgroLatam reports Trump's tariff announcements generating farmer caution on input costs, export market access, and input financing. Tariff structure details awaited for 2027 crop season impact.",
-          "source": "AgroLatam",
-          "relevance": "Direct headwind for US agricultural sector profitability and LatAm trade flows. Tariff uncertainty raises hedging costs and reduces investment visibility for agribusiness.",
+          "headline": "Trump slaps additional 50% tariff on certain Canadian goods",
+          "summary": "Per ABC News, Trump administration imposes additional 50% tariff on selected Canadian products, escalating trade tensions with neighbor. Reflects protectionist posture ahead of term and raises near-shoring incentives.",
+          "source": "ABC News",
+          "relevance": "North American trade friction; affects cross-border supply chains and input costs for US manufacturers; supports domestic producer valuations but raises inflation pass-through risk.",
           "signal": "bearish",
-          "impact": 4,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "EU inks trade deal with Indonesia to cut tariffs, catalyze investment; bilateral trade expansion and FDI inflows",
-          "summary": "WSJ reports EU-Indonesia trade agreement reducing tariff barriers and creating framework for increased investment flows. Bilateral framework addresses supply-chain diversification.",
-          "source": "WSJ",
-          "relevance": "Positive signal for Indonesia FDI and trade competitiveness; offsets China trade frictions and supports EU supply-chain de-risking from China.",
-          "signal": "bullish",
           "impact": 3,
-          "conviction": "medium",
-          "horizon": "1-3M"
+          "conviction": "high",
+          "horizon": "0-1M"
         },
         {
-          "headline": "Despite trade deficits, Canada, Philippines, Venezuela, Israel avoid Trump's Section 301 tariffs; selective tariff application strategy",
-          "summary": "Forbes reports Trump administration's Section 301 tariff list excludes Canada, Philippines, Venezuela, and Israel despite varying trade dynamics. Signals political and strategic selectivity in tariff deployment.",
-          "source": "Forbes",
-          "relevance": "Geographic carve-outs signal bilateral negotiation opportunities; reduces blanket tariff risk for selected countries but increases bilateral deal uncertainty.",
-          "signal": "neutral",
+          "headline": "GOP and Trump on course to clash over chip export controls",
+          "summary": "Per The Hill, Republican leadership and Trump administration face diverging views on semiconductor export restrictions. Policy uncertainty on critical technology controls raises compliance and supply-chain planning risk.",
+          "source": "The Hill",
+          "relevance": "US chip export policy volatility; affects semiconductor supply chains serving Asia and EM; implications for tech sector valuations and geopolitical capital allocation.",
+          "signal": "watch",
           "impact": 2,
-          "conviction": "low",
+          "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Trump's tariffs become America's new normal; trade regime shift entrenching protectionism as baseline policy",
-          "summary": "Al Jazeera characterizes Trump tariff strategy as structural shift toward permanent protectionism rather than cyclical trade weapon. Tariff deployment continuing despite economic headwinds.",
-          "source": "Al Jazeera",
-          "relevance": "Signals multi-year tariff regime and global supply-chain re-organization; increases capex needs for nearshoring and diversification.",
-          "signal": "bearish",
-          "impact": 4,
-          "conviction": "medium",
-          "horizon": "3-6M"
-        },
-        {
-          "headline": "UK Department for Business and Trade opens consultation on potential UK-Thailand free trade agreement; bilateral deal-making acceleration",
-          "summary": "CASRAI reports UK opening consultation on UK-Thailand FTA. Signals post-Brexit trade strategy of bilateral deals and market-specific access agreements.",
-          "source": "CASRAI",
-          "relevance": "Signal of UK trade diversification away from EU and toward Asia-Pacific; supports visibility for UK service exports and financial flows to Thailand.",
+          "headline": "EU inks trade deal with Indonesia to cut tariffs, catalyze investment",
+          "summary": "Per WSJ, EU-Indonesia trade agreement lowers tariff barriers and facilitates bilateral investment. Represents EU openness to trade liberalization and signals counter to protectionist trends.",
+          "source": "WSJ",
+          "relevance": "Europe-Asia trade integration strengthens; supports European goods exporters and Indonesian import competition; impacts European manufacturers' supply-chain positioning.",
           "signal": "bullish",
           "impact": 2,
-          "conviction": "low",
+          "conviction": "medium",
           "horizon": "3-6M"
+        },
+        {
+          "headline": "Trump boasts auto comeback; Michigan data says he's wrong",
+          "summary": "Per Motor1.com, Trump claims auto sector recovery while Michigan employment data contradicts narrative. Reflects gap between political messaging and actual economic data.",
+          "source": "Motor1.com",
+          "relevance": "US auto sector labor market uncertainty; policy credibility concerns; implications for reshoring investment and manufacturing capital allocation.",
+          "signal": "neutral",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "Trump tariff regime entrenches protectionism while EU-Indonesia deal signals selective de-risking from China; US farmer uncertainty and LatAm trade pressure offset by UK bilateral expansion and India export opportunity.",
+      "keyTakeaway": "If US protectionist tariffs expand and chip export controls tighten, global supply chains will fragment further and EM exporters face demand destruction and currency pressure.",
       "rawCount": 10
     },
     "food-agriculture": {
@@ -625,58 +509,28 @@
       "description": "Food security, agribusiness, and agricultural commodities",
       "items": [
         {
-          "headline": "Corn and soybeans rally in Chicago as Brazil weather concerns loom over global grain markets; harvest risk and supply tightness",
-          "summary": "AgroLatam reports Chicago grain futures rallying on Brazil crop concerns. CBOT corn and soy prices reflect supply tightness from delayed Brazilian harvest and weather uncertainty.",
+          "headline": "Corn and soybeans rally in Chicago as Brazil looms over global grain markets",
+          "summary": "Per AgroLatam, US grain futures rally amid concerns over Brazilian crop development and global supply balances. Brazil harvest timing and yield forecasts will drive near-term price volatility.",
           "source": "AgroLatam",
-          "relevance": "Global grain price support thesis; Brazil harvest delay extends supply tightness into 2027. Bullish for North American grains and long-duration agricultural commodity positions.",
+          "relevance": "Global food inflation risk and EM agricultural export valuations; Brazil weather and crop developments affect commodity complex and food-price pass-through.",
           "signal": "bullish",
-          "impact": 3,
+          "impact": 2,
           "conviction": "medium",
-          "horizon": "0-1M"
-        },
-        {
-          "headline": "Natural gas expansion could reshape fertilizer prices and farm costs; energy commodity linkage to agricultural input inflation",
-          "summary": "AgroLatam reports natural gas expansion pathway impacts downstream fertilizer production economics. Fertilizer input costs directly tied to energy infrastructure and commodity prices.",
-          "source": "AgroLatam",
-          "relevance": "Long-term capex theme: natural gas infrastructure expansion (Asia, Africa) could reduce fertilizer costs and improve farm margins. Near-term: energy price uncertainty drives input cost volatility.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "3-6M"
-        },
-        {
-          "headline": "South African maize farmers face drought fears and high input costs; production risk in SADC grain basket",
-          "summary": "Food For Mzansi reports South African maize sector facing drought and elevated input cost pressures. Regional supply risk in SADC region.",
-          "source": "Food For Mzansi",
-          "relevance": "South African grain production at risk; negative signal for SADC food security and regional commodity prices. Supports long-dated global grain tightness thesis.",
-          "signal": "bearish",
-          "impact": 2,
-          "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "AgriFood startups advance: SenseNet raises $43M for wildfire detection, TASTED raises $6.5M; agtech capital deployment steady",
-          "summary": "AgFunder reports agtech funding: SenseNet $43M (wildfire detection), TASTED $6.5M (precision agriculture). Signals continued VC/growth capital appetite for climate-resilience and software-enabled agtech.",
-          "source": "AgFunder News",
-          "relevance": "Agtech capital flows remain active; signals long-term shift to precision agriculture and climate-resilience capex.",
-          "signal": "bullish",
+          "headline": "Back to the grind: Israeli scientists revive ancient sesame crop in the Galilee",
+          "summary": "Per Times of Israel, Israeli agricultural research brings ancient sesame variety back to cultivation in Galilee region. Reflects regional agricultural innovation and food-security investment.",
+          "source": "The Times of Israel",
+          "relevance": "Israel food-security positioning and agricultural sector innovation; marginal relevance to global capital allocation but signals regional commodity investment themes.",
+          "signal": "neutral",
           "impact": 1,
           "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Nestlé doubles down on AI and robotics; food-sector automation and supply-chain digitalization ongoing",
-          "summary": "AgFunder reports Nestlé expanding AI and robotics capex across operations. Reflects large-cap food's investment in automation and supply-chain efficiency.",
-          "source": "AgFunder News",
-          "relevance": "Signal of automation capex in large-cap food sector; supports machinery and software vendors, signals labor-cost defensibility in food processing.",
-          "signal": "bullish",
-          "impact": 1,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "12M+"
         }
       ],
-      "keyTakeaway": "If Brazil harvest delay sustains and South Africa drought persists, global grain tightness continues; natural gas infrastructure expansion and agtech capex (SenseNet, Nestlé robotics) support long-duration productivity gains but near-term input cost pressure on farmers.",
-      "rawCount": 10
+      "keyTakeaway": "If Brazilian drought or weather disruption occurs, global corn and soybean prices will spike, transmitting food inflation to eurozone consumers and emerging market importers.",
+      "rawCount": 4
     }
   }
 }
