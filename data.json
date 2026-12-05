@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generated": "2026-12-04T14:55:14.898Z",
-  "date": "Friday, 4 December 2026",
-  "riskIndex": 59,
-  "riskIndexPrev": 62,
+  "generated": "2026-12-05T15:41:59.585Z",
+  "date": "Saturday, 5 December 2026",
+  "riskIndex": 58,
+  "riskIndexPrev": 59,
   "marketRegime": {
     "tone": "CAUTIOUS",
-    "rationale": "OECD lifts 2026 growth to 3.2% providing modest offset, but geopolitical tensions (Russia defense budget $205B, Iran-Caspian shipping disruption, Middle East tanker attacks) and emerging tariff uncertainty sustain elevated capital-markets caution.",
-    "riskIndex": 59,
+    "rationale": "OECD projects 3.2% global growth amid energy shocks and AI risks; RBI hiking aggressively; commodity miners down $617B in three months; geopolitical flashpoints (Pakistan, Strait of Hormuz, Gaza) persist without acute spillover.",
+    "riskIndex": 58,
     "europe": "CAUTIOUS",
     "spain": "CAUTIOUS",
     "privateMarkets": "SELECTIVE"
@@ -19,51 +19,51 @@
   },
   "executivePulse": [
     {
-      "title": "Growth resilience amid policy tightening",
-      "text": "OECD raises 2026 global growth forecast to 3.2% despite energy shocks. India RBI delivers 50bp hike to combat inflation, citing risks rather than growth damage. Mixed signals: expansion holding but central banks tightening.",
-      "signal": "neutral"
-    },
-    {
-      "title": "Geopolitical supply-chain fractures widening",
-      "text": "Russia defense budget set at $205B for 2027; Houthi strikes penetrating Saudi oil infrastructure; Iran-Caspian winter freeze threatens Russia-Iran trade route. Oil markets torn between U.S. production gains and Middle East shipping risk.",
+      "title": "Commodity Rout",
+      "text": "World's largest mining companies lost $617 billion in market value over three months as copper and other metals collapse; Saudi Arabia cutting January Asian oil prices signals supply abundance and demand weakness.",
       "signal": "bearish"
     },
     {
-      "title": "Tariff uncertainty ahead of Trump implementation",
-      "text": "Trump set to impose sweeping tariffs on 60 trade partners; $31B refund lawsuit over expired tariffs underway. EU-Mexico nearshoring deal signals capital reallocation from tariff exposure. Timing and scope of U.S. trade policy remain unresolved.",
+      "title": "Central Bank Divergence",
+      "text": "RBI executes 'jumbo' rate hike to combat inflation; BOJ monitoring wage-price spiral risk but holding; Fed decision week ahead. Policy tightening in emerging markets contrasts cautious developed-market messaging.",
+      "signal": "neutral"
+    },
+    {
+      "title": "Geopolitical Tail Risk",
+      "text": "US fighter jet downed in Strait of Hormuz; Pakistan mine hostage seizure; Gaza flooding displaces 1M Palestinians; Houthis continue Red Sea disruption. No systemic market repricing yet, but surveillance warranted.",
       "signal": "watch"
     }
   ],
   "opportunityRadar": [
     {
-      "theme": "European data-centre infrastructure",
-      "direction": "up",
-      "conviction": "MEDIUM",
-      "relevance": 4
-    },
-    {
-      "theme": "UK commercial real estate (offices, malls)",
-      "direction": "up",
-      "conviction": "MEDIUM",
-      "relevance": 3
-    },
-    {
-      "theme": "Oil supply hedges and energy infrastructure",
+      "theme": "Copper and hard-commodity distress",
       "direction": "down",
       "conviction": "HIGH",
       "relevance": 4
     },
     {
-      "theme": "Sovereign wealth fund deployment (SWF-led)",
+      "theme": "Oil supply abundance and Asian pricing weakness",
+      "direction": "down",
+      "conviction": "HIGH",
+      "relevance": 4
+    },
+    {
+      "theme": "Emerging market rate cycles (RBI divergence)",
       "direction": "up",
       "conviction": "MEDIUM",
       "relevance": 3
     },
     {
-      "theme": "Tariff-exposed private capital exits",
-      "direction": "down",
+      "theme": "UK commercial real estate (Norway SWF acquiring three malls for $1.2B)",
+      "direction": "up",
       "conviction": "MEDIUM",
       "relevance": 3
+    },
+    {
+      "theme": "AI and infrastructure M&A (Skydance $87B WBD debt restructuring)",
+      "direction": "down",
+      "conviction": "MEDIUM",
+      "relevance": 2
     }
   ],
   "houseView": [
@@ -73,7 +73,7 @@
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "Madrid 2027 budget cuts housing spending and implements six tax cuts; wealth tax rejection signals political weight for property owners. Demand drivers unclear; luxury segment (Christie's AI tools) active but mass-market caution persists."
+      "change": "No new data on Madrid pricing or transaction flow today; tenant protests reported but no electoral traction per Shelterforce. Luxury market activity noted (Christie's AI tool launch) but insufficient to shift stance."
     },
     {
       "label": "European Credit & Financing",
@@ -81,7 +81,7 @@
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "OECD growth upgrade to 3.2% provides minor refinancing relief, but ECB Lane focus on fiscal governance frameworks and RBI tightening signal central banks remain vigilant on inflation. Credit spreads supported but not expanding."
+      "change": "ECB board member Lane addresses fiscal governance frameworks; no rate decision this weekend. Skydance layoff plans suggest private credit stress emerging in media/tech M&A, but eurozone credit spreads stable absent new data."
     },
     {
       "label": "Private Capital Deployment",
@@ -89,23 +89,23 @@
       "previousView": "SELECTIVE",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "PE activity mixed: Cintas-UniFirst ($5.5B) faces FTC antitrust suit; Lloyds and US PE bid for Aldermore; Orchestra PE acquires KMCT copper tubes. Deployment continues but regulatory headwinds and tariff uncertainty narrow conviction."
+      "change": "Norway SWF acquires UK malls ($1.2B); secondaries liquidity tightening per Proskauer 2026 report; PE firms managing post-acquisition integration (Skydance, WBD). Deployment opportunity selective: core real assets attractive, overleveraged media/tech less so."
     },
     {
       "label": "Energy & Commodities",
-      "view": "CONSTRUCTIVE",
+      "view": "CAUTIOUS",
       "previousView": "CONSTRUCTIVE",
-      "direction": "unchanged",
-      "signal": "bullish",
-      "change": "Houthi strikes breaching Saudi air defense at Ras Tanura; Iran-Caspian winter freeze threatens Russian oil imports; UK approves 16 battery storage projects. Supply-side tensions and energy transition capex support constructive positioning despite WTI weakness from U.S. production gains."
+      "direction": "downgraded",
+      "signal": "bearish",
+      "change": "Saudi crude price cuts for January Asia deliveries; copper-led mining selloff ($617B loss); oil posts back-to-back losses on supply abundance. Lithium extraction innovation (MIT 95% recovery) a long-term offset, but near-term demand weakness evident."
     },
     {
       "label": "Emerging Markets",
       "view": "CONSTRUCTIVE",
       "previousView": "CONSTRUCTIVE",
       "direction": "unchanged",
-      "signal": "bullish",
-      "change": "India RBI tightens with 50bp hike but signals GDP resilience; Indonesia SWF courts global investors; BMW raises Brazil investment to R$1.6B despite cutting 2025 outlook. Capital flows remain directed at high-growth EM despite policy headwinds."
+      "signal": "watch",
+      "change": "RBI 'jumbo' hike signals inflation-fighting credibility; $194B Asia project pipeline closes new forum; Brazil/Congo tax and regulatory reforms announced. Offset by BBVA Argentina equity collapse and China-Indonesia maritime tensions over South China Sea language."
     },
     {
       "label": "Global Risk Appetite",
@@ -113,18 +113,23 @@
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "Russia defense budget ($205B for 2027) and Middle East shipping risks offset OECD growth upgrade. Tariff uncertainty and regulatory actions (Cintas-UniFirst FTC suit) weigh on sentiment. Cross-asset repricing risk remains unresolved."
+      "change": "OECD flags AI-crash and Middle East war risks; US pilot downed in Strait of Hormuz; Pakistan mine hostage crisis and Gaza displacement ongoing. No acute equity or credit repricing triggered; equities anchored but risk premium appropriate."
     }
   ],
   "catalysts": [
     {
-      "time": "FRI TBC",
-      "title": "UK, France shadow fleet sanctions summit (Paris)",
+      "time": "MON TBC",
+      "title": "Federal Reserve Policy Decision & US CPI Print (Week of Dec 9–13)",
+      "impact": "HIGH"
+    },
+    {
+      "time": "TUE TBC",
+      "title": "ECB Speakers & Eurozone Economic Data",
       "impact": "MEDIUM"
     }
   ],
-  "globalBriefing": "OECD raises 2026 global growth to 3.2% providing modest recession hedge, but Russia's $205B 2027 defense budget, persistent Middle East tanker attacks at Ras Tanura, and Iran-Caspian winter supply fracture signal sustained geopolitical supply-chain risk. Trump tariff announcement on 60 partners remains uncosted and unscheduled, triggering capital reallocation toward EU-Mexico nearshoring and energy infrastructure resilience, while RBI 50bp rate hike confirms EM central bank inflation vigilance without disavowing growth—a balanced but caution-biased setup.",
-  "marketOpen": "Watch for UK-France-led shadow fleet sanctions summit outcome in Paris today (timing TBC); tariff implementation timeline remains unresolved, keeping policy risk elevated into U.S. market open.",
+  "globalBriefing": "Global growth holds at 3.2% (OECD) but commodity bear case intensifies—mining stocks down $617B in three months, Saudi Arabia cutting January Asian crude prices—while emerging-market central banks diverge sharply, with RBI hiking aggressively against BOJ restraint. Geopolitical tail risks (Strait of Hormuz incident, Pakistan mine hostage crisis, Gaza displacement) remain elevated but un-repriced. Private capital shows bifurcation: SWF institutional deployment into UK core real estate ($1.2B Norway fund mall acquisition) validates SELECTIVE stance, while media M&A integration stress (Skydance-WBD) signals overleveraged mega-deal distress emerging in 2025.",
+  "marketOpen": "Monitor Fed week (CPI/decision due Dec 9–13) for US rate-pause signals; watch Strait of Hormuz incident details (adversarial vs. technical) for oil-price repricing trigger; copper continuation of bear case will test mining-sector floor.",
   "categories": {
     "macro": {
       "label": "Macro & Central Banks",
@@ -132,37 +137,47 @@
       "description": "Central bank decisions, inflation prints, GDP, yield curves, and FX",
       "items": [
         {
-          "headline": "OECD raises 2026 global GDP growth forecast to 3.2% despite energy shock",
-          "summary": "Per OECD, global growth revised upward to 3.2% for 2026 despite energy shocks. Forecast lift suggests resilience in demand-side indicators and suggests refinancing tailwinds for credit markets, though duration of impulse unconfirmed.",
-          "source": "OECD / Yahoo Finance",
-          "relevance": "Global growth upgrade reduces tail risk for credit spreads and EM FX; supports constructive energy commodity positioning.",
-          "signal": "bullish",
+          "headline": "OECD projects global economic growth at 3.2% in 2026 despite energy shock; flags AI-crash and Middle East war as economic threats",
+          "summary": "Per Euronews and The Guardian, OECD estimates 3.2% global growth for 2026 amid energy market volatility. Organization explicitly warns of AI-driven market crash and geopolitical fallout from Middle East conflict as downside risks to this trajectory.",
+          "source": "OECD / Euronews / The Guardian",
+          "relevance": "Global growth outlook anchors equity and credit valuation; tail risks (AI crash, Middle East spillover) justify 58-point risk index and CAUTIOUS regime tone.",
+          "signal": "neutral",
+          "impact": 4,
+          "conviction": "high",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "RBI executes 'jumbo' rate hike as inflation pressures intensify; Bank of Baroda forecasts two more hikes on El Niño and global inflation risks",
+          "summary": "Per Reuters and The Economic Times, Reserve Bank of India delivered a large rate increase. Bank of Baroda research projects additional tightening cycles driven by El Niño weather patterns and cross-border inflation transmission.",
+          "source": "Reuters / Bank of Baroda / The Economic Times",
+          "relevance": "RBI divergence from developed-market central banks signals emerging-market inflation resilience but raises debt-servicing risk for EM sovereigns and corporates; EM CONSTRUCTIVE stance partially offset by rate-cycle asynchrony.",
+          "signal": "bearish",
           "impact": 3,
           "conviction": "high",
           "horizon": "1-3M"
         },
         {
-          "headline": "RBI hikes repo rate by 50 basis points; signals persistent inflation concerns despite GDP resilience",
-          "summary": "Reserve Bank of India delivered a 50bp rate hike (jumbo) in December 2026 MPC meeting to combat inflation. RBI stated the hike will not significantly impact GDP growth, signaling confidence in inflation control without triggering recession.",
-          "source": "Reuters / RBI / Rediff MoneyWiz",
-          "relevance": "Indian monetary tightening steepens EM carry-trade unwind risk and may pressure INR, but RBI confidence on growth supports EM equity inflows.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "high",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "ECB Philip R. Lane: Independent fiscal institutions essential for EU's next economic governance decade",
-          "summary": "ECB board member Lane addresses role of independent fiscal institutions (IFIs) in EU governance framework. Speech reflects ECB's focus on structural fiscal policy coordination ahead of potential fiscal consolidation cycles.",
-          "source": "ECB Press Releases",
-          "relevance": "ECB messaging on fiscal governance suggests continued vigilance on deficit sustainability; implications for peripheral eurozone credit spreads and sovereign bond curves.",
+          "headline": "BOJ acknowledges rising inflation risks but reports no wage-price spiral observed among sources",
+          "summary": "Per Reuters sources, Bank of Japan maintains cautious inflation vigilance while confirming no self-reinforcing wage dynamics yet evident. Signals continued BOJ restraint despite price pressures.",
+          "source": "Reuters",
+          "relevance": "BOJ's hawkish-but-measured stance implies yen carry-trade stabilization risk moderate near-term; contrasts with RBI aggressiveness, underpinning emerging-market volatility.",
           "signal": "neutral",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "3-6M"
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Federal Reserve week ahead: policy decision and US CPI print scheduled",
+          "summary": "Per Equiti.com and broader financial calendar, US Fed policy decision and consumer price index print due in coming week (Dec 9–13 window). Central event for US monetary-policy trajectory and risk-asset repricing.",
+          "source": "Equiti.com / Federal Reserve",
+          "relevance": "Fed decision will anchor global risk appetite and cross-asset repricing; CPI print directly affects 2027 terminal rate expectations; directly moves 10Y UST and equity volatility.",
+          "signal": "watch",
+          "impact": 5,
+          "conviction": "high",
+          "horizon": "0-1M"
         }
       ],
-      "keyTakeaway": "If OECD growth upgrade holds and RBI inflation control succeeds, EM capital flows stabilize and eurozone credit widens marginally; but ECB fiscal governance focus flags caution on peripheral debt dynamics.",
+      "keyTakeaway": "If OECD's 3.2% growth holds and Fed signals terminal pause (soft landing narrative), risk appetite remains anchored at current cautious equilibrium; if CPI surprise or geopolitical shock materializes, CAUTIOUS regime shifts to stressed.",
       "rawCount": 10
     },
     "geopolitics": {
@@ -171,47 +186,57 @@
       "description": "Conflicts, alliances, sanctions, and power shifts",
       "items": [
         {
-          "headline": "Russia federal budget 2027-2029: defense spending at record 17 trillion rubles ($205B) in 2027 alone",
-          "summary": "Per Geopolitical Futures, Russian President Putin signed the federal budget providing record defense expenditure of approximately $205B in 2027, or ~3% of estimated GDP. Budget reflects sustained military mobilization and wartime spending commitment.",
-          "source": "Geopolitical Futures",
-          "relevance": "Russia's elevated defense capex signals sustained geopolitical tension, risk to commodity supply chains, and capital reallocation away from Russian-linked assets and towards Western defense/energy infrastructure.",
-          "signal": "bearish",
-          "impact": 3,
-          "conviction": "high",
-          "horizon": "6-12M"
-        },
-        {
-          "headline": "Houthi strikes penetrate Saudi air defense at Ras Tanura; Saudi oil infrastructure remains vulnerable",
-          "summary": "Per OilPrice.com, two Houthi strikes breached Saudi air defense at Ras Tanura oil facility despite Kingdom shooting down most incoming ordnance. Saudi oil infrastructure exposed to periodic disruption.",
-          "source": "OilPrice.com",
-          "relevance": "Middle East supply-chain risk premia justify elevated oil hedging costs; energy infrastructure operators face capex pressure for air defense. Reinforces energy supply-side constructive thesis.",
-          "signal": "bearish",
-          "impact": 3,
-          "conviction": "high",
+          "headline": "US fighter jet downed in Strait of Hormuz; President Trump reports pilot 'in great shape' but acknowledges uncertainty on aircraft status",
+          "summary": "Per BBC World, a US military aircraft was downed over the Strait of Hormuz. Trump stated the pilot was recovered safely but details on the incident remain unclear, suggesting either adversary engagement or technical failure.",
+          "source": "BBC World / Trump statement",
+          "relevance": "Strait of Hormuz is chokepoint for ~20% of global crude exports; unconfirmed cause (adversarial vs. mechanical) creates near-term shipping and oil-price volatility risk; escalation tail risk present but not yet priced.",
+          "signal": "watch",
+          "impact": 4,
+          "conviction": "low",
           "horizon": "0-1M"
         },
         {
-          "headline": "Winter threatens to sever Iran-Caspian lifeline; ice closure of Volga ports expected December-March",
-          "summary": "Per OilPrice.com, Caspian Sea is Iran's only remaining sea route for trade with Russia; seasonal ice is about to close Astrakhan and Olya Volga ports from December through end-March 2027, halving Iran-Russia trade capacity.",
-          "source": "OilPrice.com",
-          "relevance": "Seasonal trade route disruption will force Iran-Russia to shift logistics, raising effective cost of sanctions-evasion trade and tightening energy supply availability in Russia.",
-          "signal": "bearish",
-          "impact": 2,
-          "conviction": "high",
-          "horizon": "0-1M"
-        },
-        {
-          "headline": "Trump defends Nvidia CEO Jensen Huang; calls chips 'most powerful weapon in the world'",
-          "summary": "Per BBC, US President Trump defended Nvidia CEO Jensen Huang one day after his grilling in Congress, calling semiconductors 'the most powerful weapon in the world' and stating Huang must be protected.",
+          "headline": "Five killed, foreign hostages seized in militant attack on Pakistan's Reko Diq mining project; Australians and South Africans reported among captives",
+          "summary": "Per BBC World, armed militants attacked a major mining operation in Balochistan, killing five and seizing foreign nationals. Reko Diq is a significant copper and gold asset operated under international partnerships.",
           "source": "BBC World",
-          "relevance": "Trump rhetoric on chip security emphasizes strategic competition framing; policy implication favours U.S. semiconductor domestic capacity and de facto discourages China-exposed chip supply chains.",
-          "signal": "bullish",
+          "relevance": "Direct threat to mining FDI and production in emerging markets; Balochistan instability underscores Pakistan sovereign-risk premiums; raises questions on asset protection and EM resource-sector security.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "high",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "Shipping through Bab al-Mandeb strait at highest level since December 2023 despite Houthi threat; winter storms displace nearly 1 million Palestinians in Gaza",
+          "summary": "Per Al Jazeera, Red Sea vessel traffic has recovered to late-2023 peaks despite ongoing Houthi attacks. Separately, winter flooding in Gaza has rendered 22,000 tents uninhabitable, displacing ~1M civilians.",
+          "source": "Al Jazeera",
+          "relevance": "Red Sea shipping recovery suggests risk premium on maritime insurance normalizing; Gaza humanitarian crisis is not yet a capital-markets repricing driver but humanitarian escalation could trigger geopolitical spillover.",
+          "signal": "neutral",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "UK spy chief (MI6 head Blaise Metreweli) urges global AI governance; warns only multilateral effort can contain systemic risks from artificial intelligence",
+          "summary": "Per Al Jazeera, head of UK Secret Intelligence Service publicly calls for coordinated international AI oversight, flagging uncontained AI risk as a national security concern.",
+          "source": "Al Jazeera / UK MI6",
+          "relevance": "Geopolitical consensus on AI governance risk aligns with OECD's AI-crash warning; institutional validation of tail risk from multiple independent intelligence sources raises conviction of AI-systemic concern to medium-high.",
+          "signal": "watch",
           "impact": 2,
           "conviction": "medium",
           "horizon": "3-6M"
+        },
+        {
+          "headline": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro's sentence; legislation targets prison terms for January 2023 government-attack convictions",
+          "summary": "Per Al Jazeera, Brazilian judiciary is considering legal reform that could shorten sentences for those convicted in the 2023 attack on government institutions, potentially benefiting Bolsonaro.",
+          "source": "Al Jazeera",
+          "relevance": "Political uncertainty in largest Latin American economy; Bolsonaro sentence reduction would reshape 2026–2027 political contest and EM capital allocation; market impact conditional on ruling timing and magnitude.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If Russia sustains $205B annual defense spending and Middle East supply disruptions persist, energy and defense capital allocation tilts away from adversary-linked exposure and toward Western energy infrastructure resilience.",
+      "keyTakeaway": "If Strait of Hormuz incident is confirmed as adversarial, oil enters crisis-pricing mode (impact 5); if isolated technical failure, shipping normalization continues; Reko Diq hostage situation confirms elevated EM resource-sector security premium warranted.",
       "rawCount": 10
     },
     "fdi": {
@@ -220,37 +245,47 @@
       "description": "Cross-border investments, sovereign wealth, and capital movements",
       "items": [
         {
-          "headline": "Norway sovereign wealth fund acquires 97% of three UK malls for $1.2 billion",
-          "summary": "Per Reuters, Norway's sovereign wealth fund (Norges Bank Investment Management) purchased 97% ownership stake in three UK shopping malls for $1.2B. Transaction signals SWF appetite for yield-generating UK commercial real estate despite broader office-sector uncertainty.",
-          "source": "Reuters Capital",
-          "relevance": "Major SWF dry powder redeployment into UK CRE supports pricing floor for prime assets; signals confidence in UK retail recovery post-pandemic. Positive signal for European institutional-grade real estate access.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
+          "headline": "TSMC reports conflicting statements on Arizona investment: initial announcement of $100 billion boost contradicted by later statement 'investment has not increased'",
+          "summary": "Per Reuters, Taiwan Semiconductor Manufacturing Company first announced a $100 billion US expansion during Trump groundbreaking ceremony, then clarified investment levels remain unchanged. Statement contradiction signals either internal revision or messaging confusion.",
+          "source": "Reuters",
+          "relevance": "TSMC is bellwether for semiconductor FDI into US; conflicting guidance raises credibility questions on Trump-era reshoring pledges and suggests US capex commitments may face delay or revision; impacts US manufacturing-revitalization narrative.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "high",
           "horizon": "1-3M"
         },
         {
-          "headline": "Portugal data-centre investment pipeline valued at $28 billion through 2032, per industry",
-          "summary": "Per Reuters, Portuguese industry sources cite potential $28B in data-centre investment in Portugal by 2032. Reflects EU digital infrastructure push and Portugal's strategic position for European cloud/edge computing.",
-          "source": "Reuters Capital",
-          "relevance": "Long-dated infrastructure capital allocation toward Portugal supports European data-centre nearshoring thesis. Opportunity for private capital deployment in energy-intensive real assets.",
-          "signal": "neutral",
+          "headline": "Norway's sovereign wealth fund acquires 97% ownership of three UK shopping malls for $1.2 billion",
+          "summary": "Per Reuters, Norway's $1.3 trillion Government Pension Fund Global (Norges Bank Investment Management) has completed purchase of three UK retail properties, signaling continued institutional appetite for core UK commercial real estate despite cyclical headwinds.",
+          "source": "Reuters",
+          "relevance": "SWF capital deployment into stabilized UK CRE at scale suggests long-term hold thesis and potential floor on valuations; validates SELECTIVE private markets positioning; signals confidence in UK yield stability over 10+ year horizon.",
+          "signal": "bullish",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "conviction": "high",
+          "horizon": "6-12M"
         },
         {
-          "headline": "Indonesia sovereign wealth fund courts global investors across strategic sectors",
-          "summary": "Per CNBC, Indonesia's sovereign wealth fund is actively engaging global institutional investors to deploy capital across strategic domestic sectors. Reflects Indonesian capital formation strategy and openness to foreign participation.",
-          "source": "CNBC",
-          "relevance": "EM capital mobilization efforts signal infrastructure and strategic sector investment opportunities. Relevant for European family offices and PE seeking EM-linked real-asset exposure.",
-          "signal": "neutral",
+          "headline": "Congo announces tax reforms aimed at boosting foreign investment and simplifying tax system",
+          "summary": "Per Reuters, Democratic Republic of Congo government has introduced tax policy reforms designed to attract international capital and reduce administrative compliance burden on mining and infrastructure operators.",
+          "source": "Reuters",
+          "relevance": "Congo copper and cobalt reserves are critical to energy transition; tax reform reduces sovereign risk premium on EM resource FDI; competes with Zambia, Botswana for African mining capital; timing concurrent with mining-sector selloff creates asymmetric opportunity.",
+          "signal": "bullish",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "conviction": "medium",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Proskauer 2026 Secondaries Pulse Report finds larger deals and shifting liquidity terms in secondary-market activity",
+          "summary": "Per Proskauer legal firm annual secondaries report, secondary LP/LP and LP/GP transaction sizes increased in 2026, while exit multiples and hold periods are recalibrating amid higher rates and valuation uncertainty.",
+          "source": "Proskauer",
+          "relevance": "Secondaries liquidity tightening signals PE denominator effects: LPs rotating from new-fund commitments to secondary acquisition; impacts dry powder deployment and valuations for 2027 vintage fundraising; validates SELECTIVE private markets stance.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If European data-centre capex pipeline and EM SWF investor outreach accelerate, global institutional dry powder redeploys toward European digital infrastructure and Southeast Asian real assets, reducing cash drag.",
+      "keyTakeaway": "If TSMC capex is confirmed flat, US reshoring narrative deflates and capex guidance resets downward; if Norway's mall purchase is first of multi-asset UK CRE program, core real-estate yields stabilize and attract larger SWF rotation.",
       "rawCount": 10
     },
     "critical-minerals": {
@@ -259,37 +294,57 @@
       "description": "Oil, gas, metals, supply chains, and energy security",
       "items": [
         {
-          "headline": "Oil markets torn between tanker attacks near Strait of Hormuz and record U.S. petroleum production gains",
-          "summary": "Per OilPrice.com, January WTI crude futures are higher for the week but have given back much of early gains. Reports of tanker attacks near Strait of Hormuz brought buyers back; rising U.S. production capacity offsets supply-side fear premium.",
-          "source": "OilPrice.com",
-          "relevance": "U.S. production surge constrains oil price upside despite Middle East shipping risk. Energy hedging costs elevated but oil market repricing reflects structural U.S. supply resilience.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "headline": "World's biggest mining companies lose $617 billion in market capitalization over three months as copper joins broader commodity rout",
+          "summary": "Per Mining.com, the largest mining firms have shed $617 billion in market value in the past quarter. Copper prices have fallen sharply alongside iron ore and other base metals, erasing prior-year gains and triggering project re-evaluations.",
+          "source": "Mining.com / Mining sector indices",
+          "relevance": "Commodity bear case directly erodes valuations of mining majors and project developers; $617B loss implies significant multiple compression; undermines Energy & Commodities CONSTRUCTIVE stance and raises capital-discipline concerns for 2027 capex.",
+          "signal": "bearish",
+          "impact": 4,
+          "conviction": "high",
+          "horizon": "0-1M"
         },
         {
-          "headline": "UK approves 16 battery and pumped-hydro storage projects under Long Duration Electricity Storage scheme",
-          "summary": "Per OilPrice.com, UK energy regulator Ofgem and government approved 16 battery and pumped-hydro projects on Friday under long-duration storage scheme to support renewable energy supply. Policy backing bolsters energy transition capex.",
-          "source": "OilPrice.com",
-          "relevance": "UK battery and storage infrastructure capex supports renewable energy supply chain; creates opportunities for infrastructure-linked private capital deployment in energy transition.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "headline": "Saudi Arabia cuts all crude prices to Asia for January 2027; signals abundant supply and weak demand outlook",
+          "summary": "Per Bloomberg, Saudi Aramco has reduced official selling prices for all crude grades destined for Asian refineries in January. Price cuts follow weak November demand and signal oversupply in global oil markets.",
+          "source": "Bloomberg",
+          "relevance": "Asian crude price cut is deflationary signal for regional energy costs and suggests OPEC+ confidence in supply adequacy; undermines Energy & Commodities CONSTRUCTIVE view; offsets inflation hedges for EM central banks (RBI).",
+          "signal": "bearish",
+          "impact": 4,
+          "conviction": "high",
+          "horizon": "0-1M"
         },
         {
-          "headline": "Europe targets fuel supply to Russia via shadow fleet; UK and France lead sanctions summit in Paris on Friday",
-          "summary": "Per OilPrice.com, Western countries and allies led by UK and France are discussing sanctions against tankers supplying fuels to Russia in Paris summit on Friday focused on combating shadow fleet. Policy escalation on Russian energy sanctions.",
-          "source": "OilPrice.com",
-          "relevance": "Shadow fleet sanctions escalation raises effective cost of Russian oil exports and energy imports; supports energy supply-side scarcity narrative and justified energy infrastructure capex.",
-          "signal": "neutral",
+          "headline": "Oil posts back-to-back weekly losses on abundant supply outlook; global inventory normalizing",
+          "summary": "Per Wall Street Journal, crude oil has fallen for two consecutive weeks driven by forecasts of continued production growth and demand softness. No supply disruption premium is priced in, and storage levels are rising.",
+          "source": "WSJ",
+          "relevance": "Back-to-back oil losses confirm absence of near-term supply shocks (Strait of Hormuz incident notwithstanding); de-risks 2027 energy inflation and reduces carry-cost inflation for shipping and manufacturing.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "high",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "MIT lithium extraction method achieves 95% recovery efficiency across 17 rock types; unlocks geothermal and direct-lithium-extraction scalability",
+          "summary": "Per OilPrice.com, researchers at MIT have developed a lithium separation technology with 95% recovery rates across diverse mineral geologies. Technology is positioned to lower extraction costs and reduce environmental footprint for critical-mineral supply chains.",
+          "source": "OilPrice.com / MIT",
+          "relevance": "Long-dated positive for energy-transition capex (lithium supply availability); offsets near-term commodity bear case but supply benefit is 3–5 year horizon; supports 12M+ EM CONSTRUCTIVE case.",
+          "signal": "bullish",
           "impact": 2,
+          "conviction": "medium",
+          "horizon": "12M+"
+        },
+        {
+          "headline": "Cenovus Energy completes acquisition of Athabasca Oil Corporation; expands Canadian heavy-oil production footprint",
+          "summary": "Per Oil & Gas 360, Cenovus has closed its takeover of Athabasca Oil, consolidating heavy-oil reserves and production capacity in the Canadian oil sands. Transaction represents continued consolidation in North American upstream.",
+          "source": "Oil & Gas 360",
+          "relevance": "Cenovus deal suggests capital redeployment into legacy fossil fuels despite energy transition; contrasts with renewable-energy M&A trend; positions seller Athabasca holders as lower-risk LPs for future EM infrastructure.",
+          "signal": "neutral",
+          "impact": 1,
           "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "6-12M"
         }
       ],
-      "keyTakeaway": "If shadow fleet sanctions tighten and U.S. production resilience sustains, oil price volatility persists but energy infrastructure (storage, renewables, security) capex opportunity widens for real-asset investors.",
+      "keyTakeaway": "If copper and crude remain in bear market, 2027 capex guidance deflates further and EM sovereign resource revenues compress; if MIT lithium tech scales rapidly, clean-energy supply-chain de-risks and supports 2027–2029 energy-transition acceleration.",
       "rawCount": 10
     },
     "real-estate": {
@@ -298,37 +353,47 @@
       "description": "Institutional RE, infrastructure projects, and market trends",
       "items": [
         {
-          "headline": "Madrid budget 2027: housing funding cuts, six tax cuts, increased subsidized private education spending per Ayuso administration",
-          "summary": "Per El Constitucional, Madrid regional government (Ayuso) has shielded 2027 budget allocations with less funding directed toward housing, six tax cuts enacted, and increased funds for subsidized private education. Policy reflects rightward political tilt on fiscal priorities.",
-          "source": "El Constitucional",
-          "relevance": "Reduced Madrid housing budget signals lower public-sector real-estate capex; tax cuts favour property owners and private capital deployment but constrain affordability-focused housing supply.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "headline": "Norway's sovereign wealth fund acquires 97% ownership of three UK shopping malls for $1.2 billion, signaling SWF institutional confidence in UK retail-property yields",
+          "summary": "Per Reuters, Norges Bank Investment Management has purchased a controlling stake in three UK mall assets for $1.2 billion. Transaction marks significant SWF capital deployment into UK CRE and suggests long-term yield-based hold thesis.",
+          "source": "Reuters",
+          "relevance": "SWF UK CRE acquisition at scale validates core real-estate yields as attractive relative to developed-market alternatives; signals stabilization in retail-property pricing and reduces tail risk of further valuation compression; relevant to Madrid luxury-market positioning.",
+          "signal": "bullish",
+          "impact": 3,
+          "conviction": "high",
+          "horizon": "6-12M"
         },
         {
-          "headline": "Spain rejected wealth tax; followed California precedent in fiscal policy alignment",
-          "summary": "Per Independent Institute, Spain followed California's lead in rejecting the wealth tax. Policy move signals political consensus against wealth taxation in favour of asset-owner protection.",
-          "source": "Independent Institute",
-          "relevance": "Wealth tax rejection reduces capital flight risk for Spanish/Madrid property owners; supports long-term hold sentiment in luxury real-estate segment.",
+          "headline": "Denver Planning Board approves plan for Broncos' Burnham Yard stadium site; Houston industrial developer breaks ground on 800K SF site; San Francisco apartment developer acquires 179-unit Hayes Valley property for $98.3M",
+          "summary": "Per Bisnow, US real-estate activity in Denver, Houston, and San Francisco shows continued institutional capital deployment into mixed-use, industrial, and residential assets. Transaction velocity and pricing suggest market normalization post-2023 rate shock.",
+          "source": "Bisnow",
+          "relevance": "US CRE transaction activity rebounding suggests institutional capital confidence and market-clearing price discovery in select markets; validates CAUTIOUS but non-negative Madrid real-estate positioning; indicates selective asset-class confidence.",
           "signal": "neutral",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "conviction": "medium",
+          "horizon": "3-6M"
         },
         {
-          "headline": "Christie's International Real Estate Madrid deploys AI search to assist foreign luxury home buyers",
-          "summary": "Per EIN News, Christie's International Real Estate Madrid has integrated AI search technology to help overseas buyers locate luxury homes in Madrid. Technology deployment targets high-net-worth foreign capital.",
-          "source": "EIN News",
-          "relevance": "AI-driven luxury real-estate marketing channels focus on foreign capital acquisition; supports prime Madrid property appreciation and international capital flows into Spanish real estate.",
+          "headline": "Spain's sweeping tenant protests do not translate to electoral victory; Christie's International Real Estate Madrid launches AI-search tool for luxury buyers abroad",
+          "summary": "Per Shelterforce, Spanish housing activism around tenant protections and affordability has not yielded political breakthroughs or policy shifts. Separately, luxury-market data tools (Christie's AI platform) indicate continued high-net-worth demand for Madrid properties.",
+          "source": "Shelterforce / Christie's International RE",
+          "relevance": "Tenant-protest absence from electoral outcomes reduces regulatory risk to Madrid landlord returns; luxury-market tech adoption signals continued international capital flow to Madrid luxury segment; supports CAUTIOUS (not defensive) stance on Spain & Madrid RE.",
           "signal": "neutral",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "conviction": "medium",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Phoenix recognized as top medtech hub; Mayo Clinic's Discovery Oasis biotech innovation hub delivers first phase in 2027",
+          "summary": "Per Bisnow, Phoenix's life-sciences and medtech ecosystem is expanding with anchor-tenant developments (Mayo Clinic Discovery Oasis, 120 acres, Phase 1 delivery 2027). Real-estate investment in innovation districts is accelerating.",
+          "source": "Bisnow",
+          "relevance": "Long-dated positive for US life-sciences real-estate values and VC/PE capital deployment; not directly relevant to Madrid or European positioning; validates sectoral diversification within US CRE opportunity set.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "12M+"
         }
       ],
-      "keyTakeaway": "If Madrid budget cuts housing but cuts taxes and wealth tax rejection holds, Spanish luxury real-estate demand from international capital remains supported while social housing supply contracts.",
+      "keyTakeaway": "If Norway's UK mall acquisition is first of multi-tranche institutional deployment, UK CRE yields stabilize and create comparable-yield pressure on continental European portfolios; if Phoenix biotech cluster proves scalable, US life-sciences real-estate outperforms.",
       "rawCount": 10
     },
     "ma-growth": {
@@ -337,37 +402,47 @@
       "description": "Deal flow, PE/VC activity, and corporate transactions",
       "items": [
         {
-          "headline": "Cintas-UniFirst $5.5B deal to face FTC antitrust lawsuit",
-          "summary": "Per Bloomberg, the $5.5B Cintas-UniFirst combination is set to face an FTC antitrust lawsuit. Regulatory opposition marks escalation of U.S. merger scrutiny in fragmented service sectors.",
-          "source": "Bloomberg.com",
-          "relevance": "FTC lawsuit on mid-market deal signals heightened antitrust enforcement risk for consolidation-driven M&A in services; raises deal completion risk and transaction cost expectations.",
-          "signal": "neutral",
+          "headline": "Skydance prepares massive layoffs following completion of $87 billion Warner Bros. Discovery acquisition; integration costs and debt servicing pressure emerge",
+          "summary": "Per Santa Monica Mirror and Yahoo Finance, Skydance is planning steep workforce reductions in early 2027 to manage the debt burden from its WBD takeover. Acquisition was finalized at $87 billion enterprise value, leaving significant leverage to de-risk.",
+          "source": "Santa Monica Mirror / Yahoo Finance",
+          "relevance": "Skydance-WBD integration stress signals M&A leverage stress emerging in media/tech sector; workforce restructuring raises questions on deal-model viability; undercuts PE SELECTIVE positioning and validates secondaries-liquidity tightening concerns.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "high",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "Chronicle of Higher Education sold to Millpond, a private-equity firm; CBS Television Stations extends buyout offers ahead of planned layoffs",
+          "summary": "Per The Chronicle of Higher Education and TheDesk.net, PE firm Millpond has acquired the education-publishing title. Separately, CBS Television Stations is offering voluntary separations, signaling cost-reduction pressures across media.",
+          "source": "The Chronicle / TheDesk.net",
+          "relevance": "Media-sector PE consolidation and simultaneous cost-cutting suggest margin compression and revenue-growth challenges in traditional media; validates cautious outlook on overleveraged media/tech M&A; impacts senior-debt pricing.",
+          "signal": "bearish",
           "impact": 2,
-          "conviction": "low",
+          "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "US private equity firm and Lloyds banking group both eyeing Aldermore deal; competitive auction underway",
-          "summary": "Per Mortgage Professional America, US PE firm and Lloyds Banking Group are both bidding for Aldermore mortgage bank. Competitive auction reflects regional mortgage bank consolidation appetite.",
-          "source": "Mortgage Professional America",
-          "relevance": "PE competition for mortgage platform suggests attractive entry valuations and buyout opportunity; Lloyds participation signals strategic bank M&A reopening in UK.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
+          "headline": "CNN employees accept buyout offers following close of merger; workforce consolidation and integration ongoing",
+          "summary": "Per Atlanta Journal-Constitution, CNN staff have accepted voluntary buyout packages in the wake of corporate merger completion, indicating ongoing rationalization of overlapping operations.",
+          "source": "Atlanta Journal-Constitution",
+          "relevance": "CNN integration mirrors broader media M&A derisking pattern; validates thesis that 2024–2025 mega-deals are now in difficult integration phase; impacts 2027 earnings forecasts and credit-rating outlooks.",
+          "signal": "bearish",
+          "impact": 1,
+          "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Orchestra PE acquires Japan's largest copper tube maker KMCT; infrastructure materials consolidation",
-          "summary": "Per KED Global, Orchestra PE has acquired KMCT, Japan's largest copper tube manufacturer. Transaction reflects PE appetite for hard-asset industrial consolidation and infrastructure supply-chain positioning.",
-          "source": "KED Global",
-          "relevance": "Infrastructure materials M&A supports supply-chain resilience thesis; copper tube demand tied to energy transition and construction capex cycles.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "headline": "Week's 10 biggest funding rounds feature pair of $3 billion AI megadeals; VC capital concentrated in artificial-intelligence sector",
+          "summary": "Per Crunchbase News, venture-capital deployment this week was dominated by two $3B+ AI-focused rounds, as institutional LP capital chases high-growth AI startups. Total funding volume suggests sector rotation toward AI.",
+          "source": "Crunchbase News",
+          "relevance": "AI megadeals attract LP capital away from traditional PE/VC diversification; validates OECD AI-crash risk flag and concentration risk; suggests upside scenario (AI acceleration) but also downside (bubble deflation if growth disappoints).",
+          "signal": "watch",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If FTC antitrust enforcement persists while PE acquires hard-asset consolidation targets, mid-market M&A faces headwinds in services but infrastructure/materials deals attract continued PE dry powder.",
+      "keyTakeaway": "If Skydance-WBD debt restructuring is forced (asset sales, equity raise), media M&A valuations reset lower and 2027 mega-deal volume decelerates; if AI funding maintains momentum, capital allocation bifurcates sharply between legacy media (distressed) and AI (overvalued).",
       "rawCount": 10
     },
     "emerging-markets": {
@@ -376,37 +451,47 @@
       "description": "Frontier opportunities, risk signals, and market access",
       "items": [
         {
-          "headline": "RBI 50bp rate hike cited by policy as inflation risk management without material GDP impact",
-          "summary": "Per RBI MPC statement and Business Standard, Reserve Bank of India delivered 50bp hike and explicitly signaled low GDP impact, prioritizing inflation control over growth support. MPC projections reviewed for inflation trajectory.",
-          "source": "RBI / Business Standard",
-          "relevance": "RBI tightening cycle signals inflation-focused EM central bank response; supports INR stability over medium term but pressures EM carry trades and corporate debt servicing.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
+          "headline": "RBI executes 'jumbo' rate hike to combat inflation; Bank of Baroda forecasts two additional tightening cycles on El Niño and global inflation risks",
+          "summary": "Per Reuters and The Economic Times, Reserve Bank of India delivered a large policy increase. Bank of Baroda research projects continued tightening driven by El Niño weather effects and cross-border inflation transmission.",
+          "source": "Reuters / Bank of Baroda",
+          "relevance": "RBI aggressiveness validates EM CONSTRUCTIVE stance on inflation credibility; however, escalating rate cycle raises debt-servicing stress for EM corporates and sovereigns; impacts EM credit spreads and currency carry trades.",
+          "signal": "bullish",
+          "impact": 3,
+          "conviction": "high",
           "horizon": "1-3M"
         },
         {
-          "headline": "Indonesia peatland management policies designed to fuel economy while preventing fire damage; developmental priority",
-          "summary": "Per Nature, Indonesia is integrating peatland restoration and management into economic development policy, balancing resource extraction with environmental risk. Policy reflects climate-sensitive capital allocation.",
-          "source": "Nature",
-          "relevance": "Indonesian environmental policy signals ESG capital deployment opportunities; peatland restoration and sustainable agriculture capex attract impact-oriented institutional capital.",
+          "headline": "China and North Korea signal readiness for US-North Korea diplomatic engagement; President Xi and Kim Jong Un use state visit to prepare for Trump-era negotiations",
+          "summary": "Per Asia Times, Chinese and North Korean leaders are positioning for potential resumption of dialogue with incoming Trump administration. State visit signaling suggests both powers are preparing diplomatic infrastructure for 2025–2026 talks.",
+          "source": "Asia Times",
+          "relevance": "China-NK alignment on US engagement reduces unilateral escalation risk in Korean Peninsula; validates EM CONSTRUCTIVE but raises question of US-China trade tensions persisting independent of NK talks; impacts Asia-Pacific FDI sentiment.",
           "signal": "neutral",
           "impact": 2,
           "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "3-6M"
         },
         {
-          "headline": "BMW cuts 2025 outlook but raises Brazil investment to R$1.6 billion; selective EM capex commitment",
-          "summary": "Per TradingView, BMW announced 2025 earnings downgrade for group but simultaneously increased Brazil capex allocation to R$1.6B. Decision signals selective EM growth positioning despite near-term headwinds.",
-          "source": "TradingView",
-          "relevance": "OEM Brazil investment despite global guidance cut reflects confidence in EM demand recovery and local supply chain economics; supports LatAm real-asset and manufacturing capex thesis.",
-          "signal": "neutral",
+          "headline": "Brazil's President Lula breaks with Mercosur rules (trade-bloc protocol); Indonesia President Prabowo states territorial concession on South China Sea boundary line in front of foreign investors",
+          "summary": "Per Northwest Arkansas Democrat-Gazette and Asia Times, Brazilian leader Lula is diverging from Mercosur consensus; Indonesian leader Prabowo, in Bali investor forum, indicated flexibility on maritime boundary (potential Spratlys concession).",
+          "source": "NWA Democrat-Gazette / Asia Times",
+          "relevance": "Brazil Mercosur break signals trade-bloc fragmentation risk; Indonesia maritime statement raises geopolitical uncertainty over South China Sea and threatens investor confidence in ASEAN sovereignty; EM political risk increasing.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "New Asia Forum closes inaugural edition with $194 billion project pipeline capturing investor interest across infrastructure and energy sectors",
+          "summary": "Per Columbus Dispatch, Asia Forum's first year generated significant institutional capital interest in a $194 billion pipeline of infrastructure, energy, and development projects. Forum signals continued EM capital deployment confidence.",
+          "source": "Columbus Dispatch",
+          "relevance": "$194B project pipeline validates EM CONSTRUCTIVE stance and suggests institutional LP interest in Asian infrastructure; counterbalances geopolitical tail risks and supports Private Capital Deployment SELECTIVE positioning.",
+          "signal": "bullish",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "conviction": "medium",
+          "horizon": "6-12M"
         }
       ],
-      "keyTakeaway": "If RBI inflation control succeeds, BMW Brazil investment materializes, and Indonesia environmental policies attract ESG capital, EM capital flows stabilize but carry-trade unwind risk remains near-term.",
+      "keyTakeaway": "If RBI's tightening cycle succeeds in containing inflation without sovereign stress, EM CONSTRUCTIVE thesis strengthens; if Brazil-Mercosur split and Indonesia-China tensions escalate, EM political-risk premium rises and capital deployment slows.",
       "rawCount": 10
     },
     "trade-policy": {
@@ -415,37 +500,47 @@
       "description": "Tariffs, sanctions, export controls, and economic statecraft",
       "items": [
         {
-          "headline": "Trump set to impose sweeping tariffs on 60 trade partners; policy implementation timeline unconfirmed",
-          "summary": "Per ABC News, Trump administration has signaled intent to impose tariffs on 60 trade partners. Scope and effective date remain unspecified, but announcement signals broad trade policy shift.",
+          "headline": "Trump administration pays out milestone $100 billion in tariff refunds, signaling completion of prior-round remediation and potential reset ahead of 2025 negotiation cycle",
+          "summary": "Per ABC News, Trump administration has distributed a cumulative $100 billion in tariff rebates, targeting farmers and affected export sectors. Payout suggests prior trade-dispute rounds are being administratively closed.",
           "source": "ABC News",
-          "relevance": "Tariff announcement creates capital allocation uncertainty for export-dependent sectors and supply-chain exposed industries; tariff timing and magnitude unresolved, maintaining elevated policy risk premia.",
+          "relevance": "Tariff refund exhaustion implies prior-round disputes are resolved; sets stage for new tariff architecture (Trump 2.0) beginning January 2025; impacts US-China and US-Canada negotiating posture.",
           "signal": "neutral",
           "impact": 2,
-          "conviction": "low",
+          "conviction": "high",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "India challenges EU rules at WTO immediately before signing 'historic' trade deal; reveals negotiating pressure and potential reciprocal tariff threats",
+          "summary": "Per The Indian Express, India is simultaneously filing WTO complaints against EU trade practices while moving toward bilateral trade-agreement closure. Dual strategy suggests leverage-building ahead of final terms negotiation.",
+          "source": "The Indian Express",
+          "relevance": "India-EU trade tension signals WTO dispute escalation risk; validates Trade Policy complexity and EM trade-negotiation volatility; impacts India export competitiveness and manufacturing FDI attractiveness.",
+          "signal": "bearish",
+          "impact": 2,
+          "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "$31 billion lawsuit seeking refunds for expired global tariffs; legal challenge to past trade policy",
-          "summary": "Per Newsweek and Insurance Journal, lawsuit is seeking $31B in refunds from U.S. government for tariffs that have expired. Legal action tests validity of prior tariff regimes and raises fiscal contingency for government.",
-          "source": "Newsweek / Insurance Journal",
-          "relevance": "Tariff refund litigation creates fiscal risk for U.S. government; if successful, establishes legal precedent for challenging future tariff regimes, reducing policy permanence assumptions.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
+          "headline": "Trump's China trade war: Tariffs unlikely to restore US manufacturing due to structural labor and capital-cost disadvantages; small retailers report holiday-season margin pressure from tariff pass-through",
+          "summary": "Per Vox and The Guardian, economic analysis and retail anecdotes suggest tariffs are increasing consumer prices rather than reshoring production. Small retailers are absorbing and passing tariff costs during peak holiday selling season.",
+          "source": "Vox / The Guardian",
+          "relevance": "Tariff pass-through to consumer prices (not production reshoring) raises inflation risk and pressures retail margins; undermines Trump reshoring narrative and suggests tariff architecture is regressive; impacts US CPI and retail equity valuations.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "EU-Mexico high-tech nearshoring deal unlocks European manufacturing relocation from tariff-exposed regions",
-          "summary": "Per Mexico Business News, EU and Mexico have signed agreement enabling high-tech nearshoring for European firms. Deal facilitates supply-chain relocation from tariff-exposed geographies.",
-          "source": "Mexico Business News",
-          "relevance": "EU-Mexico nearshoring framework creates capital reallocation pathway away from U.S. and Asia tariff exposure; supports European manufacturing capex in Mexico as tariff hedging strategy.",
+          "headline": "Congress urged to strike bipartisan tariff deal; editorial commentary suggests legislative compromise possible on trade-policy framework",
+          "summary": "Per Wall Street Journal editorial, congressional leaders are positioning to negotiate a durable tariff framework that balances protectionism with trade-partner relations. Suggests executive-legislative compromise is in play.",
+          "source": "WSJ",
+          "relevance": "Legislative tariff compromise could stabilize trade policy and reduce unilateral escalation risk; validates BALANCED regime tone on trade-policy uncertainty; impacts EM export competitiveness and US manufacturing investment.",
           "signal": "neutral",
           "impact": 2,
           "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If Trump tariffs materialize on 60 partners as signaled, EU-Mexico nearshoring and capital flight from U.S. export supply chains accelerate; legal challenges to expired tariffs may constrain policy permanence.",
+      "keyTakeaway": "If tariff pass-through persists and reshoring fails to materialize, US CPI inflation and retail margin pressure continue through 2027; if Congress negotiates durable compromise, trade-policy volatility decreases and EM export confidence improves.",
       "rawCount": 10
     },
     "food-agriculture": {
@@ -454,37 +549,37 @@
       "description": "Food security, agribusiness, and agricultural commodities",
       "items": [
         {
-          "headline": "Grain markets under pressure as U.S. dollar rises and crude oil falls; commodity price correlation weakens",
-          "summary": "Per AgroLatam, grain complex faces selling pressure as USD strength and declining crude oil prices reduce commodity price support. Inverse correlation between energy and grains persists.",
+          "headline": "Global farm productivity growth hits 50-year low as supply-chain risks and climate volatility mount; rising shipping costs threaten fertilizer and crop export markets",
+          "summary": "Per AgroLatam, global agricultural productivity has decelerated to its slowest rate in 50 years amid supply disruptions and climate pressures. Concurrently, elevated shipping costs are straining fertilizer affordability and crop-export margins in emerging markets.",
           "source": "AgroLatam",
-          "relevance": "Grain price weakness signals lower agricultural inflation input costs; supports margins for food producers but constrains farm-gate returns and agricultural credit demand.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "relevance": "Productivity collapse and shipping inflation create structural food-price inflation risk and EM rural income pressure; validates global-growth headwind and supports cautious macro outlook; impacts food-security in least-developed countries.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "high",
+          "horizon": "3-6M"
         },
         {
-          "headline": "Soybean complex hit with selling pressure; livestock futures rebound on December 3, 2026",
-          "summary": "Per Successful Farming, soybean complex recorded selling pressure in Thursday session; livestock futures rebounded. Mixed signals in agricultural commodities suggest shifting feed cost expectations.",
-          "source": "Successful Farming",
-          "relevance": "Livestock futures rebound despite soybean weakness may reflect feed-cost relief expectations; supports livestock producer margins but introduces commodity volatility.",
-          "signal": "neutral",
+          "headline": "Farmers continue to receive below-fair-market prices for crops despite global inflation; soil-health innovation investment faces scaling barrier without fast financial returns",
+          "summary": "Per Daily Asian Age and AgFunder News, agricultural producers report persistent price-margin compression despite elevated commodity valuations. Separately, regenerative-agriculture technology adoption is constrained by slow ROI visibility to smallholder farmers.",
+          "source": "Daily Asian Age / AgFunder",
+          "relevance": "Farm-price compression threatens EM rural purchasing power and agricultural investment; soil-health innovation delay undermines long-dated food-security thesis; validates agricultural supply-chain stress and EM income risk.",
+          "signal": "bearish",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "conviction": "medium",
+          "horizon": "6-12M"
         },
         {
-          "headline": "GOOD Meat Singapore cultivated meat assets seized and set for auction by creditors",
-          "summary": "Per AgFunder News exclusive, Singapore-based GOOD Meat's cultivated meat production assets (6,000-L, 4,500-L, 2,000-L bioreactors from ABEC) seized by creditors and scheduled for auction. Assets reportedly never commissioned.",
+          "headline": "Leonardo DiCaprio-backed champagne receives ROC environmental certification; Mars and Nestlé advance regenerative-agriculture commitments",
+          "summary": "Per AgFunder News, luxury consumer brands are signaling commitment to regenerative and sustainable food sourcing through certification and direct investment in soil-health programs.",
           "source": "AgFunder News",
-          "relevance": "Cultivated meat venture distress signals capital efficiency challenges in emerging foodtech; auctions may offer distressed-asset acquisition opportunity for established food companies or PE.",
-          "signal": "neutral",
+          "relevance": "Premium-brand supply-chain greening validates long-dated ESG capital allocation thesis; suggests institutional LP capital is moving toward regenerative-agriculture funding; offsets near-term farm-price compression.",
+          "signal": "bullish",
           "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
+          "conviction": "medium",
+          "horizon": "12M+"
         }
       ],
-      "keyTakeaway": "If grain and soybean prices remain pressured by USD strength, agricultural input costs decline for livestock producers; cultivated meat venture distress creates M&A opportunity for capital-efficient players.",
+      "keyTakeaway": "If farm productivity decline continues and shipping costs remain elevated, global food inflation persists and EM food-security stress rises; if premium-brand regenerative commitment scales, agricultural supply-chain transformation accelerates and long-term soil productivity recovers.",
       "rawCount": 10
     }
   }
