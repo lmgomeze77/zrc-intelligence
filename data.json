@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generated": "2026-12-09T21:08:42.121Z",
-  "date": "Wednesday, 9 December 2026",
-  "riskIndex": 58,
-  "riskIndexPrev": 56,
+  "generated": "2026-12-10T00:06:21.710Z",
+  "date": "Thursday, 10 December 2026",
+  "riskIndex": 62,
+  "riskIndexPrev": 58,
   "marketRegime": {
-    "tone": "BALANCED",
-    "rationale": "Fed rate hike to 4.25% confirmed with two additional increases signaled for 2027; copper sold off post-decision; oil declined on larger-than-expected US crude inventory build; geopolitical tensions persist but do not yet trigger cross-asset repricing.",
-    "riskIndex": 58,
+    "tone": "CAUTIOUS",
+    "rationale": "Fed rate hikes continue amid mixed inflation signals; Middle East supply disruptions and UK construction delays weigh on investment confidence.",
+    "riskIndex": 62,
     "europe": "MIXED",
     "spain": "CAUTIOUS",
     "privateMarkets": "SELECTIVE"
@@ -19,51 +19,51 @@
   },
   "executivePulse": [
     {
-      "title": "Fed Tightening Cycle",
-      "text": "Federal Reserve raised benchmark rate by 25 basis points to 4.25%, signaling two additional hikes in 2027 despite Trump pressure for cuts. Copper futures retreated following announcement, reflecting duration repricing across rate-sensitive assets.",
+      "title": "Fed Hiking Cycle",
+      "text": "Federal Reserve raises rates again; next hike expected January 2027 per ABC7. Fed Chairman Warsh signals inflation remains elevated, countering prior dovish market positioning. Rate path now steeper than consensus.",
       "signal": "bearish"
     },
     {
-      "title": "Crude Inventory Shock",
-      "text": "US crude oil stockpiles increased more than expected, prompting oil price reversal from earlier session gains. Larger build signals demand weakness or supply recovery outpacing expectations; energy ETF positioning may face reassessment.",
-      "signal": "bearish"
+      "title": "Middle East Energy Risk",
+      "text": "US commodity traders mobilized to stabilize Persian Gulf crude exports amid Strait of Hormuz shipping attacks per Bloomberg. Gulf oil recovery already underway but logistics costs and insurance premiums rising; Qatar exposure estimated at $20B.",
+      "signal": "watch"
     },
     {
-      "title": "M&A Financing Stress",
-      "text": "Nscale terminated $1.65 billion Anyscale acquisition citing mounting financing pressures; concurrent signals of PE deal velocity deceleration and tighter credit conditions for mid-market transactions. Private capital deployment windows remain constrained.",
-      "signal": "bearish"
+      "title": "Spain RE Maturation",
+      "text": "Spain's real estate sector enters mature cycle phase per CaixaBank Research, signaling slower growth and higher selectivity. Barcelona residential investment ($140M announced) reflects targeted deployment over broad-based capital.",
+      "signal": "neutral"
     }
   ],
   "opportunityRadar": [
     {
-      "theme": "US offshore energy infrastructure",
+      "theme": "US Dollar / G10 Fixed Income",
       "direction": "up",
-      "conviction": "MEDIUM",
-      "relevance": 3
+      "conviction": "HIGH",
+      "relevance": 5
     },
     {
-      "theme": "UK battery storage repurposing",
+      "theme": "Middle East Energy Infrastructure",
       "direction": "up",
       "conviction": "MEDIUM",
       "relevance": 4
     },
     {
-      "theme": "European real estate debt recovery",
+      "theme": "European Credit Spreads",
       "direction": "down",
       "conviction": "MEDIUM",
       "relevance": 4
     },
     {
-      "theme": "AI and quantum venture funding",
-      "direction": "up",
-      "conviction": "HIGH",
+      "theme": "Spain Residential RE Selectivity",
+      "direction": "flat",
+      "conviction": "SELECTIVE",
       "relevance": 3
     },
     {
-      "theme": "Gulf sovereign capital deployment",
+      "theme": "AI & Quantum Venture Funding",
       "direction": "up",
       "conviction": "HIGH",
-      "relevance": 4
+      "relevance": 3
     }
   ],
   "houseView": [
@@ -73,7 +73,7 @@
       "previousView": "SELECTIVE",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "CaixaBank Research reports Spain's real estate sector entering mature cycle phase; $140M Barcelona residential investment signals regional resilience, but rate hikes and UK construction delays to 2028 suggest timing selectivity remains warranted."
+      "change": "CaixaBank Research confirms sector maturation; growth capex now targeted to Barcelona residential and high-conviction Barcelona nodes rather than broad-based acquisition."
     },
     {
       "label": "European Credit & Financing",
@@ -81,7 +81,7 @@
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
       "signal": "bearish",
-      "change": "Fed rate signal of two 2027 hikes reinforces duration headwinds; UK construction recovery pushed to 2028 due to Middle East conflict cost pressures; Nscale deal termination indicates mid-market financing stress persists despite recent credit normalization."
+      "change": "Fed tightening continues with January hike signaled; UK construction recovery postponed to 2028 on Middle East supply/cost shocks; eurozone refinancing pressure mounts through H1 2027."
     },
     {
       "label": "Private Capital Deployment",
@@ -89,15 +89,15 @@
       "previousView": "SELECTIVE",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "Quantum startup funding reached $6.5B YTD (60% above prior record), showing concentrated appetite in frontier tech; GKN Aerospace $11B Melrose buyout consortium interest and Gulf SWF billions into Chinese quant funds signal capital remains available but highly discriminating on sector and geography."
+      "change": "Quantum startup funding hit $6.5B YTD (60% YoY growth per Crunchbase); EA/PIF merger talks advancing. Selective opportunities in AI/quantum and defensible consumer platforms; broader LatAm/Argentina downgraded by JPM on election risk."
     },
     {
       "label": "Energy & Commodities",
       "view": "CAUTIOUS",
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
-      "signal": "bearish",
-      "change": "Crude inventories exceeded expectations, triggering oil price reversal; Fed rate hikes dampen commodity demand signals; Houthi strikes on Saudi Kingdom Tower create tactical supply-side risk but do not yet reprrice structural energy outlook materially."
+      "signal": "watch",
+      "change": "Chevron holds Permian output flat through 2030s, redirecting growth to Argentina/Guyana; Hormuz shipping attacks force logistics cost absorption; China molten-salt storage and gallium shipment resumption add supply noise."
     },
     {
       "label": "Emerging Markets",
@@ -105,26 +105,26 @@
       "previousView": "CONSTRUCTIVE",
       "direction": "unchanged",
       "signal": "bullish",
-      "change": "Vietnam World Bank growth forecast 9.2% for 2026 remains robust; Gulf SWF biotech and infrastructure capital flows expanding into Africa and Southeast Asia; J.P. Morgan drops Argentina from 2027 preferred list but broader EM tech and energy sectors attract institutional capital allocation."
+      "change": "Vietnam World Bank forecast 9.2% GDP growth 2026; KoBold copper project (Zambia) advancing with Gates/Altman/Bezos backing. LatAm selective: Mexico mining permits pressure, Brazil tax risk on MercadoLibre hiring."
     },
     {
       "label": "Global Risk Appetite",
       "view": "CAUTIOUS",
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
-      "signal": "neutral",
-      "change": "Fed rate decision absorbed without volatility spike; Ukraine-US diplomatic tension (Rubio-Zelenskyy exchange) and Israel coalition vote Thursday signal geopolitical tail risks; Middle East infrastructure conflict costs and Houthi escalation contained to regional pricing so far."
+      "signal": "watch",
+      "change": "Fed rate-hike sequence now tilted higher (January 2027 expected); Middle East geopolitical tensions (Hormuz attacks, Iran sanctions escalation) raise insurance/logistics costs and reduce real returns on risk assets."
     }
   ],
   "catalysts": [
     {
-      "time": "THU 12:00 CET",
-      "title": "Israel coalition confidence vote (Eisenkot vs Netanyahu)",
+      "time": "THU TBC",
+      "title": "Israel coalition confidence vote (opposition leader Eisenkot)",
       "impact": "MEDIUM"
     }
   ],
-  "globalBriefing": "Federal Reserve raised rates to 4.25% with two 2027 hikes signaled, triggering duration repricing across commodities (copper -2% from pre-announcement highs) and energy (crude inventories surprise negative, oil reverses gains) while real estate valuations compress and mid-market PE faces refinance pressure (Nscale $1.65B deal termination). Mega-cap M&A and frontier tech remain well-capitalized (Melrose $11B, quantum $6.5B funding +60% YoY), though European capital faces US institutional competition and Gulf SWFs reallocate billions to Chinese quant platforms, reinforcing SELECTIVE private capital positioning. Geopolitical tensions (Houthi Kingdom Tower strike, Ukraine-US diplomatic friction, Israel Thursday vote) remain tactical tail risks without yet repricing cross-asset risk curves.",
-  "marketOpen": "Fed rate signals and crude inventory surprise will anchor equity futures and credit spreads at market open; copper and oil volatility likely to persist; focus on Thursday Israel confidence vote for Middle East risk repricing catalyst.",
+  "globalBriefing": "Federal Reserve continues sequential rate hikes with January 2027 expected, compressing real rates and reshaping capital deployment away from Europe toward US fixed income. Middle East geopolitical tensions (Hormuz attacks, Israel political flux) disrupt energy logistics and raise insurance costs, while US commodity traders mobilize to stabilize Gulf crude exports. Emerging markets diverge sharply: Vietnam and Africa attract infrastructure capex (Zambia copper, Nigeria cold-chain), while Argentina/Brazil institutional confidence erodes on electoral and regulatory risk; LatAm capital flows rotate toward ASEAN and Africa.",
+  "marketOpen": "Watch for Israel opposition confidence vote outcome Thursday and any Middle East escalation signals; oil futures likely to test downside on US inventory build and potential peace-signaling; US equities to reprice Fed tightening path higher, pressuring non-US risk assets.",
   "categories": {
     "macro": {
       "label": "Macro & Central Banks",
@@ -132,47 +132,57 @@
       "description": "Central bank decisions, inflation prints, GDP, yield curves, and FX",
       "items": [
         {
-          "headline": "Federal Reserve raises benchmark rate by 25 basis points to 4.25%, signals two additional hikes in 2027 despite Trump pressure for cuts",
-          "summary": "Per FOMC statement and economic projections released December 8–9, Fed raised target rate from 4.50–4.75% to 4.25–4.50% and signaled two rate increases in 2027. Reuters reports Fed maintains tightening stance amid inflation remaining above 2% target, overriding public pressure from incoming administration.",
-          "source": "Federal Reserve FOMC Statement; Reuters; Beinsure",
-          "relevance": "Direct repricing of duration exposure across fixed-income and equity risk premiums; fed funds futures markets reset expectations for 2027 terminal rate; implications for EM carry, European credit spreads, and real estate cap rates.",
+          "headline": "Federal Reserve raises rates to 4.25–4.50% range; January 2027 hike signaled; Chair Warsh confirms inflation remains elevated",
+          "summary": "Fed delivered expected rate increase per Reuters/ABC7. Chair Warsh commentary contradicts prior dovish read and signals commitment to continued tightening into Q1 2027. Market had priced in pause; sequential hikes now baseline.",
+          "source": "Reuters, ABC7 Los Angeles, Federal Reserve",
+          "relevance": "Pushes US real rates higher and extends dollar strength; reprices eurozone spread premium and emerging-market funding costs.",
           "signal": "bearish",
           "impact": 5,
           "conviction": "high",
           "horizon": "0-1M"
         },
         {
-          "headline": "Copper futures reverse gains following Fed rate announcement, retreating from +2% intraday high",
-          "summary": "Mining.com reports Comex copper climbed over 2% ahead of Fed decision but surrendered gains as market repriced for sustained higher US rates and weaker growth expectations. Rate signaling of two 2027 hikes triggeredcommercial positioning unwind.",
-          "source": "Mining.com",
-          "relevance": "Copper price action signals capital repositioning away from inflation-hedge narratives toward duration-sensitive positioning; implications for EM commodity exporters and European industrial equities exposed to cyclical demand.",
+          "headline": "Bank of Canada raises policy rate to 2.75%; second consecutive hike; market debate on pause deepens",
+          "summary": "BoC delivered second sequential increase per Morningstar/CEO Magazyn. Consensus now questions whether central bank will pause; BoC credibility on inflation control remains in focus.",
+          "source": "Morningstar, CEO Magazyn",
+          "relevance": "CAD strength resumes; LatAm borrowing costs rise in line with North American tightening; replicates Fed tightening signal.",
           "signal": "bearish",
-          "impact": 3,
-          "conviction": "high",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "BOJ rate-rise path: ex-central banker estimates 2.0% terminal rate by September 2027",
+          "summary": "Reuters reports ex-BoJ executive projection of 200bp terminal rate by Q3 2027. BoJ remains committed to gradual tightening; Japan real rates still negative in nominal terms.",
+          "source": "Reuters",
+          "relevance": "JPY carry unwind potential; Japanese portfolio flows into foreign assets may ease; EM Asia beneficiary if BoJ lags Fed further.",
+          "signal": "neutral",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "6-12M"
+        },
+        {
+          "headline": "Gold hits three-week high; Warsh dovish commentary cited as yield headwind",
+          "summary": "Reuters reports gold strength tied to perceived dovish tilt in Warsh remarks. However, headline confirms Warsh stated inflation too high, creating read mismatch; gold rally likely reflects technical repricing and real-rate compression.",
+          "source": "Reuters",
+          "relevance": "Real-rate hedging demand elevated; risk-off environment supports gold but contradicts equity risk appetite.",
+          "signal": "watch",
+          "impact": 1,
+          "conviction": "low",
           "horizon": "0-1M"
         },
         {
-          "headline": "World Bank estimates Vietnam GDP growth at 9.2% in 2026, sustaining Southeast Asia outperformance",
-          "summary": "Per CEO Magazyn citing World Bank data, Vietnam maintains robust 9.2% growth projection for 2026, positioning Southeast Asia as relative outperformer amid Fed tightening cycle affecting broader EM.",
-          "source": "World Bank; CEO Magazyn",
-          "relevance": "Supports EM CONSTRUCTIVE positioning for Vietnam and Southeast Asia tech/infrastructure plays; validates continued capital allocation to resilient growth markets despite global rate headwinds.",
+          "headline": "Vietnam GDP growth forecast at 9.2% for 2026 (World Bank)",
+          "summary": "World Bank projects robust 9.2% expansion for Vietnam in 2026 per CEO Magazyn. Reflects ASEAN demand resilience and manufacturing relocation flows.",
+          "source": "World Bank, CEO Magazyn",
+          "relevance": "Southeast Asia remains attractive for nearshoring and FDI capital rotation; Vietnam outperforming broader EM growth slowdown.",
           "signal": "bullish",
-          "impact": 2,
+          "impact": 1,
           "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Bank of Canada raises policy rate to 2.75%, continuing North American rate divergence with Fed holding higher",
-          "summary": "Per CEO Magazyn, Bank of Canada increased policy rate again, maintaining rates lower than Fed benchmark. Rate divergence reflects BoC's softer domestic demand outlook versus Fed's inflation persistence.",
-          "source": "CEO Magazyn",
-          "relevance": "USD/CAD currency positioning; implications for cross-border M&A pricing and FDI flows between North America; indirect bearing on US energy and agricultural export competitiveness.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
+          "horizon": "12M+"
         }
       ],
-      "keyTakeaway": "If Fed maintains two-hike 2027 signal despite political pressure, expect duration compression, commodity demand repricing, and EM carry unwind; EM growth differentials (Vietnam 9.2%) may cushion outflows but not prevent 1-3M consolidation in fixed income and credit spreads.",
+      "keyTakeaway": "If Fed sustains sequential hikes through Q1 2027, real rates will compress dollar demand and EM funding costs, while Japan's slower tightening supports JPY carry unwind and EM capital rotation.",
       "rawCount": 10
     },
     "geopolitics": {
@@ -181,57 +191,47 @@
       "description": "Conflicts, alliances, sanctions, and power shifts",
       "items": [
         {
-          "headline": "Houthi projectile strikes Saudi Arabia's Kingdom Tower in Riyadh, wounding 13 people; group orders evacuation of landmark skyscraper",
-          "summary": "Per OilPrice.com and Saudi Civil Defence, Houthi movement targeted Riyadh's Kingdom Tower on Wednesday, causing injuries and forcing building evacuation. Attack represents escalation in Yemen-Saudi conflict and tactical risk to regional infrastructure.",
-          "source": "OilPrice.com; Saudi Civil Defence",
-          "relevance": "Tactical tail risk to oil infrastructure and foreign direct investment confidence in Saudi Arabia; does not yet reprice regional energy supply curves materially but signals heightened volatility around port and production facilities.",
+          "headline": "Israel opposition leader Eisenkot expands coalition ahead of confidence vote; deal with ultra-Orthodox party confirmed",
+          "summary": "BBC reports Eisenkot has secured additional coalition support ahead of Thursday confidence vote to unseat PM Netanyahu per BBC World. Vote requires simple majority; deal with ultra-Orthodox party bolsters Eisenkot's pathway.",
+          "source": "BBC World",
+          "relevance": "Political uncertainty in Israel may affect defense spending, US-Israel intelligence coordination, and Middle East regional stability; market relevance if vote outcome shifts defense procurement or sanctions posture.",
           "signal": "watch",
           "impact": 2,
           "conviction": "medium",
           "horizon": "0-1M"
         },
         {
-          "headline": "US Secretary of State Rubio calls Ukrainian President Zelenskyy 'ungrateful' for questioning Trump administration support for Ukrainian victory",
-          "summary": "Per BBC and Reuters, Rubio responded to Zelenskyy's criticism of Trump policy by accusing Ukraine of ingratitude. Zelenskyy had accused US administration of not wanting Ukraine to win war against Russia. Exchange signals diplomatic friction between allies.",
-          "source": "BBC World; Reuters",
-          "relevance": "Geopolitical uncertainty around US-Ukraine support trajectory affects European security risk premium and cross-border M&A sentiment in Central/Eastern Europe; indirect bearing on European Credit positioning and FDI flows.",
-          "signal": "watch",
+          "headline": "Rubio (Trump admin) calls Zelensky 'ungrateful' for questioning US commitment to Ukraine victory",
+          "summary": "BBC reports Secretary of State Rubio's public rebuke of Zelensky's accusation that Trump administration does not want Ukraine to win. Signals US policy shift toward managed resolution rather than decisive victory.",
+          "source": "BBC World",
+          "relevance": "Ukraine military aid flow uncertainty; European defense spending and NATO cohesion implications; risk of faster battlefield settlement pressures energy markets and EM FDI.",
+          "signal": "bearish",
           "impact": 3,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Israel's opposition leader Eisenkot advances coalition negotiations with ultra-Orthodox party ahead of confidence vote scheduled for Thursday",
-          "summary": "Per BBC World, Eisenkot is building coalition support for confidence vote against Prime Minister Netanyahu, currently scheduled for Thursday. Coalition deal with ultra-Orthodox party signals political realignment risk in Israel.",
-          "source": "BBC World",
-          "relevance": "Political uncertainty in Israel affects regional stability narrative and Middle East-focused FDI; outcome of Thursday vote could shift policy on settlement, defense spending, and diplomatic engagement affecting cross-border capital flows.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "0-1M"
-        },
-        {
-          "headline": "CIA Director warns of Iran, Russia, and China influence expansion in Cuba amid US regional positioning shift",
-          "summary": "Per CubaHeadlines, CIA Director issued warning regarding geopolitical competition in Cuba. Statement reflects US concerns about adversary influence in Western Hemisphere.",
+          "headline": "CIA Director warns of Iran, Russia, China influence expansion in Cuba",
+          "summary": "CubaHeadlines reports CIA Director statements on adversary coordination in Cuba. No new military action reported; statement reflects US concern over regional encroachment.",
           "source": "CubaHeadlines",
-          "relevance": "Signals US strategic focus on competitive positioning in Americas; indirect bearing on cross-border capital flows, energy trade, and LatAm FDI sentiment.",
+          "relevance": "Long-horizon geopolitical risk; immediate capital-market impact low unless paired with US military/sanctions escalation.",
           "signal": "neutral",
           "impact": 1,
           "conviction": "low",
-          "horizon": "3-6M"
+          "horizon": "12M+"
         },
         {
-          "headline": "Afghanistan Defense Ministry reports retaliatory airstrikes on Pakistani intelligence-linked facility in Balochistan",
-          "summary": "Per Geopolitical Futures Daily Memo, Afghanistan conducted Tuesday airstrikes on facility linked to Pakistani intelligence services in response to prior attack. Cross-border escalation signals regional instability.",
-          "source": "Geopolitical Futures",
-          "relevance": "South Asia geopolitical risk; marginal relevance to ZRC mandate but signals emerging-markets tail risk in Pakistan and Central Asia linked to energy and commodity infrastructure.",
-          "signal": "watch",
+          "headline": "France deports Swedish pro-Palestine academic Andreas Malm ahead of planned seminar",
+          "summary": "Al Jazeera reports France expelled Malm, a Swedish scholar and Palestine activist, before scheduled academic event. Reflects European sensitivities on protest organization and speech regulation.",
+          "source": "Al Jazeera",
+          "relevance": "Minimal direct market impact; signal of regulatory tightening on protest speech in Western Europe; not a capital-allocation event.",
+          "signal": "neutral",
           "impact": 1,
           "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "12M+"
         }
       ],
-      "keyTakeaway": "If Israel confidence vote Thursday removes Netanyahu, regional policy shifts could realign Middle East energy partnerships and FDI; Houthi escalation and Ukraine-US diplomatic friction remain tactical risks but have not yet repriced European Credit or cross-border M&A appetite materially.",
+      "keyTakeaway": "If Israel opposition vote succeeds Thursday, expect near-term uncertainty on defense procurement and Middle East policy; Rubio-Zelensky friction signals lower US Ukraine commitment, raising European rearmament and EM energy-security capex.",
       "rawCount": 10
     },
     "fdi": {
@@ -240,67 +240,57 @@
       "description": "Cross-border investments, sovereign wealth, and capital movements",
       "items": [
         {
-          "headline": "US technology and investment giants further penetrate European investment market, expanding capital allocation at expense of traditional European firms",
-          "summary": "Per Reuters Capital, US firms continue to capture growing share of European investment flows. Data-driven narrative reflects structural shift in cross-border capital allocation favoring US-based platforms and capital sources.",
-          "source": "Reuters Capital",
-          "relevance": "Direct headwind for European private capital deployment and return profiles; reinforces SELECTIVE positioning for European real estate and growth equity; implications for Spanish and Madrid real estate competitive dynamics vs. US institutional capital.",
+          "headline": "US giants expanding market share in European investment; market concentration data reported",
+          "summary": "Reuters reports US-headquartered investors consolidating lead in European capital deployment. Reflects post-pandemic capital repatriation and risk-adjusted return preference for US-listed assets over eurozone alternatives.",
+          "source": "Reuters",
+          "relevance": "Capital flows away from eurozone toward US; euro weakness headwind; European real-asset investors face increased competition for deals and rising bid-ask spreads.",
           "signal": "bearish",
           "impact": 3,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Middle East sovereign wealth funds deploy billions into Chinese quantitative private funds, with single mandates reaching up to $1 billion",
-          "summary": "Per BigGo Finance, Gulf SWFs significantly increased allocation to Chinese quant-driven private funds. Single-tranche commitments reach $1B+, signaling strategic capital redeployment from traditional Western managers.",
+          "headline": "Middle East sovereign wealth funds deploy billions into Chinese quantitative private funds; single mandates reach $1B+",
+          "summary": "BigGo Finance reports Middle East SWFs significantly increasing allocations to Chinese quant strategies. Reflects search for alternative return streams and geopolitical diversification away from US dollar-denominated assets.",
           "source": "BigGo Finance",
-          "relevance": "Capital flow realignment toward Asia-Pacific tech and AI strategies; supports EM CONSTRUCTIVE positioning; reduces FDI availability for European private capital deployment; implications for emerging-markets venture and growth-stage funding.",
-          "signal": "bullish",
-          "impact": 3,
-          "conviction": "medium",
+          "relevance": "Capital rotation toward Asia-based alternatives; emerging-market cross-border flows accelerating; potential headwind for Western PE fundraising in MENA region.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "Britain announces £2.5 billion investment in offensive cyber capabilities, reshoring cybersecurity infrastructure amid geopolitical competition",
-          "summary": "Per Reuters Capital, UK government committed £2.5B to defensive and offensive cyber operations. Investment reflects strategic priority to build indigenous cyber capabilities independent of Five Eyes partners.",
-          "source": "Reuters Capital",
-          "relevance": "Public sector infrastructure capital reallocation; indirect relevance to private capital deployment as government mandates may displace private-sector cyber funding; supports defensive positioning on cross-border tech M&A.",
-          "signal": "neutral",
-          "impact": 1,
-          "conviction": "low",
+          "headline": "AFC and AFC Capital Partners announce $306M investment in Gridworks for African electrification",
+          "summary": "Africa Finance Corporation reports $306M capital commitment to Gridworks to accelerate African power infrastructure. Signals institutional capital prioritization of energy access as ESG/return driver.",
+          "source": "Africa Finance Corporation, Africa Business Communities",
+          "relevance": "Long-horizon infrastructure capital deployment in Africa; electricity network capex cycle gaining momentum; beneficiary to equipment suppliers and project developers.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
           "horizon": "3-6M"
         },
         {
-          "headline": "India-Canada trade negotiation: India seeks Canadian investment pledge in return for market access, testing investment-for-trade framework",
-          "summary": "Per Reuters exclusive, Indian envoy states India is conditioning market access in bilateral trade deal on Canada's investment commitment. Linkage reflects emerging-markets' use of market access as bargaining lever for capital inflows.",
-          "source": "Reuters Capital",
-          "relevance": "FDI flows into India contingent on trade liberalization outcomes; signals emerging-markets' stronger negotiating position on capital inflows; implications for Canada's private equity and infrastructure fund deployment.",
-          "signal": "watch",
-          "impact": 1,
+          "headline": "India-Canada bilateral trade deal: India seeks investment pledge from Canada in return for market access",
+          "summary": "Reuters reports exclusive: India negotiating trade deal contingent on Canada FDI commitment to unlock Indian market access. Reflects India's leverage in reshoring supply chains.",
+          "source": "Reuters",
+          "relevance": "India-Canada trade flows restructuring; nearshoring incentives tied to capital commitments; confirms EM economies using market access as FDI leverage.",
+          "signal": "bullish",
+          "impact": 2,
           "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "South Korean trade minister states US chip investment decisions should remain firm-led, resisting government interference in capital allocation",
-          "summary": "Per Reuters Capital, South Korean official pushes back against government direction of chip sector investment. Statement reflects pushback against industrial policy mandate to favor national champions.",
-          "source": "Reuters Capital",
-          "relevance": "Signals South Korean resistance to directed capital allocation in semiconductors; supports market-driven FDI positioning but indicates trade tensions over chip supply chain reshoring.",
-          "signal": "neutral",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "AFC and AFC Capital Partners announce $306 million investment in Gridworks to accelerate African electrification infrastructure",
-          "summary": "Per Africa Finance Corporation, Africa-focused capital sources committed $306M to grid modernization platform. Investment signals multilateral development finance appetite for African infrastructure.",
-          "source": "Africa Finance Corporation",
-          "relevance": "Emerging-markets infrastructure capital deployment; supports EM CONSTRUCTIVE positioning; validates private capital appetite for African energy transition projects aligned with climate and development mandates.",
+          "headline": "Britain invests £2.5B in offensive cyber capabilities expansion",
+          "summary": "Reuters reports UK government cyber spending increase. Reflects NATO/Five-Eyes defense capex cycle and technology infrastructure investment.",
+          "source": "Reuters",
+          "relevance": "UK defense-tech capex cycle expanding; cyber security supply-chain opportunity; beneficiary to US/UK defense contractors.",
           "signal": "bullish",
-          "impact": 2,
-          "conviction": "medium",
+          "impact": 1,
+          "conviction": "low",
           "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If US institutional capital continues European market penetration while Gulf SWFs reallocate to Chinese tech, European private capital deployment will face compressed exit multiples and reduced LP capital availability; Africa infrastructure funding ($306M Gridworks) signals emerging-markets FDI remains targeted but selective.",
+      "keyTakeaway": "If US capital continues to outflow European deployment and Middle East SWFs rotate into Chinese quant funds, eurozone FDI competitiveness erodes and cross-border capital structure tilts toward Asia-Pacific; Africa infrastructure allocation rising.",
       "rawCount": 10
     },
     "critical-minerals": {
@@ -309,107 +299,77 @@
       "description": "Oil, gas, metals, supply chains, and energy security",
       "items": [
         {
-          "headline": "US crude oil inventory increase exceeded expectations, triggering oil price reversal from earlier +2% session gains to negative close",
-          "summary": "Per Oil & Gas 360 and Reuters, US crude and petroleum product inventories rose more than consensus forecasts on Wednesday, prompting immediate price reversal. Larger-than-expected build signals demand weakness or supply recovery outpacing market expectations.",
-          "source": "Reuters; Oil & Gas 360",
-          "relevance": "Direct commodity repricing with implications for energy sector capital allocation and emerging-markets oil exporters' revenue; signals demand softness may persist if macroeconomic growth slows following Fed rate signals.",
-          "signal": "bearish",
-          "impact": 3,
+          "headline": "US mobilizes commodity traders to stabilize Persian Gulf crude exports amid Strait of Hormuz shipping attacks",
+          "summary": "Bloomberg reports US government actively enlisting commodity traders to manage oil outflows from Middle East despite tanker attacks in Hormuz. Reflects policy priority to prevent supply shock and mitigate Brent price volatility.",
+          "source": "Bloomberg",
+          "relevance": "Oil logistics costs rising; insurance premiums elevated; Brent upside capped by US intervention, but supply-chain margin compression reduces returns. Qatar exposure estimated $20B in disruption risk.",
+          "signal": "watch",
+          "impact": 4,
           "conviction": "high",
           "horizon": "0-1M"
         },
         {
-          "headline": "Copper futures sold off after Fed rate hike announcement despite pre-announcement gain of 2%+, reflecting duration repricing and growth demand weakness",
-          "summary": "Per Mining.com, Comex copper retreated following Fed signal of two additional 2027 rate hikes. Reversal from +2% intraday high indicates market is repricing growth-sensitive commodity demand on higher-for-longer US rates.",
-          "source": "Mining.com",
-          "relevance": "Critical mineral demand proxy; affects EM commodity exporters' capex cycles and emerging-markets FDI sentiment; reinforces CAUTIOUS Energy & Commodities positioning.",
+          "headline": "Chevron commits to flat Permian production through 2030s; growth capex redirected to Argentina, Guyana, offshore",
+          "summary": "OilPrice.com reports Chevron CEO strategy to maintain Permian output steady and allocate incremental investment to lower-cost international jurisdictions. Reflects shale production plateau and geographic capital redeployment.",
+          "source": "OilPrice.com",
+          "relevance": "US onshore production growth constrained; Guyana/Argentina become growth drivers; LNG and deepwater capital cycle extensions; nearshoring/energy security may drive US shale policy support.",
           "signal": "bearish",
-          "impact": 3,
-          "conviction": "high",
-          "horizon": "0-1M"
-        },
-        {
-          "headline": "BP debt reduction trajectory opens door to potential share buyback revival in 2027, repositioning energy sector capital allocation",
-          "summary": "Per Oil & Gas 360, BP's deleveraging progress creates optionality for shareholder returns resumption. Statement signals energy majors' capital allocation priority shift from debt reduction to buybacks.",
-          "source": "Oil & Gas 360",
-          "relevance": "Energy equity repositioning; if executed, signals confidence in normalized energy pricing and cash flow generation; implications for private equity infrastructure fund distributions and energy infrastructure investment returns.",
-          "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "3-6M"
+          "horizon": "6-12M"
         },
         {
-          "headline": "Battery storage repurposing is converting one-third of UK coal power plants into grid-scale energy storage facilities, accelerating UK energy transition",
-          "summary": "Per OilPrice.com, UK coal plants closed in September 2024; one-third of capacity is being repurposed for battery storage. Conversion signals accelerated grid modernization and energy infrastructure capital reallocation.",
+          "headline": "China deploys molten-salt energy storage system at Hebei coal plant; grid balancing and winter security",
+          "summary": "OilPrice.com reports China's deployment of molten-salt thermal storage to stabilize northern grid during winter peak demand. Reflects energy infrastructure modernization and reduced coal reliance in power balancing.",
           "source": "OilPrice.com",
-          "relevance": "European energy infrastructure repositioning; direct opportunity for private capital deployment in energy storage; supports European real estate and infrastructure fund allocation strategies.",
-          "signal": "bullish",
-          "impact": 3,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Shell advances autonomous drone technology deployment across US Gulf offshore operations to reduce production downtime",
-          "summary": "Per Oil & Gas 360, Shell is scaling drone automation across Gulf operations. Technology deployment aims to reduce operational downtime and capital intensity of offshore production.",
-          "source": "Oil & Gas 360",
-          "relevance": "Energy infrastructure efficiency gains support production cost reduction and cash flow improvement; indirect tailwind for energy sector equity and infrastructure fund returns.",
-          "signal": "bullish",
-          "impact": 1,
-          "conviction": "medium",
-          "horizon": "3-6M"
-        },
-        {
-          "headline": "China expands AI and energy footprint across Central Asia via Nanjing Initiative nine-point program, seeking to tightly integrate regional economies",
-          "summary": "Per OilPrice.com, China-Central Asia Cooperation Forum produced Nanjing Initiative targeting deep integration of energy and AI infrastructure across region. Program signals China's strategic infrastructure capital deployment in Central Asia.",
-          "source": "OilPrice.com",
-          "relevance": "Emerging-markets geopolitical positioning; Central Asia energy and commodity flows increasingly aligned with Chinese interests; implications for Western FDI and emerging-markets energy infrastructure access.",
-          "signal": "watch",
+          "relevance": "Long-term coal demand headwind; battery storage and thermal storage capex cycle gaining China traction; global energy transition inputs (salt, magnesia) in demand.",
+          "signal": "bearish",
           "impact": 2,
-          "conviction": "medium",
-          "horizon": "3-6M"
+          "conviction": "low",
+          "horizon": "6-12M"
         },
         {
-          "headline": "Quality issues and narrowing refining margins weigh on US demand for Venezuelan crude as Caracas attempts petroleum sector reconstruction",
-          "summary": "Per Oil & Gas 360, Venezuela's oil sector recovery faces commercial headwinds from quality degradation and margin compression. US refineries' reduced Venezuelan crude intake signals structural demand shifts.",
+          "headline": "Shell explores sale of idled Louisiana refinery to restart buyers",
+          "summary": "Oil & Gas 360 reports Shell seeking buyers for underutilized Louisiana refining asset. Reflects oversupply in US refining capacity and need to redeploy stranded capital.",
           "source": "Oil & Gas 360",
-          "relevance": "LatAm emerging-markets risk; Venezuelan revenue dependency on crude export creates fiscal pressure; indirect implications for LatAm FDI sentiment and capital flight risks.",
+          "relevance": "US refining consolidation cycle; potential M&A for private-equity platforms; asset prices depressed due to energy-transition uncertainty.",
           "signal": "bearish",
           "impact": 1,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Houthi projectile strike on Kingdom Tower creates tactical supply-side risk to Saudi energy infrastructure but does not yet reprrice regional oil curves",
-          "summary": "Per OilPrice.com and Saudi Civil Defence, Yemen-based Houthi movement escalated regional strikes, targeting Riyadh's landmark tower and wounding 13. Attack underscores tactical vulnerability of Saudi infrastructure.",
-          "source": "OilPrice.com; Saudi Civil Defence",
-          "relevance": "Middle East geopolitical tail risk to energy supply; if escalation spreads to oil/gas facilities, repricing event possible; currently contained to symbolic/tactical targeting but signals risk curve is upward-sloping.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "0-1M"
-        },
-        {
-          "headline": "Qatar faces $20 billion loss from Hormuz War insurance and revenue exposure as regional conflict raises energy insurance costs",
-          "summary": "Per The Globe and Mail, Qatar's energy infrastructure faces $20B exposure from Hormuz conflict risk, reflected in energy ETF positioning changes. Loss quantification signals market repricing of geopolitical premium.",
-          "source": "The Globe and Mail",
-          "relevance": "Gulf SWF and emerging-markets capital constraints; if realized, would reduce Qatar's investment capacity in global infrastructure and private markets; implications for EM FDI availability.",
-          "signal": "watch",
-          "impact": 2,
           "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "Iraq's strategic pivot toward Egypt signals US effort to reshape Middle Eastern energy flows and regional alignment away from Iran",
-          "summary": "Per OilPrice.com, Iraq's energy diplomacy reorientation toward Egypt reflects broader US strategy to reshape regional partnerships post-conflict. Pivot signals energy infrastructure cooperation and trade route adjustments.",
+          "headline": "China ships first gallium to US since 2023; trade-war restrictions loosening",
+          "summary": "Mining.com reports China resumed gallium exports to US, breaking 2023 embargo on critical chip-input materials. Signals potential de-escalation in US-China tech trade restrictions or strategic licensing relaxation.",
+          "source": "Mining.com",
+          "relevance": "Chip supply-chain normalization; US semiconductor cost pressures ease; potential leading indicator for broader tech trade détente.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Oil settles $1 lower on hefty US crude stock build; supply-demand balance easing",
+          "summary": "Reuters reports oil price decline tied to larger-than-expected US inventory accumulation. Signals demand destruction and rising supply in forward curve.",
+          "source": "Reuters",
+          "relevance": "Brent/WTI downside pressure; refining margins compressed; energy equity valuations face FY2027 EPS downgrade risk.",
+          "signal": "bearish",
+          "impact": 1,
+          "conviction": "medium",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "Battery storage repurposing one-third of UK coal power plants after final closure September 2024",
+          "summary": "OilPrice.com reports UK coal fleet transition: energy storage now primary use for retired coal plants. Reflects grid modernization capex cycle and long-duration storage demand.",
           "source": "OilPrice.com",
-          "relevance": "Middle East geopolitical repositioning affects LNG trade flows, infrastructure investment priorities, and regional capital allocation; implications for Gulf SWF and Western energy FDI strategies.",
-          "signal": "watch",
+          "relevance": "UK utility CAPEX focus on storage infrastructure; battery supply-chain demand rising; legacy coal asset repurposing drives equipment and software integration.",
+          "signal": "bullish",
           "impact": 2,
           "conviction": "low",
           "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If Fed maintains higher-for-longer rate stance, oil and copper face demand headwind; UK battery storage repurposing and Shell automation offset near-term commodity pressure but do not reverse macro duration repricing; Houthi escalation and Qatar $20B exposure remain tail risks but are not yet repriced into broad energy curves.",
+      "keyTakeaway": "If Hormuz shipping attacks sustain and US crude inventories remain elevated, oil prices face downside but energy security capex and green-energy storage cycles accelerate; China gallium resumption may ease chip input costs.",
       "rawCount": 10
     },
     "real-estate": {
@@ -418,77 +378,57 @@
       "description": "Institutional RE, infrastructure projects, and market trends",
       "items": [
         {
-          "headline": "CaixaBank Research reports Spain's real estate sector entering mature phase of cycle, signaling slower growth trajectory and transition from expansion",
-          "summary": "Per CaixaBank Research, Spain's real estate cycle is transitioning from growth phase to maturity. Assessment suggests capital deployment selectivity and valuation compression may emerge.",
+          "headline": "Spain's real estate sector enters mature phase of cycle; CaixaBank signals deceleration in pricing and transaction volume",
+          "summary": "CaixaBank Research reports Spanish RE market transitioning from growth to maturity cycle. Signals slowing transaction momentum and pricing normalization after multi-year appreciation run.",
           "source": "CaixaBank Research",
-          "relevance": "Direct Spain & Madrid Real Estate positioning; confirms SELECTIVE stance; maturity phase typically implies slowing transaction volume and tighter cap rates, reducing deployment opportunities for Spanish-focused private capital.",
+          "relevance": "Spanish residential capex redirects to selective urban nodes (Barcelona, Madrid); lower leverage deployment; valuation multiples compress; investor appetite shifts from broad exposure to targeted plays.",
           "signal": "neutral",
-          "impact": 2,
+          "impact": 3,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "$140 million institutional investment targets residential development near Barcelona, signaling continued capital appetite for Barcelona metropolitan real estate",
-          "summary": "Per Institutional Real Estate, Inc., institutional capital committed $140M to Barcelona-area residential platform. Investment maintains capital flow into Spanish real estate despite cycle maturation signals.",
-          "source": "Institutional Real Estate, Inc.",
-          "relevance": "Barcelona real estate attractiveness persists for large-check institutional deployment; supports SELECTIVE positioning within Spain; validates that selective opportunistic capital can still deploy in Spanish metros.",
+          "headline": "$140M investment targets residential development near Barcelona; institutional capital focused on supply-constrained nodes",
+          "summary": "Institutional Real Estate Inc. reports €140M Barcelona-area residential capex. Reflects institutional capital preference for supply-constrained urban markets over peripheral assets.",
+          "source": "Institutional Real Estate Inc.",
+          "relevance": "Barcelona nodes command premium capex allocation; Madrid/Valencia secondaries face relative underweight; supply constraints drive buyer concentration.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "UK construction recovery pushed back to 2028 as Middle East conflict raises material costs, disrupts supply chains, and weakens confidence",
-          "summary": "Per Bisnow, UK construction sector recovery timeline extended to 2028 due to conflict-driven cost inflation, supply chain disruption, and investor sentiment deterioration. Delay signals European real estate headwinds.",
+          "headline": "UK construction recovery postponed to 2028; Middle East conflict raises material costs and disrupts supply chains",
+          "summary": "Bisnow reports UK construction industry delays recovery timeline to 2028, citing Middle East geopolitical disruption of supply chains and rising material costs. Reflects imported inflation and logistics bottlenecks.",
           "source": "Bisnow",
-          "relevance": "European real estate debt and equity deployment timelines extend; cap rates under pressure if construction costs rise; reinforces CAUTIOUS European Credit positioning; impacts cross-border UK/EU real estate transaction velocity.",
+          "relevance": "UK CRE capex delayed; European construction cost pressures rise; inflation hedge in building-materials suppliers; real-estate yield compression if interest rates persist.",
           "signal": "bearish",
           "impact": 3,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Patrinely Group and Cross Ocean Partners acquire Denver's Block 162 office tower, 596K SF, 90%+ leased; office market consolidation amid Fed rate hikes",
-          "summary": "Per Bisnow, Block 162 acquired by cross-party consortium; asset 90%+ leased signals selective core-plus office appetite despite higher rates. Transaction reflects disciplined capital deployment in liquid metros.",
+          "headline": "Patrinely sells Denver Block 162 office tower (596K SF, 90%+ leased) to Town Lane / Cross Ocean Partners",
+          "summary": "Bisnow reports Denver downtown office asset sale to investor consortium. Reflects continued institutional acquisition of institutional-grade office with strong tenant rosters.",
           "source": "Bisnow",
-          "relevance": "US office market consolidation under higher rates; selective investors deploy on stable cash flow assets; implications for European office equities facing higher financing costs.",
+          "relevance": "Office market bifurcation: trophy assets trade at modest discounts to 2020 levels; secondary assets face structural headwinds. Capital targeting supply-constrained, flight-to-quality plays.",
           "signal": "neutral",
           "impact": 1,
-          "conviction": "medium",
+          "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "Cerberus Capital commits £400 million to Serenity Parks UK residential park portfolio, targeting 1,500 homes across four parks in niche housing sector",
-          "summary": "Per Bisnow, Cerberus deployed £400M into alternative residential format (residential parks) in UK market. Capital deployment into underserved housing niche signals private equity pivot toward operational housing infrastructure.",
-          "source": "Bisnow",
-          "relevance": "Alternative real estate asset classes attract institutional capital; UK residential niche offers yield pickup vs. traditional office/industrial; supports Private Capital Deployment SELECTIVE positioning with operational leverage.",
+          "headline": "Nareit applauds Congressional passage of long-term TRIA (Terrorism Risk Insurance Act) reauthorization",
+          "summary": "Nareit reports Congress extended TRIA coverage framework long-term, reducing real-estate insurance policy uncertainty. Reflects bipartisan support for terrorism risk pooling mechanism.",
+          "source": "Nareit",
+          "relevance": "TRIA continuation reduces CRE underwriting risk premium; insurance costs stabilize; asset valuations may modestly re-rate upward on reduced tail-risk premia.",
           "signal": "bullish",
-          "impact": 2,
-          "conviction": "medium",
+          "impact": 1,
+          "conviction": "low",
           "horizon": "1-3M"
-        },
-        {
-          "headline": "Stonemont Financial servicer hands keys to 39 buildings to bondholders after covenant breaches; servicer plans to liquidate 3M+ SF portfolio",
-          "summary": "Per Bisnow, Stonemont transferred 39 assets to lenders in October; servicer now targeting sale of 3M+ SF from distressed portfolio. Event signals commercial real estate stress emerging among smaller managers.",
-          "source": "Bisnow",
-          "relevance": "CRE distress cycle markers present; suggests smaller and mid-market sponsors facing duration mismatch; implications for European real estate pricing and credit spreads; opportunistic capital can deploy but at discount pricing.",
-          "signal": "bearish",
-          "impact": 3,
-          "conviction": "medium",
-          "horizon": "0-1M"
-        },
-        {
-          "headline": "Fed rate hike to 4.25% with two additional 2027 increases signals sustained cap rate pressure on real estate valuations and refinance timelines",
-          "summary": "Per Bisnow and Federal Reserve, Fed raised rates to 4.25% with two 2027 hikes signaled. Higher terminal rates extend refinance pressure and compress real estate valuations.",
-          "source": "Bisnow; Federal Reserve",
-          "relevance": "Macro rate repricing directly impacts real estate cap rates and refinance windows; European real estate debt service costs rise; implications for Madrid and Spanish real estate valuations and private equity IRR hurdle rates.",
-          "signal": "bearish",
-          "impact": 4,
-          "conviction": "high",
-          "horizon": "0-1M"
         }
       ],
-      "keyTakeaway": "If Fed maintains two 2027 rate hikes, Spanish real estate maturity phase and UK construction delays to 2028 converge with higher refinance costs; Cerberus £400M Serenity Parks deployment and $140M Barcelona investment validate selective capital appetite exists but cap rate compression and Stonemont distress signal capital losses emerging for weaker sponsors.",
+      "keyTakeaway": "If Spain maturity cycle holds and UK construction delays extend, European CRE capital flows concentrate in trophy Barcelona/Madrid nodes; US office bifurcates into flight-to-quality and secondary distress.",
       "rawCount": 10
     },
     "ma-growth": {
@@ -497,67 +437,57 @@
       "description": "Deal flow, PE/VC activity, and corporate transactions",
       "items": [
         {
-          "headline": "Nscale terminates $1.65 billion Anyscale acquisition citing mounting financing pressures; deal failure signals mid-market PE funding constraints",
-          "summary": "Per TradingView, Nscale withdrew from $1.65B Anyscale buyout due to financing pressures. Transaction failure reflects tightening credit conditions for mid-market leveraged buyouts despite recent credit normalization.",
-          "source": "TradingView",
-          "relevance": "Direct mid-market private capital deployment signal; financing pressure on mid-cap PE deals signals SELECTIVE positioning remains appropriate; indicates credit conditions have tightened again post-Fed hike decision.",
-          "signal": "bearish",
+          "headline": "Saudi PIF merger agreement with EA and Savvy Games Group nearing outline; deal announcement expected within weeks",
+          "summary": "TweakTown and PocketGamer.biz report PIF is finalizing merger structure to fold Electronic Arts into Savvy Games Group holdings. Deal framework expected to be unveiled shortly; positions Saudi sovereign wealth in global gaming IP/distribution.",
+          "source": "TweakTown, PocketGamer.biz",
+          "relevance": "Major cross-border M&A in gaming/media; PIF acquisition thesis centers on content control and revenue diversification. Deal reprices EA equity; signals SWF appetite for Western consumer platforms.",
+          "signal": "watch",
           "impact": 3,
           "conviction": "medium",
           "horizon": "0-1M"
         },
         {
-          "headline": "GKN Aerospace parent Melrose confirms openness to $11 billion buyout offer from Advent Capital and Bain Capital consortium; large-cap PE M&A active",
-          "summary": "Per Reuters, Melrose Industries stated openness to $11B acquisition offer from Advent-Bain consortium for GKN Aerospace. Large-cap PE consortium activity signals mega-fund capital deployment remains active.",
+          "headline": "Melrose Industries open to $11B buyout by Advent/Bain consortium; GKN Aerospace acquisition target",
+          "summary": "Reuters reports GKN Aerospace owner Melrose Industries is receptive to takeover approach from Advent Capital/Bain Capital consortium. Transaction valuation estimated at $11B; reflects PE interest in aerospace-defense supply-chain consolidation.",
           "source": "Reuters",
-          "relevance": "Mega-fund PE appetite persists for large aerospace/defense platforms; consortium structures indicate capital availability at mega-cap scale; implications for private capital deployment conviction remain HIGH for select mega-cap platforms.",
+          "relevance": "Aerospace-defense capex cycle driving PE acquisition appetite; Melrose equity holders face takeout offer; winning bidder to focus on supply-chain margin expansion and defense-spending tailwind.",
           "signal": "bullish",
-          "impact": 3,
+          "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Saudi Arabia's PIF reportedly plans imminent deal merging EA Sports and Savvy Games Group, signaling continued SWF mega-fund M&A appetite",
-          "summary": "Per Pocket Gamer.biz, Saudi PIF is said to announce merger of EA Sports and Savvy Games Group in coming weeks. Transaction would represent major digital entertainment consolidation.",
-          "source": "Pocket Gamer.biz",
-          "relevance": "3",
+          "headline": "Microsoft job buyout deadline passed; workforce reduction and organizational restructuring underway",
+          "summary": "Business Insider reports Microsoft's US voluntary separation program deadline closed. Reflects organizational efficiency drive and cost discipline as AI capex demands increase.",
+          "source": "Business Insider",
+          "relevance": "Tech sector labor rationalization; cost-to-earnings leverage positive; signal of profit-margin defense amid competitive AI capex spending.",
           "signal": "bullish",
-          "impact": 2,
-          "conviction": "low",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Quantum startup funding hits all-time high of $6.5 billion YTD, up 60% from prior record; frontier tech venture appetite remains elevated",
-          "summary": "Per Crunchbase News, quantum computing startups raised $6.5B through growth stages YTD, exceeding prior record by 60%. Funding surge reflects sustained VC and strategic capital appetite for quantum platforms.",
-          "source": "Crunchbase News",
-          "relevance": "3",
-          "signal": "bullish",
-          "impact": 2,
-          "conviction": "high",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Foundational AI, robotics, and aerospace venture sectors each recorded 2x+ funding increase in 2026, defining leading growth categories",
-          "summary": "Per Crunchbase News, foundational AI, robotics, and aerospace startups captured 100%+ YoY funding growth in 2026. Sector concentration signals venture capital polarization toward infrastructure and autonomy plays.",
-          "source": "Crunchbase News",
-          "relevance": "3",
-          "signal": "bullish",
-          "impact": 3,
-          "conviction": "high",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "South Korea's presidential reform panel denies seeking 100% buyout in Daol deal, engages global advisors; mid-cap PE Asia dynamics shift",
-          "summary": "Per KED Global, South Korean reform committee declined full acquisition of Daol and commissioned global advisors for transaction structuring. Announcement signals openness to partial PE stakes.",
-          "source": "KED Global",
-          "relevance": "Asian mid-cap M&A dynamics suggest partial PE stakes gaining acceptance; implications for minority investment strategies in emerging-markets platforms.",
-          "signal": "neutral",
           "impact": 1,
           "conviction": "low",
           "horizon": "1-3M"
+        },
+        {
+          "headline": "Quantum startup funding hits all-time high: $6.5B YTD (60% YoY growth); seed-to-growth stage rounds accelerating",
+          "summary": "Crunchbase reports quantum computing venture funding reached $6.5B in 2026, up 60% from prior-year record. Reflects investor appetite for pre-commercial quantum applications and hardware infrastructure.",
+          "source": "Crunchbase",
+          "relevance": "Quantum capex cycle in early innings; venture allocation tilting toward deep-tech; potential repricing of quantum-exposed PE portfolios and VC fund vintages.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Foundational AI and robotics sectors more than doubled funding in 2026; aerospace standout industry",
+          "summary": "Crunchbase reports foundational AI, robotics, and aerospace venture funding each exceeded 100% YoY growth in 2026. Signals strong early-stage capital formation in deep-tech and defense-adjacent sectors.",
+          "source": "Crunchbase",
+          "relevance": "PE/VC dry powder deploying rapidly into AI/robotics/aerospace; Series A-C round pricing and term-sheet pressure rising; exit multiples supported by strategic acquirer demand.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If Nscale deal failure signals sustained mid-market financing pressure while mega-cap (Melrose $11B, PIF EA/Savvy) and frontier tech (quantum $6.5B, AI/robotics 2x growth) remain active, private capital deployment bifurcates into mega-cap and high-conviction frontier themes; mid-market PE faces duration repricing post-Fed hikes.",
+      "keyTakeaway": "If PIF/EA deal closes and Advent/Bain advances on Melrose, mega-cap M&A in gaming and aerospace signals strong PE capital deployment; quantum and robotics venture funding surges suggest institutional dry powder prioritizing deep-tech.",
       "rawCount": 10
     },
     "emerging-markets": {
@@ -566,97 +496,67 @@
       "description": "Frontier opportunities, risk signals, and market access",
       "items": [
         {
-          "headline": "World Bank estimates Vietnam GDP growth at 9.2% in 2026, sustaining Southeast Asia outperformance amid global rate headwinds",
-          "summary": "Per CEO Magazyn citing World Bank, Vietnam maintains 9.2% growth projection for 2026. Robust outlook positions Vietnam as EM outperformer despite global Fed tightening.",
-          "source": "World Bank; CEO Magazyn",
-          "relevance": "Direct EM CONSTRUCTIVE signal; Vietnam growth differential supports private capital deployment to Southeast Asia tech and infrastructure; validates EM positioning resilience.",
-          "signal": "bullish",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "J.P. Morgan drops Argentina from preferred markets for 2027, citing elevated election-related political and fiscal risks",
-          "summary": "Per MercoPress, JPMorgan removed Argentina from 2027 preferred market list due to electoral risk and macro instability. Downgrade signals institutional capital reallocation away from Argentina.",
+          "headline": "JP Morgan drops Argentina from preferred markets list for 2027; election risk cited",
+          "summary": "MercoPress reports JPMorgan de-listed Argentina from recommended emerging-market allocation due to election-year political and fiscal uncertainty. Signals institutional capital retrenchment from LatAm's largest economy.",
           "source": "MercoPress",
-          "relevance": "Direct LatAm EM risk signal; Argentine political/fiscal deterioration reduces FDI appetite; supports selective positioning on LatAm emerging-markets exposure.",
+          "relevance": "Argentina capital flows negative; peso depreciation pressure; borrowing costs for corporates rise; real assets and FDI investor appetite cools pending political clarity.",
           "signal": "bearish",
           "impact": 2,
-          "conviction": "medium",
+          "conviction": "high",
           "horizon": "1-3M"
         },
         {
-          "headline": "MercadoLibre signals potential review of Brazil investment and hiring in response to proposed government tax on digital platforms",
-          "summary": "Per Yahoo Finance, MercadoLibre stated it may reassess Brazilian operations if tax proposal proceeds. Threat signals potential capital reallocation from Brazil.",
+          "headline": "MercadoLibre may review Brazil investment and hiring over proposed tax; e-commerce regulatory risk",
+          "summary": "Yahoo Finance reports Latin America's leading e-commerce platform MercadoLibre signaling potential capex reduction and headcount freeze in Brazil due to adverse tax policy signals. Reflects emerging regulatory headwinds for digital platforms.",
           "source": "Yahoo Finance",
-          "relevance": "Brazil LatAm risk; digital economy taxation creates policy uncertainty; implications for FDI sentiment and emerging-markets private capital deployment to Brazil fintech/e-commerce.",
+          "relevance": "Brazil corporate capex cycle at risk; LatAm digital-economy regulatory uncertainty rising; institutional confidence in Brazil EM allocation faces pressure.",
           "signal": "bearish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "KoBold Metals (backed by Gates, Altman, Bezos) leads AI-enabled joint venture targeting Zambian copper megaproject (Mingomba mine)",
-          "summary": "Per African Business, KoBold Metals consortium is advancing Mingomba copper development using AI exploration methods. Project represents major emerging-markets commodity infrastructure capital deployment.",
+          "headline": "Vietnam GDP growth forecast at 9.2% for 2026 (World Bank); ASEAN resilience signal",
+          "summary": "World Bank projects Vietnam growth at 9.2% YoY, reflecting strong manufacturing relocation flows and regional demand resilience. Signals ASEAN outperformance versus broader EM slowdown.",
+          "source": "World Bank, CEO Magazyn",
+          "relevance": "Vietnam capital inflows supported; nearshoring and EM Asia rotation beneficiary; FDI appetites for supply-chain diversification remain intact.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "12M+"
+        },
+        {
+          "headline": "KoBold Metals (backed by Gates, Altman, Bezos) advances Mingomba copper megaproject in Zambia",
+          "summary": "African Business reports KoBold Metals (US venture-backed copper developer) progressing on Zambian Mingomba project with high-profile venture capital support. Reflects institutional capital mobilization for African critical-minerals supply chains.",
           "source": "African Business",
-          "relevance": "African emerging-markets infrastructure and commodities play attracting mega-fund capital; validates EM CONSTRUCTIVE positioning; implications for African copper supply and commodity cycles.",
+          "relevance": "Zambian FDI capital deployment accelerating; copper supply-chain diversification away from China gaining traction; long-horizon commodity capex cycle in Africa extending.",
           "signal": "bullish",
-          "impact": 3,
-          "conviction": "medium",
-          "horizon": "3-6M"
-        },
-        {
-          "headline": "Gulf SWFs deploy billions into Chinese quantitative private equity funds, with single-mandate commitments reaching $1 billion; EM capital flows reorient toward Asia-Pacific",
-          "summary": "Per BigGo Finance, Middle East sovereign funds committed billions to Chinese quant platforms. Single mandates exceed $1B, signaling major SWF capital reallocation to Asia tech.",
-          "source": "BigGo Finance",
-          "relevance": "Capital flow reorientation from Western to Asian emerging-markets; supports EM CONSTRUCTIVE positioning but shifts geographic focus away from LatAm toward China/Asia tech.",
-          "signal": "bullish",
-          "impact": 3,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "CIA Director warns of Iran, Russia, and China influence expansion in Cuba amid US regional repositioning; Western Hemisphere EM risk signal",
-          "summary": "Per CubaHeadlines, CIA Director flagged adversary positioning in Cuba. Warning reflects US strategic focus on competitive dynamics in Americas.",
-          "source": "CubaHeadlines",
-          "relevance": "Cuba and Caribbean EM geopolitical risk; indirect implications for LatAm capital flows and Western Hemisphere FDI sentiment.",
-          "signal": "watch",
           "impact": 1,
-          "conviction": "low",
-          "horizon": "3-6M"
+          "conviction": "medium",
+          "horizon": "6-12M"
         },
         {
-          "headline": "India-Canada trade negotiation: India conditions market access on Canadian investment commitment; emerging-markets leverage in bilateral capital flows",
-          "summary": "Per Reuters exclusive, Indian envoy states bilateral trade deal contingent on investment pledge from Canada. Framework reflects emerging-markets' growing negotiating leverage.",
+          "headline": "Indian court orders market regulator to share documents with Jane Street in manipulation case",
+          "summary": "Reuters reports Indian court directive for SEBI to disclose market-surveillance documents in Jane Street manipulation proceeding. Reflects litigation risk for global quant traders in Indian equities.",
           "source": "Reuters",
-          "relevance": "South Asia emerging-markets capital attraction strategies; validates EM positioning resilience; implications for Canada's FDI deployment to India.",
-          "signal": "bullish",
+          "relevance": "India regulatory enforcement increasing; foreign hedge-fund/quant platform risk elevated; market microstructure transparency demands rising.",
+          "signal": "watch",
           "impact": 1,
           "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "Global CRO HiRO fuels Southeast Asia expansion with TVM Capital backing; biotech private capital deployment concentrating in Asian emerging markets",
-          "summary": "Per Fierce Biotech, HiRO (Contract Research Organization) is expanding Southeast Asia footprint with venture capital support. Investment signals biotech services capital gravitating to lower-cost Asia hubs.",
-          "source": "Fierce Biotech",
-          "relevance": "Southeast Asia biotech infrastructure capital deployment; supports Vietnam 9.2% growth backdrop; validates EM CONSTRUCTIVE positioning for Asia-focused private capital.",
-          "signal": "bullish",
+          "headline": "S&P Global urges Mexico to expedite mining permits to revive investment; capex cycle at risk",
+          "summary": "BNamericas reports S&P Global messaging Mexico government to accelerate mining-permit processing to re-attract foreign capex. Signals institutional capital reticence on Mexico mining due to regulatory delays.",
+          "source": "BNamericas",
+          "relevance": "Mexico mining FDI under pressure; permit-cycle lengthening reduces project NPVs; copper/lithium production capacity growth at risk.",
+          "signal": "bearish",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "S&P Global urges Mexico to accelerate mining permit approvals to revive private investment appetite in commodity sector",
-          "summary": "Per BNamericas, S&P Global called for Mexico to streamline mining permitting to unlock private capital deployment. Recommendation signals policy reform as prerequisite for investment acceleration.",
-          "source": "BNamericas",
-          "relevance": "Mexico emerging-markets commodity infrastructure policy signals; regulatory clarity needed to attract mining FDI; implications for Latin American resource-sector capital deployment.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "low",
           "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If Vietnam maintains 9.2% growth and Gulf SWFs deploy billions to Asia-Pacific quant platforms while Argentina drops from JPMorgan preferred list and Brazil faces MercadoLibre reallocation, emerging-markets capital concentrates in Southeast Asia tech/infrastructure; LatAm EM political risk (Argentina, Brazil) reduces relative attractiveness.",
+      "keyTakeaway": "If Argentina/Brazil regulatory risk persists and Mexico mining permitting stalls, LatAm capital flows rotate toward Vietnam/ASEAN and Africa (Zambia copper); JPM delisting Argentina signals institutional retrenchment.",
       "rawCount": 10
     },
     "trade-policy": {
@@ -665,67 +565,67 @@
       "description": "Tariffs, sanctions, export controls, and economic statecraft",
       "items": [
         {
-          "headline": "US Secretary of State Rubio acknowledges Trump tariffs make consumer goods 'too expensive,' signaling emerging policy pressure for tariff review",
-          "summary": "Per The Independent, Rubio publicly stated tariffs are driving cost inflation on goods. Admission signals internal administration debate on tariff policy sustainability.",
-          "source": "The Independent",
-          "relevance": "Trade policy uncertainty; tariff repricing signals possible policy reversal window; implications for EM export competitiveness and emerging-markets capital flows.",
+          "headline": "Kash Patel purchased risky chip stock ETF the day Trump paused tariffs; regulatory compliance scrutiny",
+          "summary": "CBS News reports Trump administration official Patel bought semiconductor-focused stock fund on day administration halted tariff action. Raises insider-trading and conflict-of-interest optics; reflects policy uncertainty on US-China chip restrictions.",
+          "source": "CBS News",
+          "relevance": "US chip trade policy credibility damaged; market confidence in tariff timeline reduced; ethical/governance risk around administration trade signaling.",
           "signal": "watch",
-          "impact": 2,
-          "conviction": "medium",
+          "impact": 1,
+          "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "Texas cumulative tariff cost reaches $47 billion since March 2025, underscoring economic impact of presidential tariff policy on regional economies",
-          "summary": "Per Houston Public Media, Texas alone has incurred $47B in tariff-related costs over 21 months. Regional cost quantification signals mounting political pressure for tariff relief.",
-          "source": "Houston Public Media",
-          "relevance": "US domestic tariff impact quantified; $47B Texas cost signals political constituencies demanding policy reversal; implications for trade policy sustainability and EM relief window.",
-          "signal": "watch",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Chip export controls embedded in key US defense bill as Congress advances MATCH Act restrictions on Dutch ASML chip equipment sales to China",
-          "summary": "Per CNBC and Diplomacy & Law, US lawmakers incorporated chip export control provisions into defense legislation. Restrictions target Dutch semiconductor equipment makers (ASML).",
-          "source": "CNBC; Diplomacy & Law",
-          "relevance": "Semiconductor supply chain geopolitics; ASML restrictions on China sales may trigger retaliatory Chinese measures; implications for European tech exports and global chip capacity allocation.",
-          "signal": "bearish",
+          "headline": "AI chip export controls added to defense bill with days before possible US government shutdown",
+          "summary": "CNBC reports AI semiconductor export restrictions included in defense authorization legislation facing imminent passage. Signals Congressional confirmation of expanded chip export controls toward China/Russia and allies.",
+          "source": "CNBC",
+          "relevance": "Advanced chip supply to China and strategic competitors constrained; semiconductor export licensing becomes regulatory bottleneck; US foundry and equipment suppliers gain protected-market status.",
+          "signal": "bullish",
           "impact": 3,
+          "conviction": "high",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "Cost of presidential tariffs on Texas since March 2025 totals $47 billion; cumulative regional pain mounting",
+          "summary": "Houston Public Media reports cumulative tariff cost to Texas economy since tariff expansion March 2025 reached $47B. Reflects tariff pass-through to consumers and corporate cost absorption across supply chains.",
+          "source": "Houston Public Media",
+          "relevance": "US tariff pain is becoming visible in state-level economic data; consumer price pressures sustained; political pressure on tariff continuation rising ahead of 2027 trade cycle review.",
+          "signal": "bearish",
+          "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Nearshoring and AI demand driving enterprise connectivity infrastructure expansion in Mexico; industrial policy supporting supply chain localization",
-          "summary": "Per Mexico Business News, nearshoring + AI deployment are accelerating Mexican infrastructure capital deployment. Demand reflects US tariff policy driving supply chain repatriation.",
+          "headline": "Nearshoring and AI demand drive enterprise connectivity expansion in Mexico; infrastructure capex rising",
+          "summary": "Mexico Business News reports nearshoring and AI-driven enterprise IT demand accelerating connectivity infrastructure investment in Mexico. Reflects North American supply-chain reshoring momentum.",
           "source": "Mexico Business News",
-          "relevance": "Mexico emerging-markets capital deployment; nearshoring dynamics support Mexican real estate and infrastructure FDI; implications for private capital deployment to Mexico industrial platforms.",
+          "relevance": "Mexico infrastructure capex cycle gaining momentum; telecom and data-center real-estate demand rising; Mexico supply-chain positioning strengthens despite tariff headwinds.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "JLL reports reshoring strategy placing labor cost management at center of industrial real estate demand; supply chain localization capital flows into regional US hubs",
-          "summary": "Per Yahoo Finance, JLL analysis shows reshoring is concentrated in labor-efficient regions. Industrial property demand now driven by supply chain localization rather than pure cost arbitrage.",
+          "headline": "JLL: Reshoring drives industrial real-estate demand; labor cost and supply-chain resilience become primary siting factors",
+          "summary": "Yahoo Finance reports JLL analysis: reshoring supply-chain consolidation prioritizes labor availability and transportation logistics over pure cost arbitrage. Reflects North American industrial real-estate capex uptrend.",
           "source": "Yahoo Finance",
-          "relevance": "US industrial real estate repositioning; nearshoring reduces EM manufacturing labor cost arbitrage; implications for emerging-markets industrial FDI and low-cost manufacturing economies.",
-          "signal": "bearish",
+          "relevance": "US/Mexico industrial CRE enters secular capex cycle; logistics automation and nearshoring infrastructure commands institutional capital; regional wage/labor inflation pressure rising.",
+          "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "1-3M"
+          "horizon": "3-6M"
         },
         {
-          "headline": "Trump car tariff policy sustained for 21+ months with minimal impact on US vehicle prices, suggesting tariff pass-through to consumers remains limited",
-          "summary": "Per USA Today, nearly two years post-tariff implementation, car prices have not risen proportionally. Data suggests tariff incidence may be absorbed by producers rather than passed to consumers.",
-          "source": "USA Today",
-          "relevance": "Tariff policy effectiveness in question; producer margin compression reduces profitability in auto sector; implications for automotive supply chain capital allocation and EM parts exporters.",
-          "signal": "neutral",
+          "headline": "ASML and MATCH Act: US regulatory constraints on Dutch chip-equipment exports to China debated",
+          "summary": "Diplomacy and Law reports ongoing analysis of US restrictions on ASML chip-lithography equipment sales to China via MATCH Act and foreign-policy pressure. Reflects US-led semiconductor supply-chain decoupling.",
+          "source": "Diplomacy and Law",
+          "relevance": "ASML faces sales restrictions; Dutch government balances US pressure and commercial interests; long-horizon semiconductor supply-chain structure permanently altered.",
+          "signal": "watch",
           "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
+          "conviction": "low",
+          "horizon": "6-12M"
         }
       ],
-      "keyTakeaway": "If Rubio tariff cost admission and $47B Texas impact trigger policy reversal while MATCH Act chip controls escalate US-China tech decoupling, US tariff regime faces pressure to retreat on broad goods while intensifying on strategic semiconductors; nearshoring gains Mexico/LatAm (bullish) but erodes traditional EM low-cost manufacturing (bearish for India, Vietnam industrial exports).",
+      "keyTakeaway": "If AI chip export controls advance and reshoring capex continues, US/Mexico industrial real-estate and infrastructure capital flows accelerate; tariff pain visibility ($47B Texas) may limit further expansion.",
       "rawCount": 10
     },
     "food-agriculture": {
@@ -734,67 +634,57 @@
       "description": "Food security, agribusiness, and agricultural commodities",
       "items": [
         {
-          "headline": "Caffree raises $6 million in seed funding to commercialize novel enzymatic decaffeination process targeting coffee and tea brands; agtech capital deployment",
-          "summary": "Per AgFunder News, Caffree secured $6M for enzymatic decaffeination technology. Funding validates VC appetite for coffee sector innovation addressing cost and supply chain optimization.",
-          "source": "AgFunder News",
-          "relevance": "Food-tech venture deployment; coffee sector innovation attracting early-stage capital; implications for beverage company supply chain optimization and emerging-markets coffee producing economies.",
-          "signal": "bullish",
+          "headline": "Missouri lawsuit alleges fertilizer industry cartel is driving up farm input and food costs",
+          "summary": "Washington Post reports state-level antitrust suit claiming fertilizer suppliers engaged in collusive pricing. Reflects farmer and consumer advocacy against input-cost inflation.",
+          "source": "The Washington Post",
+          "relevance": "Fertilizer pricing under regulatory scrutiny; potential margin compression for suppliers if collusion proven; agribusiness input-cost assumptions face downside risk.",
+          "signal": "bearish",
           "impact": 1,
           "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "Burro raises $30 million to scale autonomous agricultural robotics platform; agtech automation capital deployment accelerating",
-          "summary": "Per AgFunder News, Burro raised $30M for agricultural robot development. Funding reflects venture capital conviction in farm automation adoption and ROI validation.",
+          "headline": "Caffree raises $6M to scale enzymatic coffee decaffeination; supply-chain simplification and cost savings",
+          "summary": "AgFunder News reports Caffree venture funding to commercialize novel enzymatic decaffeination process. Claims cost reduction and supply-chain simplification versus traditional methods.",
           "source": "AgFunder News",
-          "relevance": "Agricultural technology capital deployment; automation addresses labor scarcity and capital intensity; implications for emerging-markets labor-dependent agriculture competitiveness.",
+          "relevance": "Coffee supply-chain innovation capex cycle expanding; potential margin improvement for coffee brands; emerging agtech platform monetization.",
           "signal": "bullish",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Fertilizer supply risks and biostimulant market dynamics signal emerging agricultural input constraints; commodity and food price implications",
-          "summary": "Per AgroLatam, fertilizer availability pressures are testing biostimulant adoption economics. Supply risk quantification signals potential food production headwinds.",
-          "source": "AgroLatam",
-          "relevance": "Agricultural commodity supply-side risk; fertilizer constraints may support commodity prices and EM food producer margins; implications for emerging-markets agricultural equipment and input demand.",
-          "signal": "watch",
-          "impact": 2,
+          "impact": 1,
           "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "3-6M"
         },
         {
-          "headline": "Cold-chain infrastructure technology deployment targets ₦5 trillion annual food waste loss in African supply chains; emerging-markets food logistics capital opportunity",
-          "summary": "Per TheCable, African food supply chains lose ₦5T (~$12B USD) annually to spoilage. Cold-chain infrastructure capital deployment represents significant emerging-markets food system upgrade opportunity.",
+          "headline": "Burro raises $30M to scale agricultural robotics platform; labor substitution and farm productivity",
+          "summary": "AgFunder News reports Burro securing growth capital for modular ag-robotics deployment. CEO emphasizes boring/predictable automation as competitive advantage versus high-novelty robots.",
+          "source": "AgFunder News",
+          "relevance": "Agricultural automation capex cycle in acceleration phase; labor productivity gains support farm profitability; agtech venture deployment rising.",
+          "signal": "bullish",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Ending hunger: cold-chain technology addresses $5 trillion annual post-harvest losses in Africa/LatAm",
+          "summary": "TheCable reports emerging focus on cold-chain infrastructure to reduce post-harvest food waste in developing regions. Signals institutional and development-finance capital mobilization around food security.",
           "source": "TheCable",
-          "relevance": "African emerging-markets infrastructure capital deployment; food system efficiency gains support FDI into logistics platforms; implications for AFC Gridworks-style electricity and refrigeration infrastructure.",
+          "relevance": "Long-horizon infrastructure capex opportunity in Africa/LatAm; cold-chain equipment and logistics supply-chain positioning. Food security as ESG/impact-capital theme.",
           "signal": "bullish",
-          "impact": 2,
-          "conviction": "medium",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "USDA trade mission expands Southeast Asia export market access; US agricultural policy supporting export volume growth and market share capture",
-          "summary": "Per World Grain, USDA is pursuing trade liberalization in Southeast Asia to expand US grain and agricultural export volumes. Policy reflects strategic competition with other exporters.",
-          "source": "World Grain",
-          "relevance": "US agricultural policy supporting export competition; implications for emerging-markets agricultural producers facing US competition; indirect FDI dynamics in Southeast Asia food infrastructure.",
-          "signal": "bearish",
           "impact": 1,
           "conviction": "low",
-          "horizon": "1-3M"
+          "horizon": "6-12M"
         },
         {
-          "headline": "Mali faces sustained food security crisis and emergency conditions through May 2027 due to insecurity, reduced production, and access constraints",
-          "summary": "Per ReliefWeb, Mali's food security deteriorated through November 2026 and is forecast to remain in Crisis/Emergency through May 2027. Humanitarian conditions persist amid conflict.",
-          "source": "ReliefWeb",
-          "relevance": "West Africa food security deterioration; Mali food production decline reduces regional export and complicates investment climate; humanitarian risk context.",
-          "signal": "bearish",
+          "headline": "Onion losses hit 22%; annual per-capita food waste 83kg; emerging-market supply-chain inefficiency signals",
+          "summary": "Daily Sun reports agricultural waste data from emerging-market context. Reflects post-harvest logistics and storage infrastructure gaps.",
+          "source": "Daily Sun",
+          "relevance": "Infrastructure capex opportunity; emerging-market agricultural productivity upside; logistics/cold-chain vendors beneficiary.",
+          "signal": "bullish",
           "impact": 1,
-          "conviction": "medium",
-          "horizon": "1-3M"
+          "conviction": "low",
+          "horizon": "6-12M"
         }
       ],
-      "keyTakeaway": "If agtech venture capital ($6M Caffree, $30M Burro) validates automation adoption and cold-chain infrastructure attracts $12B+ addressable African opportunity, food-tech private capital deployment accelerates; fertilizer supply constraints and Mali humanitarian crisis signal commodity risk and EM agricultural economy constraints.",
+      "keyTakeaway": "If fertilizer cartel allegations advance and agricultural robotics venture capex accelerates, farm input costs face regulatory pressure but productivity gains support margins; cold-chain infrastructure capex cycle in Africa/LatAm remains multi-year opportunity.",
       "rawCount": 10
     }
   }
