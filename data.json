@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generated": "2026-12-26T13:11:25.439Z",
-  "date": "Saturday, 26 December 2026",
-  "riskIndex": 51,
-  "riskIndexPrev": 52,
+  "generated": "2026-12-27T13:25:03.339Z",
+  "date": "Sunday, 27 December 2026",
+  "riskIndex": 48,
+  "riskIndexPrev": 51,
   "marketRegime": {
     "tone": "BALANCED",
-    "rationale": "IMF raises 2026 global growth to 3.1% with AI investment as offset; geopolitical tensions persist (Ukraine, Middle East) but no acute shock; risk settled near prior day's 52.",
-    "riskIndex": 51,
+    "rationale": "World Bank cuts 2026 global growth to 2.5% while IMF raises it to 3.1%; geopolitical flashpoints remain contained with no new quantified economic shock.",
+    "riskIndex": 48,
     "europe": "MIXED",
     "spain": "NEUTRAL",
     "privateMarkets": "SELECTIVE"
@@ -19,57 +19,51 @@
   },
   "executivePulse": [
     {
-      "title": "Global growth lift",
-      "text": "IMF raises 2026 growth forecast to 3.1%, citing AI investment as counterweight to war and debt headwinds. Supports equity backdrop but macro surveillance on debt trajectory required.",
-      "signal": "bullish"
-    },
-    {
-      "title": "Energy supply flux",
-      "text": "World's largest wind farm (Hornsea 3) begins North Sea operations; Syria energy rebuild underway via Saudi contracts. Oil premium easing post-tanker rally as supply-risk premiums recalibrate.",
+      "title": "Growth Forecasts Diverge",
+      "text": "IMF raised 2026 global growth to 3.1%, but World Bank cut 2026 forecast to 2.5%; divergence reflects asymmetric recovery across regions and uncertainty in demand momentum into 2027.",
       "signal": "neutral"
     },
     {
-      "title": "Trade friction ahead",
-      "text": "Trump to sign AI chip export bill; China files WTO complaint and warns countermeasures. EB-5 visa threshold raised. Supply-chain and capex allocation uncertainty spreads into 2027.",
-      "signal": "bearish"
+      "title": "PE Deployment Accelerates",
+      "text": "Cross-border M&A deal value reached $494B through September; global funds sweep Korean trillion-won deals as domestic PEFs focus on exits; PE appetite remains robust despite macro uncertainty.",
+      "signal": "bullish"
+    },
+    {
+      "title": "Geopolitical Flare-ups Contained",
+      "text": "Hezbollah funeral procession after Israeli strike, Houthi missile kills two in Riyadh, Finland accuses Russia of airspace breach; no asset-class repricing yet, but volatility risk embedded in energy and EM flows.",
+      "signal": "watch"
     }
   ],
   "opportunityRadar": [
     {
-      "theme": "European green infrastructure",
+      "theme": "India growth outperformance",
+      "direction": "up",
+      "conviction": "HIGH",
+      "relevance": 4
+    },
+    {
+      "theme": "PE deal appetite (cross-border M&A)",
       "direction": "up",
       "conviction": "MEDIUM",
       "relevance": 4
     },
     {
-      "theme": "AI capex cycle durability",
-      "direction": "down",
-      "conviction": "MEDIUM",
-      "relevance": 4
-    },
-    {
-      "theme": "Spain housing policy stimulus",
+      "theme": "Emerging market FX resilience (rupee narrative)",
       "direction": "up",
       "conviction": "MEDIUM",
       "relevance": 3
     },
     {
-      "theme": "EM currency volatility (USD strength)",
-      "direction": "down",
-      "conviction": "HIGH",
-      "relevance": 4
-    },
-    {
-      "theme": "India FDI deregulation (bank cap raise)",
-      "direction": "up",
+      "theme": "Oil price volatility and Iraq upstream capacity",
+      "direction": "flat",
       "conviction": "MEDIUM",
       "relevance": 3
     },
     {
-      "theme": "Trade tariff demand-destruction risk",
+      "theme": "Critical minerals supply constraints for clean energy",
       "direction": "down",
-      "conviction": "HIGH",
-      "relevance": 5
+      "conviction": "MEDIUM",
+      "relevance": 3
     }
   ],
   "houseView": [
@@ -79,7 +73,7 @@
       "previousView": "SELECTIVE",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "Banking tax extension through 2027 with €1.4bn housing allocation provides demand scaffolding; eviction narratives and tourism-protest pressure offset policy support. No change warranted."
+      "change": "Barcelona and Madrid municipal policies on short-term rentals tightening; tourist accommodation restrictions persist; no new price data or regulatory change warrants shift from prior stance."
     },
     {
       "label": "European Credit & Financing",
@@ -87,7 +81,7 @@
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
       "signal": "neutral",
-      "change": "ECB policymaker Stournaras signals continued policy deliberation; no rate shock apparent. Debt headwinds persist per IMF. Stance held pending January guidance."
+      "change": "No euro-zone CPI, rate decision, or bank stress data published in past 48 hours; prior cautious stance maintained pending January ECB communications and Q1 2027 credit metrics."
     },
     {
       "label": "Private Capital Deployment",
@@ -95,36 +89,42 @@
       "previousView": "CONSTRUCTIVE",
       "direction": "unchanged",
       "signal": "bullish",
-      "change": "iBRICS summit signals 500+ investors and finance ministers engaged in cross-border capital mobilization; PE flow headlines (defense buyouts, EnergySolutions re-acquisition) confirm active M&A momentum."
+      "change": "UNCTAD reports $494B cross-border deal value through September 2026; global funds active in Korean and Australian buyout markets; PE interest in fragmented sectors (youth sports, opioid treatment clinics, auto aftermarket) signals sustained capital appetite."
     },
     {
       "label": "Energy & Commodities",
       "view": "CAUTIOUS",
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
-      "signal": "neutral",
-      "change": "Oil set for 40% annual gain (Reuters); war premium easing post-tanker rally. Hornsea 3 wind farm operational debuts renewable capacity; Japan nuclear ambitions face timing pressure. Mixed supply and demand signals warrant caution."
+      "signal": "watch",
+      "change": "Iraq pursuing 5.9M bpd OPEC+ quota and 10M bpd long-term capacity; Hornsea 3 wind farm operational; lithium and critical minerals cited as bottlenecks to clean energy scaling; oil price volatility in 2026 documented but no new price action signals."
     },
     {
       "label": "Emerging Markets",
       "view": "SELECTIVE",
       "previousView": "SELECTIVE",
       "direction": "unchanged",
-      "signal": "neutral",
-      "change": "Vietnam overtakes Thailand as second-largest ASEAN economy by PPP; Argentina inflation slowed but household liquidity stressed. India FDI cap raise (banks to 49%) and Mexico renewables awards (9.2 GW) provide selective entry points; China trade retaliation risk dampens broad EM flows."
+      "signal": "bullish",
+      "change": "India economy near 8% growth, exports at $860B, shipbuilding clusters approved with $10B investment potential; Argentina inflation slowing but purchasing power weakness persists; Mexico Maya Train underperforming; selective exposure justified."
     },
     {
       "label": "Global Risk Appetite",
       "view": "CAUTIOUS",
       "previousView": "CAUTIOUS",
       "direction": "unchanged",
-      "signal": "neutral",
-      "change": "Trump AI chip export bill to be signed amid Chinese WTO complaint and threatened countermeasures; USD posts best year since 2022 on Fed outlook. Geopolitical flashpoints (Ukraine, Middle East, Cuba) remain elevated but priced. No acute repricing yet, risk index steady."
+      "signal": "watch",
+      "change": "Geopolitical incidents (Hezbollah, Houthi, Russia-Finland) escalate but remain localized; growth forecasts diverge; dollar reserve holdings fell $143.9B as yen gained share; risk containment fragile pending Jan trade/tariff clarity."
     }
   ],
-  "catalysts": [],
-  "globalBriefing": "IMF upgrades 2026 global growth to 3.1% on AI capex strength, offsetting war and debt headwinds, but trade-policy escalation risk crystallizes as Trump prepares to sign AI chip export controls and China files WTO complaint and warns countermeasures. Energy-supply repricing (Hornsea 3 wind farm, oil war-premium moderation, Syria energy rebuild) supports commodity-driven real-asset inflation deceleration; grain and potash prices stabilize into 2027. Geopolitical flashpoints (Ukraine ceasefire end, Cuba intervention signals, Middle East tanker attacks) remain elevated but contained; USD posts best year since 2022 on Fed-divergence carry, creating FDI headwind for EM flows despite India bank FDI cap liberalization and iBRICS capital mobilization.",
-  "marketOpen": "Monitor initial reaction to Trump AI chip export bill formalization and China's formal retaliation threat: if markets price sustained tech supply-chain fragmentation, cyclicals and EM FX face immediate pressure; if interpretation remains tactical, equities hold constructive bias into end-year positioning.",
+  "catalysts": [
+    {
+      "time": "TUE TBC",
+      "title": "World Economic Forum (Davos) opens; Lula attendance signals multilateral focus",
+      "impact": "MEDIUM"
+    }
+  ],
+  "globalBriefing": "Global growth forecasts diverge sharply—IMF raises 2026 to 3.1% while World Bank cuts to 2.5%—creating uncertainty over 2027 capital allocation, though India's near-8% growth outperformance anchors selective EM positioning. M&A activity remains robust at $494B through September; global PE funds sweep Korean and Australian deals as domestic sponsors exit, supporting ZRC's constructive private capital deployment view. Geopolitical tensions escalate incrementally: Hezbollah funeral procession, Houthi strikes reaching Riyadh, and Russia-Finland airspace violations elevate volatility risk in energy and Middle East credit, offset partially by Iraq-US upstream capacity deals and UK offshore wind scaling.",
+  "marketOpen": "Monitor Trump tariff enforcement on Canada auto (Jan 1 deadline) and chip export control compliance; Davos opening Jan 29 will reset multilateral tone via Lula and global leaders; India and EM capital flows hinge on IMF-World Bank consensus clarification.",
   "categories": {
     "macro": {
       "label": "Macro & Central Banks",
@@ -133,36 +133,46 @@
       "items": [
         {
           "headline": "IMF raises 2026 global economic growth forecast to 3.1 percent",
-          "summary": "Per IMF (via Jordan News Agency), global growth upgraded to 3.1% for 2026, with AI investment cited as key driver offsetting war and debt risks. Forecasting confidence reflects stabilized macro backdrop post-mid-year inflation peaks.",
-          "source": "IMF / World Bank (Jordanian News Agency)",
-          "relevance": "Supports risk-on positioning in equities and EM credit; underpins central bank rate-hold bias into early 2027.",
+          "summary": "IMF raises 2026 growth estimate to 3.1%, citing improved momentum; published via Jordanian news agency citing IMF sources. Revised upward from prior guidance but scope and timing of revision unclear.",
+          "source": "IMF via وكالة الانباء الاردنية",
+          "relevance": "Global growth revision directly affects EM capital flows, credit spreads, and equity multiples across all regions in ZRC's investment universe.",
           "signal": "bullish",
           "impact": 4,
-          "conviction": "high",
+          "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Citibank expects Federal Reserve to pivot to rate cuts in H2 2027, with AI investment slowdown as key variable",
-          "summary": "Per BigGo Finance citing Citibank forecast, Fed rate cuts expected H2 2027 contingent on AI capex deceleration. Reflects emerging consensus that current cycle durability depends on productivity gains sustaining, not reversal of AI spend.",
-          "source": "BigGo Finance (Citibank)",
-          "relevance": "Shapes USD carry unwind expectations and long-duration asset pricing; material for EM flow forecasting and cross-asset hedging.",
-          "signal": "neutral",
+          "headline": "World Bank cuts global growth forecast to 2.5%; India fastest-growing major economy",
+          "summary": "World Bank cuts 2026 global growth to 2.5%, marking downside revision; India identified as fastest-growing major economy within forecast. Sources conflict on 2026 global trajectory.",
+          "source": "World Bank via DD News",
+          "relevance": "Downside revision constrains capex appetite in developed markets; India outperformance narrative supports selective EM positioning and India-focused PE deployment.",
+          "signal": "bearish",
           "impact": 4,
           "conviction": "medium",
-          "horizon": "6-12M"
+          "horizon": "1-3M"
         },
         {
-          "headline": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-          "summary": "Per Reuters, Tokyo core CPI at 1.5-year high, reinforcing BOJ tightening bias. Contrasts with Fed holding and ECB policy deliberation, widening monetary-policy divergence.",
-          "source": "Reuters Central Banks",
-          "relevance": "JPY strength expectations firm; impacts cross-carry trades and Asia ex-Japan credit spreads.",
+          "headline": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+          "summary": "China industrial profit growth recorded third consecutive month of deceleration in November; Reuters reports weak domestic demand. No YoY or MoM percentage provided.",
+          "source": "Reuters",
+          "relevance": "Chinese demand weakness implications for EM commodity exporters, Asian supply chains, and energy demand; relevant to ZRC EM and energy positioning.",
           "signal": "bearish",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Bank of Korea signals inflation above target, weighs growth versus stability tradeoff",
+          "summary": "Bank of Korea reports inflation above target as of latest data; institution balancing growth support against price stability mandate. No specific rate decision or inflation print quantified.",
+          "source": "Chosunbiz",
+          "relevance": "Asian central bank policy divergence signals; Korea rate trajectory affects Korea-focused PE exits and EM FX dynamics.",
+          "signal": "watch",
           "impact": 2,
-          "conviction": "high",
+          "conviction": "low",
           "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If AI capex sustains through H1 2027, Fed pivot delayed and USD strength persists; if slowdown materializes, H2 2027 becomes inflection point for EM FX and carry unwinds.",
+      "keyTakeaway": "If IMF-World Bank divergence persists, global growth consensus unanchors; India's outperformance becomes structural allocation call, while China slowdown signals caution on Asian commodity and industrial exposure.",
       "rawCount": 10
     },
     "geopolitics": {
@@ -171,37 +181,57 @@
       "description": "Conflicts, alliances, sanctions, and power shifts",
       "items": [
         {
-          "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "summary": "Per BBC World, Russian military resumed operations post-ceasefire expiry; one killed and 13 injured in Kyiv strike, with attacks also in Zaporizhzhia and Odessa. Reflects ongoing conflict intensity with no near-term resolution pathway.",
+          "headline": "Funeral procession for Hezbollah commander killed in Israeli strike; most significant attack since Eisenkot became PM",
+          "summary": "Hezbollah commander funeral marks escalation in Israeli military campaign under current PM; funeral procession confirms death but no new military operations announced. Symbolic intensity rising.",
           "source": "BBC World",
-          "relevance": "Sustains energy and commodity supply-risk premium; Europe energy security remains contingent on conflict dynamics.",
-          "signal": "bearish",
+          "relevance": "Middle East geopolitical risk elevated; implications for energy security, Houthi retaliation capacity, and Israel-related credit/equity volatility in PE portfolios and EM flows.",
+          "signal": "watch",
           "impact": 3,
-          "conviction": "high",
+          "conviction": "medium",
           "horizon": "0-1M"
         },
         {
-          "headline": "As the US threatens Cuba, what are the possible scenarios?",
-          "summary": "Per Al Jazeera, analysts assess 'very real' possibility of US military action against Cuba in near future. Speculative frame given lack of imminent operational detail, but signals elevated geopolitical tail risk.",
-          "source": "Al Jazeera",
-          "relevance": "Low probability but high tail-event cost; affects EM risk appetite and commodity complex if conflict materializes.",
+          "headline": "Two women killed by intercepted Houthi missile debris in Riyadh; first Saudi capital deaths since October Houthi campaign onset",
+          "summary": "Houthi missile reached Riyadh despite interception; two civilian deaths reported—first fatalities in Saudi capital from Houthi strikes. Signals expanded reach of Iranian-backed group.",
+          "source": "BBC World",
+          "relevance": "Escalation risk to energy infrastructure; Saudi economic stability and credit quality implications; Red Sea shipping and global trade flows at risk; directly affects ZRC energy and EM capital positioning.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "Finland accuses Russia of new airspace violation days after shooting down suspected missile",
+          "summary": "Finland defence ministry confirms suspected territorial airspace violation by Russia; investigation underway. Second incident in weeks, prior to recent aircraft intercept.",
+          "source": "BBC World",
+          "relevance": "NATO-Russia flashpoint risk; Finland banking sector and Nordic economic stability; energy transit corridor concerns via Baltic region.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "US ambassador states Cuba regime is 'shaky' amid military activity; speculation of US military action",
+          "summary": "UN ambassador Mike Waltz remarks on Cuban regime fragility; US military activity near Caribbean noted. No formal administration statement or operational confirmation.",
+          "source": "BBC World",
+          "relevance": "Caribbean political risk; potential sanctions impact on Cuba and regional trade; LatAm capital flows and Brazil multilateral positioning exposed to US policy shift.",
           "signal": "watch",
           "impact": 2,
           "conviction": "low",
           "horizon": "1-3M"
         },
         {
-          "headline": "Ebola death toll surpasses 7,000 in DR Congo; WHO warns fighting hampering containment",
-          "summary": "Per Al Jazeera citing WHO, Ebola fatality ratio exceeds 50% in DR Congo; ongoing military conflict impedes response. Public-health crisis overlaps with security deterioration.",
-          "source": "Al Jazeera / WHO",
-          "relevance": "EM health infrastructure risk; limited direct capital-market impact unless contagion spreads and triggers FDI retrenchment.",
-          "signal": "bearish",
+          "headline": "Afghan foreign minister says Pakistan's demands 'unacceptable'; seeks mediation and US ties improvement",
+          "summary": "Afghanistan foreign minister Amir Khan Muttaqi rejects Pakistani demands in ongoing bilateral conflict; welcomes third-party mediation. No resolution framework stated.",
+          "source": "Al Jazeera",
+          "relevance": "South Asia political instability; Pakistan-Afghanistan trade corridor risk; indirect implications for India-Pakistan regional dynamics and EM risk appetite.",
+          "signal": "watch",
           "impact": 1,
-          "conviction": "medium",
-          "horizon": "1-3M"
+          "conviction": "low",
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If Ukraine ceasefire re-initiates or Cuba scenarios remain rhetorical, risk premia stabilize; if either escalates, oil war premium and EM credit spreads re-widen.",
+      "keyTakeaway": "If Houthi-Israel escalation continues and Saudi infrastructure exposed, energy supply fears reprices oil and credit risk; Cuba and Pakistan-Afghanistan tensions remain rhetorical but carry tail-risk to LatAm and South Asia capital flows.",
       "rawCount": 10
     },
     "fdi": {
@@ -210,37 +240,67 @@
       "description": "Cross-border investments, sovereign wealth, and capital movements",
       "items": [
         {
-          "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-          "summary": "Per Reuters, USD posts best annual performance since 2022 driven by Fed rate differentials and outlook divergence versus G10 peers; CNY appreciates despite broader dollar strength. Reflects Fed holding and China growth moderation.",
-          "source": "Reuters Capital",
-          "relevance": "EM FX volatility increases; foreign capital flows to Asia and Latin America face headwind from USD carry costs. Affects EMBI spreads and cross-border M&A pricing.",
-          "signal": "bearish",
-          "impact": 4,
-          "conviction": "high",
-          "horizon": "0-1M"
-        },
-        {
-          "headline": "India presents bill to hike FDI limit in state-run banks to 49 percent",
-          "summary": "Per Reuters, Indian government tabled legislation to raise foreign ownership cap in state banks from current level to 49%. Signals financial-sector liberalization and foreign-capital appetite for India's banking franchise.",
-          "source": "Reuters Capital",
-          "relevance": "Direct FDI signal for India institutional capital flows; supports India EM positioning and cross-border equity flows into banking sector.",
+          "headline": "UNCTAD reports $494 billion in cross-border deal value through September 2026",
+          "summary": "UNCTAD documents $494B cross-border M&A through September; nine-month run-rate supports full-year 2026 deal volume assessment. No YoY comparison or regional breakdown provided.",
+          "source": "UNCTAD via CEOWORLD magazine",
+          "relevance": "M&A and PE deployment activity level; ZRC private capital deployment positioning and opportunity pipeline assessment; proxy for investor confidence in cross-border capital deployment.",
           "signal": "bullish",
           "impact": 3,
           "conviction": "high",
           "horizon": "1-3M"
         },
         {
-          "headline": "Over 500 investors, finance ministers and business leaders to attend inaugural iBRICS Summit",
-          "summary": "Per News On AIR, inaugural iBRICS Summit convenes 500+ investors, finance ministers and corporate leaders, signaling institutional mobilization of emerging-market cross-border capital. Event format underscores BRICS expansion and capital-formation agenda.",
-          "source": "News On AIR",
-          "relevance": "Strategic signal of EM institutional capital pooling and regional capital-flow reorientation away from G10 intermediaries.",
+          "headline": "Global funds sweep trillion-won Korean deals as domestic Korean PEFs focus on exits",
+          "summary": "Global PE funds outbid Korean domestic funds for Korean-based M&A targets; Korean PEFs prioritize portfolio exits over new deployment. Capital shift away from Korea-based managers evident.",
+          "source": "Seoul Economic Daily via Google News M&A",
+          "relevance": "Korea PE market internals; global fund appetite for Korea-domiciled and Asia-based assets; implications for Korean won, credit, and equity valuations.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "India needs simpler taxes, faster approvals to attract more foreign private capital: McKinsey",
+          "summary": "McKinsey report identifies regulatory friction as barrier to India FDI; institutional framework reform cited as prerequisite for capital inflow acceleration. Advisory view, not government confirmation.",
+          "source": "McKinsey via Times of India",
+          "relevance": "India FDI attractiveness assessment; policy risk and execution risk to ZRC India-focused EM and PE positioning; structural growth narrative dependent on regulatory reform.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "low",
           "horizon": "3-6M"
+        },
+        {
+          "headline": "India approves five greenfield shipbuilding clusters with $10 billion investment potential",
+          "summary": "Indian government approves five shipbuilding infrastructure zones targeting $10B capex; long-term capacity play. No timeline, funding commitment, or private sector anchor tenants confirmed.",
+          "source": "iMarine",
+          "relevance": "India industrial capex and infrastructure investability; implications for machinery M&A (Daedong-TAFE-Platinum bidding war), supply chain resilience, and trade policy alignment with Make-in-India.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "6-12M"
+        },
+        {
+          "headline": "Dollar reserve holdings fell $143.9 billion as yen gained share of global reserves",
+          "summary": "IMF data or central bank aggregates show dollar reserves declining $143.9B in reporting period; yen increased share. Structural FX reserve diversification signal.",
+          "source": "CEOWORLD magazine",
+          "relevance": "FX regime implications for EM capital flows, dollar funding costs, and yen carry trade unwind risk; direct ZRC FDI and emerging market positioning exposure.",
+          "signal": "bearish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Techcombank International licensed at Vietnam International Financial Centre in Ho Chi Minh City",
+          "summary": "Vietnamese bank subsidiary granted IFSC operating license; regulatory approval completed. Structural move to offshore finance hub.",
+          "source": "Vietnam.vn",
+          "relevance": "Vietnam capital market development and FDI hub status; signifies regional financial center competition and capital formation pathway for private capital.",
+          "signal": "neutral",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "6-12M"
         }
       ],
-      "keyTakeaway": "If iBRICS capital mobilization materializes alongside India FDI reform, EM FDI composition shifts toward regional allocation; if USD carry costs deepen, net FDI inflows to Asia and LatAm face cyclical compression.",
+      "keyTakeaway": "If global M&A stays at $494B-annualized pace and India removes regulatory friction, 2027 FDI inflows accelerate toward EM and Asia; dollar reserve shift signals medium-term yen strength risk to USD-denominated returns.",
       "rawCount": 10
     },
     "critical-minerals": {
@@ -249,37 +309,67 @@
       "description": "Oil, gas, metals, supply chains, and energy security",
       "items": [
         {
-          "headline": "World's Largest Wind Farm Begins Operations in North Sea; Hornsea 3 offshore project generates first power",
-          "summary": "Per OilPrice.com, Hornsea 3 offshore wind farm (located 74 miles off Norfolk, England) commenced operations and generated first power. Represents scaling of North Sea renewable capacity and carbon-transition capex deployment.",
-          "source": "OilPrice.com",
-          "relevance": "Long-duration European green infrastructure capex signal; supports commodities (copper, rare earths, steel) demand from power-system transition.",
-          "signal": "bullish",
+          "headline": "Oil and gas saw wild fluctuations in 2026; price volatility documented across year",
+          "summary": "NPR documents 2026 oil and gas price swings; no specific price levels or volatility metrics provided. Qualitative confirmation of energy market turbulence.",
+          "source": "NPR",
+          "relevance": "Energy price regime uncertainty carries into 2027; hedging requirements and capex planning for energy-intensive industries; affects commodity-exposed EM and energy PE portfolios.",
+          "signal": "bearish",
           "impact": 2,
-          "conviction": "high",
-          "horizon": "3-6M"
+          "conviction": "low",
+          "horizon": "1-3M"
         },
         {
-          "headline": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-          "summary": "Per Reuters, oil prices steady as geopolitical risk premiums ease; crude on track for 40% annual return in 2026 despite recent tanker-attack rally pullback. Supply-risk repricing underway.",
-          "source": "Reuters",
-          "relevance": "Energy inflation deceleration supports consumer real income and corporate margins; feeds into 2027 capex guidance and central bank rate-hold bias.",
+          "headline": "Iraq pushes OPEC+ for 5.9M bpd quota; pursuing 10M bpd long-term domestic capacity by 2030-32 with US partners",
+          "summary": "Iraq negotiating OPEC+ quota increase to 5.9M bpd while signing US upstream deals targeting 10M bpd national production by 2030-32. Structural upstream capacity growth aligned with US geopolitical interests.",
+          "source": "OilPrice.com",
+          "relevance": "OPEC+ production dynamics and global oil supply curve; US-Iraq energy alignment; implications for Saudi-Russia coalition stability and Middle East energy security premium.",
           "signal": "bullish",
           "impact": 3,
-          "conviction": "high",
-          "horizon": "0-1M"
+          "conviction": "medium",
+          "horizon": "1-3M"
         },
         {
-          "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally; traders recalibrate Middle East supply risk",
-          "summary": "Per OilPrice.com, oil traders have recalibrated war premiums following tanker and Saudi facility strike alerts; premium moderation follows peak-risk pricing earlier in week. Reflects market-clearing in geopolitical risk.",
+          "headline": "Hornsea 3 offshore wind farm begins operations; world's largest wind installation off Norfolk coast, 74 miles offshore",
+          "summary": "Hornsea 3 achieved first power generation; project fully operational. Landmark renewable energy infrastructure milestone.",
           "source": "OilPrice.com",
-          "relevance": "Commodities volatility compression supports energy-sector equity valuations; reduces corporate capex-decision uncertainty.",
+          "relevance": "Global renewable energy capacity scaling; UK infrastructure investability; implications for clean energy supply chains, critical mineral demand, and energy transition PE positioning.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
-          "horizon": "0-1M"
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Seven commodities cited as potential chokepoints for clean energy boom; lithium highlighted as critical but not sole constraint",
+          "summary": "OilPrice.com analysis identifies multiple critical minerals as supply-constrained for clean energy scaling; lithium noted as make-or-break but supply chain dependencies extend across rare earths and specialty metals.",
+          "source": "OilPrice.com",
+          "relevance": "Clean energy transition feasibility risk; critical mineral supply scarcity and pricing power; ZRC energy transition PE and emerging market mining exposure; geopolitical commodity concentration risk.",
+          "signal": "bearish",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Tunisian olive oil prices fall below 10 dinars per liter; commodity price compression",
+          "summary": "Tunisian olive oil agricultural commodity priced below 10 dinars/liter; producer price deflation evident. Regional agricultural stress indicator.",
+          "source": "Olive Oil Times",
+          "relevance": "MENA agricultural sector weakness; food security and rural income implications; minor relevance to ZRC EM and food security positioning.",
+          "signal": "bearish",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "World's largest nuclear revival underway; governments diversifying energy mix and reducing fossil fuel reliance for security",
+          "summary": "Global nuclear renaissance documented; governments cite energy security and diversification rationale. Structural long-term energy policy shift.",
+          "source": "OilPrice.com",
+          "relevance": "Long-term energy infrastructure capex cycle; nuclear equipment and uranium supply chain opportunities; implications for thermal coal decline and energy transition acceleration.",
+          "signal": "bullish",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "12M+"
         }
       ],
-      "keyTakeaway": "If oil war premium remains contained and North Sea renewable capex continues, energy-transition capex (copper, lithium, steel) benefits; if Middle East tensions re-spike, commodity volatility and macro headwinds return.",
+      "keyTakeaway": "If critical mineral supply remains constrained and OPEC+ production quota grows, energy transition capex faces competing cost pressures; Iraq capacity expansion and UK offshore wind scaling support 2027 infrastructure deployment but nuclear revival signals decades-long capex cycle.",
       "rawCount": 10
     },
     "real-estate": {
@@ -288,37 +378,57 @@
       "description": "Institutional RE, infrastructure projects, and market trends",
       "items": [
         {
-          "headline": "Spain extends banking tax through 2027, earmarks EUR 1.4 billion for housing policies",
-          "summary": "Per PropNewsTime, Spanish government extends banking tax through 2027 and dedicates €1.4bn to housing policy initiatives. Provides fiscal anchor for housing-supply stimulus and demand-side policy.",
-          "source": "PropNewsTime",
-          "relevance": "Direct support for Madrid and Spain residential real-estate demand and supply-side policy; underpins selective entry thesis for Spanish CRE.",
-          "signal": "bullish",
-          "impact": 3,
-          "conviction": "high",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "From the Housing Crisis to the Nightmare of Evictions; Spain's residential stress signals institutional opportunity",
-          "summary": "Per tovima.com, eviction pressures intensify in Spanish residential market despite policy support, signaling dislocation and institutional acquisition opportunity. Reflects tension between affordability crisis and capital-deployment appetite.",
-          "source": "tovima.com",
-          "relevance": "Real-estate pricing dislocations and distressed-asset flow opportunities in Spain; affects valuations and institutional real-estate strategy.",
-          "signal": "neutral",
+          "headline": "Barcelona council providing more support for communities prohibiting short-term tourist lets",
+          "summary": "Barcelona municipal government escalating regulation restricting tourist accommodation rentals; support structures for communities banning short-term lets announced. Policy tightening confirmed.",
+          "source": "Ajuntament de Barcelona",
+          "relevance": "Spain residential real estate supply dynamics; Barcelona urban housing market constraints; implications for Madrid residential and ZRC Spain & Madrid real estate positioning; supports continued supply-side tightness.",
+          "signal": "bearish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Barcelona tenants seek to buy their building to avoid eviction; resident-led acquisition attempts signal alternative ownership models",
-          "summary": "Per International Business Times, Barcelona tenants pursue collective building purchase to forestall eviction. Signals emerging alternative-ownership and community-investment models in response to affordability crisis.",
-          "source": "International Business Times",
-          "relevance": "Residential real-estate market structure shift; affects institutional capital deployment strategy and valuation assumptions for Barcelona commercial property.",
-          "signal": "neutral",
+          "headline": "Marc Urgell analysis of Andorra housing crisis published in La Veu Lliure",
+          "summary": "Incisive housing market analysis of Andorra published; housing constraints and affordability crisis evident in Pyrenees microeconomy. Regional housing stress documented.",
+          "source": "La Veu Lliure",
+          "relevance": "Iberian Peninsula housing affordability pressures extend to mountain microstates; supply constraint signal relevant to Spain regional real estate outlook.",
+          "signal": "bearish",
           "impact": 1,
           "conviction": "low",
-          "horizon": "3-6M"
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Which Prices Will Rise and Fall in Spain in 2027? Market outlook published",
+          "summary": "International Business Times publishes Spain 2027 price outlook; inflation and cost dynamics analysis. Editorial assessment pending detailed review.",
+          "source": "International Business Times",
+          "relevance": "Spain macro and real estate pricing expectations framework; CPI and regional real estate cost trajectory; ZRC Spain real estate and macro positioning input.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Türkiye eyes greater regional trade role via Development Road infrastructure; daily Sabah reports",
+          "summary": "Turkish government pursuing infrastructure-led regional trade integration via Development Road corridor project. Policy-driven trade and logistics positioning.",
+          "source": "Daily Sabah",
+          "relevance": "Turkey regional infrastructure and trade corridor significance; emerging market infrastructure investment attractiveness; indirect ZRC EM and Middle East positioning exposure.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "6-12M"
+        },
+        {
+          "headline": "South Korea KB Financial supplies ₩25 trillion in productive finance in 11 months, beating annual target by 1.5x",
+          "summary": "KB Financial Group deploys 25 trillion Korean won in productive finance (capex, infrastructure, real assets) within 11 months; target exceeded by 50% annualized. Strong Korea bank capex financing appetite.",
+          "source": "BigGo Finance",
+          "relevance": "Korea bank lending to real asset and infrastructure sectors robust; Korea PE and infrastructure investment market supportive; implications for Korea real estate, industrial, and logistics RE positioning.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If Spain housing tax proceeds materialize and supply-side policy delivers inventory, residential dislocation eases and institutional entry points narrow; if eviction pressures deepen, distressed-asset acquisition pace accelerates.",
+      "keyTakeaway": "If Barcelona and Spain municipalities continue restricting tourist accommodation and KB Financial sustains capex financing, Spain residential supply tightness persists while Korea infrastructure RE investability improves; regulatory headwind in Spain, tailwind in Korea.",
       "rawCount": 10
     },
     "ma-growth": {
@@ -327,37 +437,67 @@
       "description": "Deal flow, PE/VC activity, and corporate transactions",
       "items": [
         {
-          "headline": "Buyout Firm ECP to Re-Acquire Nuclear Services Firm EnergySolutions; defense-energy M&A intensifies",
-          "summary": "Per EnergyNow.com, Equity Commonwealth Partners (ECP) to re-acquire EnergySolutions, signaling continued PE appetite for nuclear and critical-infrastructure services. Reflects strategic tailwind from energy-transition and defense spending.",
-          "source": "EnergyNow.com",
-          "relevance": "PE/buyout capital flow into infrastructure and energy-services sectors; supports private-capital deployment thesis and exit liquidity.",
+          "headline": "An affordable youth sport becomes PE gold rush; youth sports leagues attract buyout interest",
+          "summary": "WSJ documents private equity consolidation wave in youth sports sectors; fragmented, cash-generative asset class attracting institutional buyers. Roll-up and operational leverage thesis driving M&A.",
+          "source": "Wall Street Journal",
+          "relevance": "PE deployment thesis in defensive, non-cyclical consumer sectors; fragmentation-to-consolidation opportunity; ZRC private capital deployment positioning and sector selectivity.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did.",
-          "summary": "Per Motley Fool, PE firm acquired defense contractor at 9x sales multiple, signaling elevated valuation appetite for defense-sector assets amid geopolitical tensions and capex cycle.",
-          "source": "The Motley Fool",
-          "relevance": "PE valuation expansion in defensive sectors; affects LBO multiples, dry-powder deployment rates, and exit pricing across portfolio.",
+          "headline": "India's TAFE and US buyout firm Platinum vie for Korea's troubled farm machinery maker Daedong; KED Global reports",
+          "summary": "Competitive bidding for Korean farm equipment manufacturer between Indian industrial conglomerate TAFE and US PE sponsor Platinum; troubled asset undergoing auction. Cross-border consolidation contest.",
+          "source": "KED Global",
+          "relevance": "Asia-US agricultural machinery consolidation; India industrial capex and M&A appetite; Korea PE exit market activity; implications for emerging market industrial M&A and India capex positioning.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "0-1M"
+        },
+        {
+          "headline": "ASX buyout fever coming hot for 2027; Australian M&A pipeline documented",
+          "summary": "The Australian reports Australian equities facing M&A appetite heading into 2027; takeout and buyout activity pipeline strengthening. Regional PE deployment momentum.",
+          "source": "The Australian",
+          "relevance": "Australia-Pacific PE deal flow outlook; regional capex and infrastructure investability; implications for Oceania private capital deployment and ZRC Asia-Pacific coverage.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "O'Reilly automotive seeks to acquire NAPA Auto Parts, creating aftermarket giant; Motor1 reports",
+          "summary": "O'Reilly Automotive pursues acquisition of NAPA Auto Parts parent company; major industry consolidation play creating scale in US automotive aftermarket. Strategic M&A with cross-sector implications.",
+          "source": "Motor1.com",
+          "relevance": "US auto sector consolidation and capex trends; implications for supply chain, competition, and profitability; global automotive aftermarket scale plays relevant to ZRC industrials exposure.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-          "summary": "Per BBC, Imperial Brands to exit UK public markets via circa £30bn takeover deal. Reflects large-cap PE appetite and regulatory ease around traditional consumer stocks.",
-          "source": "BBC",
-          "relevance": "Major delisting signals sustained large-cap buyout momentum; affects UK equity liquidity and EM credit comparables.",
+          "headline": "Private equity deal with corporate climate data group causes investor disquiet; FT reports",
+          "summary": "Financial Times reports PE acquisition of climate data analytics firm drawing pushback from limited partners and stakeholders; ESG commitment and fiduciary concerns surfaced. PE-ESG tensions highlighted.",
+          "source": "Financial Times",
+          "relevance": "PE sector governance risk and LP scrutiny; ESG-PE alignment concerns; implications for PE fundraising, valuation multiples, and societal-capital dynamics.",
+          "signal": "bearish",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Ares Management rises as XPLR acquisition valued with 100% premium; Blockonomi reports",
+          "summary": "Ares Management stock appreciates on XPLR Holdings acquisition announcement with 100% equity premium; deal validates Ares portfolio strategy. PE sponsor M&A activity and valuation momentum.",
+          "source": "Blockonomi",
+          "relevance": "Publicly-listed PE sponsor valuation momentum; M&A deal pricing and acquisition multiples; implications for ZRC PE sponsorship and secondary investment opportunities.",
           "signal": "bullish",
-          "impact": 3,
-          "conviction": "high",
+          "impact": 1,
+          "conviction": "low",
           "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If PE dry powder and M&A multiples sustain 2027, infrastructure and defense capex cycle receives buyout-led capital; if public-market volatility spikes, exit windows narrow and portfolio valuations compress.",
+      "keyTakeaway": "If PE deployment sustains across youth sports, automotive, and Australian assets while cross-border bidding contests emerge, 2027 M&A volumes and exit multiples support constructive private capital positioning; ESG tensions remain tail risk to PE fundraising.",
       "rawCount": 9
     },
     "emerging-markets": {
@@ -366,37 +506,87 @@
       "description": "Frontier opportunities, risk signals, and market access",
       "items": [
         {
-          "headline": "Vietnam overtakes Thailand to rank second in ASEAN by PPP-adjusted GDP",
-          "summary": "Per Vietnam Economic Times citing IMF data, Vietnam surpasses Thailand as second-largest ASEAN economy on PPP basis. Reflects faster growth and structural economic diversification.",
-          "source": "Vietnam Economic Times / IMF",
-          "relevance": "Vietnam strategic economic positioning within ASEAN; supports regional capital-flow reorientation and cross-border M&A targeting Vietnam.",
+          "headline": "India's economy grows nearly 8% despite global challenges; PM Modi highlights 2026 milestones including $860B exports",
+          "summary": "Indian GDP growth near 8% annualized in 2026; exports reached $860 billion. Prime Minister Modi statements confirm economic outperformance amid global headwinds.",
+          "source": "Times of India / The Tribune",
+          "relevance": "India structural growth outperformance narrative validated; differentiates India from global growth deceleration signal; supports ZRC India-focused EM and PE deployment positioning.",
           "signal": "bullish",
-          "impact": 2,
-          "conviction": "high",
-          "horizon": "3-6M"
-        },
-        {
-          "headline": "Inflation Has Slowed in Argentina. Why Are Families Still Running Out of Money?",
-          "summary": "Per LatinAmerican Post, Argentina inflation decelerated but household purchasing power remains suppressed and liquidity constrained. Reflects structural real-income compression despite nominal stabilization.",
-          "source": "LatinAmerican Post",
-          "relevance": "Argentina economic recovery divergence between headline and real outcomes; affects consumer-focused equity valuations and EM credit assessment.",
-          "signal": "bearish",
-          "impact": 2,
+          "impact": 4,
           "conviction": "high",
           "horizon": "1-3M"
         },
         {
-          "headline": "Mexico awards 9.2 GW of renewables in mixed-investment tenders",
-          "summary": "Per Renewables Now, Mexico awarded 9.2 GW of renewable capacity in mixed competitive tenders, signaling sustained energy-transition capex deployment and foreign capital appetite.",
-          "source": "Renewables Now",
-          "relevance": "Mexico infrastructure and energy capex signal; supports private-capital deployment and long-duration asset positioning in LatAm.",
+          "headline": "India topping stock markets globally; UBS predicts India and emerging market outperformance in 2027",
+          "summary": "UBS research ranks India as top-performing stock market prospect for 2027; institutional capital allocation bias toward India evident. Consensus analyst positioning.",
+          "source": "Livemint",
+          "relevance": "Institutional capital flows toward India equities and EM positioning; crowding risk and valuation implications; ZRC India equity and EM strategy timing and positioning risk.",
+          "signal": "bullish",
+          "impact": 3,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Volkswagen weighs India investment; ID Polo and Skoda EV models face 12+ month wait for market entry",
+          "summary": "Volkswagen Group exploring India capex and market expansion; EV model launches delayed by minimum 12 months. Structural automotive FDI interest in India.",
+          "source": "TradingView",
+          "relevance": "India automotive FDI interest and manufacturing capex cycle; implications for India industrial real estate, supply chain, and industrial M&A; validates India capex thesis.",
           "signal": "bullish",
           "impact": 2,
           "conviction": "medium",
           "horizon": "3-6M"
+        },
+        {
+          "headline": "Rupee set to navigate global turbulence with more resilience in 2027; Daily Excelsior forecasts volatility but medium-term strength",
+          "summary": "Indian rupee forecast to show resilience against global currency volatility in 2027; editorial analysis predicts stronger positioning. Forward guidance for EM FX market.",
+          "source": "Daily Excelsior",
+          "relevance": "India EM currency stability outlook; implications for repatriation of capital, EM FX risk premium, and India equity-debt positioning attractiveness.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Mexico Maya Train fails to deliver economic boost; infrastructure project underperformance documented",
+          "summary": "Mexican government infrastructure project (Maya Train corridor) disappointing in economic development outcomes; DW analysis highlights project execution or demand shortfall. Policy-driven capex underdelivery.",
+          "source": "DW.com",
+          "relevance": "Mexico infrastructure investment returns questioned; implications for LatAm capex confidence and emerging market infrastructure allocation thesis; selective skepticism warranted.",
+          "signal": "bearish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Inflation slowed in Argentina but families still running out of money; purchasing power crisis persists",
+          "summary": "Argentina CPI deceleration documented but real purchasing power deteriorating for households; real wages or monetary conditions lag headline inflation relief. Post-inflation structural hardship.",
+          "source": "LatinAmerican Post",
+          "relevance": "Argentina macroeconomic structural instability; ZRC LatAm capital flow and credit risk; selective positioning required despite inflation progress.",
+          "signal": "bearish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Kia picks Mexico for EV3 production; EV manufacturing capex flows to Mexico",
+          "summary": "Kia Group commits Mexico production for EV3 model; automotive manufacturing FDI to Mexico confirmed. Regional EV capex consolidation in Mexico.",
+          "source": "Motor1.com",
+          "relevance": "Mexico automotive FDI and manufacturing capex; LatAm real estate and infrastructure demand; offsetting some Maya Train underperformance sentiment.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Brazil's Lula to return to Davos after 20 years, push for multilateralism; signaling policy direction",
+          "summary": "Brazilian president attending World Economic Forum for first time in 20 years; stated focus on multilateral cooperation and trade. Geopolitical positioning and policy signaling.",
+          "source": "Reuters / South China Morning Post",
+          "relevance": "Brazil policy direction and international capital engagement; LatAm multilateral trade openness implications; affects Brazil capital flows and regional confidence.",
+          "signal": "bullish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If Vietnam growth acceleration and Mexico renewables capex sustain, LatAm and SE Asia selective EM positioning justified; if Argentina real-income compression deepens, LatAm consumer-linked capex faces drag.",
+      "keyTakeaway": "If India growth sustains near 8%, FDI inflows accelerate, and rupee strengthens, India EM positioning remains highly rewarded; Mexico EV capex and Brazil multilateral engagement support LatAm selective positioning, though Argentina purchasing power crisis and Maya Train underperformance warrant cautious capital allocation.",
       "rawCount": 10
     },
     "trade-policy": {
@@ -405,37 +595,67 @@
       "description": "Tariffs, sanctions, export controls, and economic statecraft",
       "items": [
         {
-          "headline": "Trump will sign sweeping export controls bill despite reservations; AI chip export restrictions tighten",
-          "summary": "Per NBC News, Trump to sign comprehensive AI chip export-control bill despite voiced concerns. Formalizes US technology-containment strategy toward China and advanced-rival states.",
-          "source": "NBC News",
-          "relevance": "Direct supply-chain friction signal for semiconductors and AI-infrastructure capex; affects multinational tech-company earnings guidance and capital-allocation strategy.",
-          "signal": "bearish",
+          "headline": "Trump Canada auto tariffs deadline January 1; legal status and implementation mechanism contested",
+          "summary": "Trump administration auto tariff threat to Canada faces January 1, 2026 deadline; legal scholars and policy analysts question constitutional authority and implementation feasibility. Policy uncertainty persists.",
+          "source": "Diplomacy and Law via Google News",
+          "relevance": "US trade policy regime risk; North American trade and auto supply chain repricing contingency; ZRC geopolitical and trade policy exposure across North America and supply chain positioning.",
+          "signal": "watch",
           "impact": 4,
-          "conviction": "high",
+          "conviction": "medium",
           "horizon": "0-1M"
         },
         {
-          "headline": "China files WTO complaint, warns of countermeasures as Trump readies AI chip export bill; trade retaliation escalates",
-          "summary": "Per CEO Economy, China filed formal WTO complaint and signaled retaliatory measures in response to US AI chip export restrictions. Reflects formalized trade-conflict escalation pathway.",
-          "source": "CEO Economy",
-          "relevance": "Signals multi-year trade-policy deterioration; affects US-China capex linkages and EM trade-flow redirection.",
+          "headline": "Chinese car ban framed as US protectionism disguised as national security; SCMP editorial challenges official rationale",
+          "summary": "South China Morning Post opinion piece argues US Chinese automotive import restrictions are protectionist rather than security-driven; editorial challenges official administration framing. Contested policy justification.",
+          "source": "South China Morning Post",
+          "relevance": "US-China trade war escalation and automotive sector tariff risk; supply chain repricing; implications for auto sector multiples, EV competition, and ZRC industrials and China positioning.",
           "signal": "bearish",
-          "impact": 4,
-          "conviction": "high",
+          "impact": 3,
+          "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "China accuses US of 'weaponising' trade as Trump to sign chip export bill; geopolitical framing hardens",
-          "summary": "Per Al Jazeera, China characterized US trade policy as 'weaponization' ahead of Trump chip-bill signing. Reflects hardened rhetorical stance and strategic-competition framing.",
-          "source": "Al Jazeera",
-          "relevance": "Signals low probability of near-term trade-conflict de-escalation; supports elevated trade-policy uncertainty and capex hesitation.",
+          "headline": "Nvidia's $115.8B quarterly revenue faces export-control scrutiny; chip sales to restricted jurisdictions flagged",
+          "summary": "Nvidia's quarterly revenue record scrutinized under US semiconductor export controls; regulatory compliance and China sales restrictions cited. Semiconductor trade policy enforcement risk.",
+          "source": "shattered.io",
+          "relevance": "US semiconductor export controls regime tightening; Nvidia China exposure and revenue at risk; broader tech sector supply chain and geopolitical dependencies; ZRC tech and emerging market positioning.",
           "signal": "bearish",
           "impact": 3,
-          "conviction": "high",
+          "conviction": "medium",
           "horizon": "1-3M"
+        },
+        {
+          "headline": "Farmers squeezed by tariffs and rising costs demand Congress rein in Trump; agricultural lobby pushback documented",
+          "summary": "US agricultural sector expressing tariff pain and cost pressures to Congress; political pressure building against administration trade policy. Domestic constituency pushback evident.",
+          "source": "NPR",
+          "relevance": "US agricultural trade policy sustainability questioned; domestic political constraints on tariff regime; farm belt risk to trade policy escalation; ZRC agricultural commodity and LatAm food positioning.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Chip export controls: Can US stop other countries from selling to China; regulatory overreach debate",
+          "summary": "Policy analysis questions US ability to enforce chip export controls on non-US suppliers and allied countries; jurisdictional and sovereignty constraints debated. Multilateral compliance risk.",
+          "source": "Diplomacy and Law via Google News",
+          "relevance": "US semiconductor export control regime effectiveness and spillover to global chip supply chains; allied country compliance and trade friction; ZRC tech sector and emerging market chip supply positioning.",
+          "signal": "watch",
+          "impact": 2,
+          "conviction": "low",
+          "horizon": "3-6M"
+        },
+        {
+          "headline": "Canada explores free trade deal with Qatar to diversify trade exposure",
+          "summary": "Canada pursuing Qatar FTA as trade diversification away from USMCA and North America dependence. Bilateral trade agreement negotiation.",
+          "source": "Kurdistan24",
+          "relevance": "North American trade regime fragility and diversification hedging; implications for Canada capital flows and regional trade realignment; ZRC Canadian and North American positioning.",
+          "signal": "bearish",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "3-6M"
         }
       ],
-      "keyTakeaway": "If US chip export controls and Chinese retaliatory measures formalize, global semiconductor and AI-capex supply chains face multi-year fragmentation; if softening emerges, risk-on positioning in tech and cyclicals resumes.",
+      "keyTakeaway": "If Trump Canada auto tariffs enforce January 1 and chip export controls tighten globally, North American trade regime faces structural repricing; agricultural lobby pushback and allied compliance risks complicate enforcement, creating 1-3M policy volatility window for supply chain repricing.",
       "rawCount": 10
     },
     "food-agriculture": {
@@ -444,38 +664,48 @@
       "description": "Food security, agribusiness, and agricultural commodities",
       "items": [
         {
-          "headline": "Corn, Soybeans and Wheat Settle Near the Lows; grains complex under pressure heading into 2027",
-          "summary": "Per Successful Farming, major grain complex (corn, soybeans, wheat) trading near cycle lows as of 24 December 2026. Reflects eased supply-chain concerns and softened global demand.",
-          "source": "Successful Farming",
-          "relevance": "Food-inflation deceleration tailwind for consumer real income and emerging-market purchasing power; supports 2027 EM capex and consumer spending.",
-          "signal": "bullish",
+          "headline": "Nigeria loses 29 million tonnes of food annually to post-harvest waste and logistics failure; food security crisis driver",
+          "summary": "Nigerian agricultural sector reports 29M metric tonnes annual post-harvest losses; infrastructure and supply chain deficiency documented. Structural food security constraint.",
+          "source": "Development Diaries / LEADERSHIP Newspapers",
+          "relevance": "West Africa food security and inflation risk; agricultural supply chain investment opportunity; implications for Nigeria inflation, social stability, and regional EM capital flows.",
+          "signal": "bearish",
           "impact": 2,
-          "conviction": "high",
-          "horizon": "1-3M"
-        },
-        {
-          "headline": "Cost-of-living crisis: Nigeria imports 12.26m tonnes of food to crash prices",
-          "summary": "Per Punch Newspapers, Nigeria imported 12.26 million tonnes of food in 2026 to manage cost-of-living pressures and stabilize retail prices. Reflects policy response to inflation and household stress.",
-          "source": "Punch Newspapers",
-          "relevance": "EM policy reaction to food-price pressures; affects Nigeria budget constraints and foreign-exchange demands.",
-          "signal": "neutral",
-          "impact": 1,
           "conviction": "medium",
           "horizon": "1-3M"
         },
         {
-          "headline": "Potash prices in 2027: Why this fertilizer could offer farmers greater cost stability",
-          "summary": "Per AgroLatam, potash pricing outlook for 2027 suggests improved cost predictability for farmers. Reflects stabilized agricultural-input markets and softened commodity-inflation pass-through.",
-          "source": "AgroLatam",
-          "relevance": "Agricultural-capex tailwind and input-cost stabilization; supports farm-sector profitability and EM agricultural export competitiveness.",
+          "headline": "Sudan-Ethiopia border closure threatens regional trade and economic livelihoods across Horn of Africa",
+          "summary": "Sudan and Ethiopia border closure disrupts cross-border commerce and supply chains; regional economic and food security implications. Trade corridor disruption.",
+          "source": "Uchumi360",
+          "relevance": "East Africa regional trade paralysis and food access constraints; humanitarian and capital flight risk; implications for Ethiopia, Somalia, Kenya regional stability and EM positioning.",
+          "signal": "bearish",
+          "impact": 2,
+          "conviction": "medium",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Nurse survives clinic attack as Ebola cases soar in DR Congo; healthcare infrastructure insecurity",
+          "summary": "DR Congo clinic attack and attempted arson; nurse survival documented; Ebola outbreak coexists with health system security breach. Regional health crisis and violence convergence.",
+          "source": "Al Jazeera",
+          "relevance": "Central Africa humanitarian and health crisis; capital flight and investor risk aversion; DR Congo political and social instability; ZRC emerging market and Africa risk positioning.",
+          "signal": "bearish",
+          "impact": 1,
+          "conviction": "low",
+          "horizon": "1-3M"
+        },
+        {
+          "headline": "Ginger turns gold: Kachia farmers rebuilding after devastating losses; agricultural resilience narrative",
+          "summary": "Nigerian ginger farmers recovering from prior-year losses; commodity price or demand recovery enabling farm-level resilience. Regional agricultural recovery signal.",
+          "source": "LEADERSHIP Newspapers",
+          "relevance": "West Africa agricultural sector micro-recovery; farmer income rehabilitation; offsetting post-harvest loss narrative with supply-side improvement; selective opportunity signal.",
           "signal": "bullish",
           "impact": 1,
-          "conviction": "medium",
-          "horizon": "3-6M"
+          "conviction": "low",
+          "horizon": "1-3M"
         }
       ],
-      "keyTakeaway": "If grain and fertilizer prices remain contained through H1 2027, farm real income and EM agricultural export revenue improve; if commodity volatility re-spikes, food-inflation pass-through returns and EM household stress deepens.",
-      "rawCount": 7
+      "keyTakeaway": "If Nigeria post-harvest losses persist and Sudan-Ethiopia border remains closed, Horn and West Africa food insecurity and inflation pressures constrain capital formation; Kachia ginger recovery signals agricultural upside but insufficient to offset systemic supply-chain dysfunction.",
+      "rawCount": 4
     }
   }
 }
