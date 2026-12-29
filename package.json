@@ -6,7 +6,8 @@
   "scripts": {
     "generate": "node generate-briefing.js",
     "preview:email": "DRY_RUN=1 node send-digest.js",
-    "test:email": "node send-digest.js"
+    "test:email": "node send-digest.js",
+    "test:email:unit": "node --test test/email-localization.test.js"
   },
   "dependencies": {
     "rss-parser": "^3.13.0"
