@@ -9,6 +9,7 @@
 //   previous data.json is fed back in so house levels move with continuity.
 
 const fs = require("fs");
+const { generateSpanish } = require("./email-localization");
 const Parser = require("rss-parser");
 const parser = new Parser({
   timeout: 15000,
@@ -991,6 +992,20 @@ async function main() {
     console.error("   The degraded output was written to data.degraded.json for inspection.");
     console.error("   No email will be sent. Fix the cause and re-run the workflow.\n");
     process.exit(1);
+  }
+
+  // Translate only the already assembled canonical English digest. Availability
+  // of Spanish must not suppress a valid English briefing or create fake news.
+  try {
+    const spanish = await generateSpanish(briefing);
+    if (spanish) {
+      briefing.emailSpanish = spanish;
+      console.log("  Spanish email translation validated.");
+    } else {
+      console.warn("  Spanish translation unavailable; English edition will be retained.");
+    }
+  } catch (err) {
+    console.warn("  Spanish translation failed validation/transport; preserving English edition.", err.name);
   }
 
   fs.writeFileSync("data.json", JSON.stringify(briefing, null, 2));
