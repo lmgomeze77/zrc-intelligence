@@ -21,6 +21,7 @@
 // data.json still produces a valid, shorter briefing.
 
 const fs = require("fs");
+const { selectedDesks, validateSpanish, truncate, founderOffer, spanishEmailSection } = require("./email-localization");
 
 const PLATFORM_URL = "https://zenith-news-room.netlify.app";
 
@@ -112,12 +113,6 @@ function keyTakeaway(text) {
 }
 
 // ─── EXECUTIVE LAYER BLOCKS ──────────────────────────────────────────────────
-
-function truncate(value = "", max = 200) {
-  const s = String(value).trim();
-  if (s.length <= max) return s;
-  return s.slice(0, max).replace(/[\s,;:.\-–—]+$/, "") + "…";
-}
 
 // Small mono label used across the executive strip
 function microLabel(text, color = "#64748B") {
@@ -322,11 +317,12 @@ function houseViewSection(briefing) {
 // Hidden preview line shown by most clients next to the subject.
 function preheader(briefing) {
   const bits = [];
-  if (briefing.marketRegime?.tone) bits.push(`Regime ${briefing.marketRegime.tone}`);
-  if (briefing.riskIndex != null) bits.push(`market risk index ${briefing.riskIndex}/100`);
-  const lead = Array.isArray(briefing.executivePulse) && briefing.executivePulse[0]
-    ? briefing.executivePulse[0].text
-    : briefing.globalBriefing;
+  const es = validateSpanish(briefing, briefing.emailSpanish);
+  if (briefing.marketRegime?.tone) bits.push(`${es ? "Régimen / Regime" : "Regime"} ${briefing.marketRegime.tone}`);
+  if (briefing.riskIndex != null) bits.push(`${es ? "Riesgo / Risk" : "market risk index"} ${briefing.riskIndex}/100`);
+  const lead = es?.["pulse.0.text"] || es?.synthesis ||
+    (Array.isArray(briefing.executivePulse) && briefing.executivePulse[0]
+      ? briefing.executivePulse[0].text : briefing.globalBriefing);
   if (lead) bits.push(truncate(lead, 110));
   return escapeHtml(bits.join(" · "));
 }
@@ -411,8 +407,8 @@ function deskSection(cat, accent, max = 3) {
 
 function buildEmailHTML(briefing, name, unsubscribeUrl) {
   const greeting = name
-    ? `Good morning, <strong>${escapeHtml(name)}</strong>.`
-    : "Good morning.";
+    ? `Buenos días / Good morning, <strong>${escapeHtml(name)}</strong>.`
+    : "Buenos días / Good morning.";
 
   const cats = briefing.categories || {};
   const dateText = escapeHtml(briefing.date || "");
@@ -441,31 +437,7 @@ function buildEmailHTML(briefing, name, unsubscribeUrl) {
   // ── DESK SECTIONS (1-to-1 mapping, zero overlap) ────────────────────────
   // Item counts are deliberately below what each desk holds: the executive
   // layer now carries the top of the briefing, and the desks are the teaser.
-  const macroSection       = deskSection(cats["macro"],             "#1D4ED8", 2); // blue
-  const geoSection         = deskSection(cats["geopolitics"],       "#B91C1C", 2); // red
-  const tradeSection       = deskSection(cats["trade-policy"],      "#7C3AED", 2); // purple
-  const flowsSection       = (() => {
-    // Merge FDI + M&A into one "Capital Flows & Deals" section
-    const fdi = cats["fdi"]?.items || [];
-    const ma  = cats["ma-growth"]?.items || [];
-    const merged = [...fdi.slice(0, 2), ...ma.slice(0, 2)];
-    if (merged.length === 0) return "";
-    const takeaway = cats["fdi"]?.keyTakeaway || cats["ma-growth"]?.keyTakeaway || "";
-    const pseudoCat = { icon: "💰", label: "Capital Flows & Deals", items: merged, keyTakeaway: takeaway };
-    return deskSection(pseudoCat, "#0D9488", 3); // teal
-  })();
-  const commodSection      = (() => {
-    // Merge critical-minerals + food-agriculture + real-estate into "Commodities & Real Assets"
-    const cm   = cats["critical-minerals"]?.items?.slice(0, 2)  || [];
-    const food = cats["food-agriculture"]?.items?.slice(0, 1)   || [];
-    const re   = cats["real-estate"]?.items?.slice(0, 1)        || [];
-    const merged = [...cm, ...food, ...re];
-    if (merged.length === 0) return "";
-    const takeaway = cats["critical-minerals"]?.keyTakeaway || "";
-    const pseudoCat = { icon: "⚡", label: "Commodities & Real Assets", items: merged, keyTakeaway: takeaway };
-    return deskSection(pseudoCat, "#D97706", 3); // amber
-  })();
-  const emSection          = deskSection(cats["emerging-markets"], "#059669", 2); // green
+  const desksHtml = selectedDesks(briefing).map(d => deskSection(d.cat, d.color, d.max)).join("");
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -516,6 +488,10 @@ function buildEmailHTML(briefing, name, unsubscribeUrl) {
             <td style="padding:8px 28px 28px;">
               <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
 
+                <!-- One compact Spanish companion and one paid-plan invitation. -->
+                ${founderOffer()}
+                ${spanishEmailSection(briefing)}
+
                 <!-- 0. House position: regime · risk index · region signals -->
                 ${houseStrip}
 
@@ -537,23 +513,7 @@ function buildEmailHTML(briefing, name, unsubscribeUrl) {
                   </td>
                 </tr>
 
-                <!-- 4. Macro & Central Banks -->
-                ${macroSection}
-
-                <!-- 5. Geopolitical Risk Radar -->
-                ${geoSection}
-
-                <!-- 6. Trade & Industrial Policy -->
-                ${tradeSection}
-
-                <!-- 7. Capital Flows & Deals -->
-                ${flowsSection}
-
-                <!-- 8. Commodities & Real Assets -->
-                ${commodSection}
-
-                <!-- 9. Emerging Markets -->
-                ${emSection}
+                ${desksHtml}
 
                 <!-- 10. ZRC House View -->
                 ${houseHtml}
@@ -589,11 +549,12 @@ function buildEmailHTML(briefing, name, unsubscribeUrl) {
                         <td>
                           <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#94A3B8;line-height:1.8;">
                             <strong style="color:#64748B;">Zenith Rise Capital</strong> · Calesius Global S.L. · Madrid, Spain<br>
+                            <span lang="es">Este boletín es informativo y no constituye una recomendación de inversión.</span><br>
                             This briefing is for informational purposes only and does not constitute investment advice.
                           </div>
                         </td>
                         <td align="right" valign="top">
-                          <a href="${unsubscribeUrl}" style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#94A3B8;text-decoration:underline;">Unsubscribe</a>
+                          <a href="${unsubscribeUrl}" style="font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#94A3B8;text-decoration:underline;">Darme de baja / Unsubscribe</a>
                         </td>
                       </tr>
                     </table>
@@ -618,6 +579,7 @@ function buildSubject(briefing) {
   const bits = [`ZRC Morning Intelligence · ${today}`];
   if (briefing.marketRegime?.tone) bits.push(briefing.marketRegime.tone);
   if (briefing.riskIndex != null) bits.push(`Mkt Risk ${briefing.riskIndex}`);
+  if (validateSpanish(briefing, briefing.emailSpanish)) bits.push("ES/EN");
   return bits.join(" · ");
 }
 
@@ -757,9 +719,13 @@ async function sendDigest() {
   console.log(`\n📊 Results: ${sent} sent, ${failed} failed, ${subscribers.length} total.`);
 }
 
-sendDigest()
-  .then(() => process.exit(0))
-  .catch(err => {
-    console.error("Digest error:", err);
-    process.exit(1);
-  });
+if (require.main === module) {
+  sendDigest()
+    .then(() => process.exit(0))
+    .catch(err => {
+      console.error("Digest error:", err);
+      process.exit(1);
+    });
+}
+
+module.exports = { buildEmailHTML, buildSubject, sendDigest };
